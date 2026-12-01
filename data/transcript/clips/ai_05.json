@@ -1,0 +1,706 @@
+{
+  "id": "ai_05",
+  "clip_start_s": 7403.0,
+  "clip_end_s": 7433.0,
+  "text": "Who's gonna win the World Cup? And falling in love and laughing at a joke, right? So it's like, AI is very impressive because you can do left brain stuff all day. Like, if you have a cookie cutter job that can be replaced by AI, that's terrible. What you wanna be is non-fungible. You wanna be like sui generis. You wanna be a human being because that gestalt right brain stuff is much more, that's art, that's like, that's the higher function. And both the left and right brain kinda do the same thing and they check.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7403.0,
+      "end": 7403.98,
+      "text": "Who's gonna win the World Cup?",
+      "words": [
+        {
+          "word": " Who's",
+          "start": 7403.0,
+          "end": 7403.24,
+          "probability": 0.593
+        },
+        {
+          "word": " gonna",
+          "start": 7403.24,
+          "end": 7403.36,
+          "probability": 0.459
+        },
+        {
+          "word": " win",
+          "start": 7403.36,
+          "end": 7403.48,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 7403.48,
+          "end": 7403.62,
+          "probability": 0.992
+        },
+        {
+          "word": " World",
+          "start": 7403.62,
+          "end": 7403.74,
+          "probability": 0.868
+        },
+        {
+          "word": " Cup?",
+          "start": 7403.74,
+          "end": 7403.98,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7404.72,
+      "end": 7408.7,
+      "text": "And falling in love and laughing at a joke, right?",
+      "words": [
+        {
+          "word": " And",
+          "start": 7404.72,
+          "end": 7404.72,
+          "probability": 0.821
+        },
+        {
+          "word": " falling",
+          "start": 7404.72,
+          "end": 7405.28,
+          "probability": 0.791
+        },
+        {
+          "word": " in",
+          "start": 7405.28,
+          "end": 7405.48,
+          "probability": 0.999
+        },
+        {
+          "word": " love",
+          "start": 7405.48,
+          "end": 7405.82,
+          "probability": 0.998
+        },
+        {
+          "word": " and",
+          "start": 7405.82,
+          "end": 7406.94,
+          "probability": 0.377
+        },
+        {
+          "word": " laughing",
+          "start": 7406.94,
+          "end": 7407.96,
+          "probability": 0.857
+        },
+        {
+          "word": " at",
+          "start": 7407.96,
+          "end": 7408.14,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 7408.14,
+          "end": 7408.22,
+          "probability": 0.994
+        },
+        {
+          "word": " joke,",
+          "start": 7408.22,
+          "end": 7408.46,
+          "probability": 0.999
+        },
+        {
+          "word": " right?",
+          "start": 7408.5,
+          "end": 7408.7,
+          "probability": 0.989
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7408.94,
+      "end": 7410.46,
+      "text": "So it's like, AI is very impressive",
+      "words": [
+        {
+          "word": " So",
+          "start": 7408.94,
+          "end": 7409.0,
+          "probability": 0.95
+        },
+        {
+          "word": " it's",
+          "start": 7409.0,
+          "end": 7409.12,
+          "probability": 0.872
+        },
+        {
+          "word": " like,",
+          "start": 7409.12,
+          "end": 7409.44,
+          "probability": 0.987
+        },
+        {
+          "word": " AI",
+          "start": 7409.76,
+          "end": 7409.9,
+          "probability": 0.907
+        },
+        {
+          "word": " is",
+          "start": 7409.9,
+          "end": 7410.04,
+          "probability": 0.712
+        },
+        {
+          "word": " very",
+          "start": 7410.04,
+          "end": 7410.18,
+          "probability": 0.997
+        },
+        {
+          "word": " impressive",
+          "start": 7410.18,
+          "end": 7410.46,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7410.46,
+      "end": 7412.0,
+      "text": "because you can do left brain stuff all day.",
+      "words": [
+        {
+          "word": " because",
+          "start": 7410.46,
+          "end": 7410.64,
+          "probability": 0.444
+        },
+        {
+          "word": " you",
+          "start": 7410.64,
+          "end": 7410.76,
+          "probability": 0.542
+        },
+        {
+          "word": " can",
+          "start": 7410.76,
+          "end": 7410.88,
+          "probability": 0.974
+        },
+        {
+          "word": " do",
+          "start": 7410.88,
+          "end": 7411.0,
+          "probability": 0.998
+        },
+        {
+          "word": " left",
+          "start": 7411.0,
+          "end": 7411.2,
+          "probability": 0.985
+        },
+        {
+          "word": " brain",
+          "start": 7411.2,
+          "end": 7411.36,
+          "probability": 0.539
+        },
+        {
+          "word": " stuff",
+          "start": 7411.36,
+          "end": 7411.6,
+          "probability": 0.996
+        },
+        {
+          "word": " all",
+          "start": 7411.6,
+          "end": 7411.82,
+          "probability": 0.998
+        },
+        {
+          "word": " day.",
+          "start": 7411.82,
+          "end": 7412.0,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7412.24,
+      "end": 7413.92,
+      "text": "Like, if you have a cookie cutter job",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 7412.24,
+          "end": 7412.24,
+          "probability": 0.765
+        },
+        {
+          "word": " if",
+          "start": 7412.56,
+          "end": 7412.7,
+          "probability": 0.994
+        },
+        {
+          "word": " you",
+          "start": 7412.7,
+          "end": 7412.82,
+          "probability": 1.0
+        },
+        {
+          "word": " have",
+          "start": 7412.82,
+          "end": 7412.96,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 7412.96,
+          "end": 7413.12,
+          "probability": 0.995
+        },
+        {
+          "word": " cookie",
+          "start": 7413.12,
+          "end": 7413.32,
+          "probability": 0.995
+        },
+        {
+          "word": " cutter",
+          "start": 7413.32,
+          "end": 7413.5,
+          "probability": 0.953
+        },
+        {
+          "word": " job",
+          "start": 7413.5,
+          "end": 7413.92,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7413.92,
+      "end": 7416.4,
+      "text": "that can be replaced by AI, that's terrible.",
+      "words": [
+        {
+          "word": " that",
+          "start": 7413.92,
+          "end": 7414.48,
+          "probability": 0.938
+        },
+        {
+          "word": " can",
+          "start": 7414.48,
+          "end": 7414.62,
+          "probability": 0.997
+        },
+        {
+          "word": " be",
+          "start": 7414.62,
+          "end": 7414.74,
+          "probability": 0.999
+        },
+        {
+          "word": " replaced",
+          "start": 7414.74,
+          "end": 7415.04,
+          "probability": 0.998
+        },
+        {
+          "word": " by",
+          "start": 7415.04,
+          "end": 7415.22,
+          "probability": 0.999
+        },
+        {
+          "word": " AI,",
+          "start": 7415.22,
+          "end": 7415.64,
+          "probability": 0.998
+        },
+        {
+          "word": " that's",
+          "start": 7415.84,
+          "end": 7416.18,
+          "probability": 0.998
+        },
+        {
+          "word": " terrible.",
+          "start": 7416.18,
+          "end": 7416.4,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 7416.48,
+      "end": 7418.68,
+      "text": "What you wanna be is non-fungible.",
+      "words": [
+        {
+          "word": " What",
+          "start": 7416.48,
+          "end": 7416.58,
+          "probability": 0.988
+        },
+        {
+          "word": " you",
+          "start": 7416.58,
+          "end": 7416.74,
+          "probability": 0.999
+        },
+        {
+          "word": " wanna",
+          "start": 7416.74,
+          "end": 7416.92,
+          "probability": 0.478
+        },
+        {
+          "word": " be",
+          "start": 7416.92,
+          "end": 7417.22,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 7417.22,
+          "end": 7417.96,
+          "probability": 0.968
+        },
+        {
+          "word": " non",
+          "start": 7417.96,
+          "end": 7418.26,
+          "probability": 0.993
+        },
+        {
+          "word": "-fungible.",
+          "start": 7418.26,
+          "end": 7418.68,
+          "probability": 0.958
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 7418.78,
+      "end": 7420.1,
+      "text": "You wanna be like sui generis.",
+      "words": [
+        {
+          "word": " You",
+          "start": 7418.78,
+          "end": 7418.86,
+          "probability": 0.997
+        },
+        {
+          "word": " wanna",
+          "start": 7418.86,
+          "end": 7419.06,
+          "probability": 0.961
+        },
+        {
+          "word": " be",
+          "start": 7419.06,
+          "end": 7419.26,
+          "probability": 0.997
+        },
+        {
+          "word": " like",
+          "start": 7419.26,
+          "end": 7419.44,
+          "probability": 0.621
+        },
+        {
+          "word": " sui",
+          "start": 7419.44,
+          "end": 7419.76,
+          "probability": 0.746
+        },
+        {
+          "word": " generis.",
+          "start": 7419.76,
+          "end": 7420.1,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 7420.16,
+      "end": 7421.66,
+      "text": "You wanna be a human being",
+      "words": [
+        {
+          "word": " You",
+          "start": 7420.16,
+          "end": 7420.24,
+          "probability": 0.998
+        },
+        {
+          "word": " wanna",
+          "start": 7420.24,
+          "end": 7420.36,
+          "probability": 0.985
+        },
+        {
+          "word": " be",
+          "start": 7420.36,
+          "end": 7420.6,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 7420.6,
+          "end": 7421.04,
+          "probability": 0.994
+        },
+        {
+          "word": " human",
+          "start": 7421.04,
+          "end": 7421.26,
+          "probability": 1.0
+        },
+        {
+          "word": " being",
+          "start": 7421.26,
+          "end": 7421.66,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 7421.66,
+      "end": 7425.78,
+      "text": "because that gestalt right brain stuff is much more,",
+      "words": [
+        {
+          "word": " because",
+          "start": 7421.66,
+          "end": 7422.16,
+          "probability": 0.143
+        },
+        {
+          "word": " that",
+          "start": 7422.16,
+          "end": 7422.38,
+          "probability": 0.994
+        },
+        {
+          "word": " gestalt",
+          "start": 7422.38,
+          "end": 7423.06,
+          "probability": 0.936
+        },
+        {
+          "word": " right",
+          "start": 7423.06,
+          "end": 7424.36,
+          "probability": 0.754
+        },
+        {
+          "word": " brain",
+          "start": 7424.36,
+          "end": 7424.6,
+          "probability": 0.944
+        },
+        {
+          "word": " stuff",
+          "start": 7424.6,
+          "end": 7425.0,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 7425.0,
+          "end": 7425.44,
+          "probability": 0.958
+        },
+        {
+          "word": " much",
+          "start": 7425.44,
+          "end": 7425.62,
+          "probability": 0.995
+        },
+        {
+          "word": " more,",
+          "start": 7425.62,
+          "end": 7425.78,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 7425.88,
+      "end": 7429.38,
+      "text": "that's art, that's like, that's the higher function.",
+      "words": [
+        {
+          "word": " that's",
+          "start": 7425.88,
+          "end": 7426.2,
+          "probability": 0.907
+        },
+        {
+          "word": " art,",
+          "start": 7426.2,
+          "end": 7426.5,
+          "probability": 0.999
+        },
+        {
+          "word": " that's",
+          "start": 7426.68,
+          "end": 7426.94,
+          "probability": 0.995
+        },
+        {
+          "word": " like,",
+          "start": 7426.94,
+          "end": 7427.22,
+          "probability": 0.688
+        },
+        {
+          "word": " that's",
+          "start": 7427.56,
+          "end": 7428.02,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 7428.02,
+          "end": 7428.26,
+          "probability": 0.992
+        },
+        {
+          "word": " higher",
+          "start": 7428.26,
+          "end": 7428.68,
+          "probability": 0.973
+        },
+        {
+          "word": " function.",
+          "start": 7428.68,
+          "end": 7429.38,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 7429.94,
+      "end": 7432.56,
+      "text": "And both the left and right brain kinda do the same thing",
+      "words": [
+        {
+          "word": " And",
+          "start": 7429.94,
+          "end": 7430.24,
+          "probability": 0.916
+        },
+        {
+          "word": " both",
+          "start": 7430.24,
+          "end": 7430.76,
+          "probability": 0.991
+        },
+        {
+          "word": " the",
+          "start": 7430.76,
+          "end": 7430.9,
+          "probability": 0.988
+        },
+        {
+          "word": " left",
+          "start": 7430.9,
+          "end": 7431.02,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 7431.02,
+          "end": 7431.18,
+          "probability": 0.996
+        },
+        {
+          "word": " right",
+          "start": 7431.18,
+          "end": 7431.38,
+          "probability": 0.975
+        },
+        {
+          "word": " brain",
+          "start": 7431.38,
+          "end": 7431.6,
+          "probability": 0.981
+        },
+        {
+          "word": " kinda",
+          "start": 7431.6,
+          "end": 7431.84,
+          "probability": 0.506
+        },
+        {
+          "word": " do",
+          "start": 7431.84,
+          "end": 7432.0,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7432.0,
+          "end": 7432.16,
+          "probability": 0.999
+        },
+        {
+          "word": " same",
+          "start": 7432.16,
+          "end": 7432.34,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 7432.34,
+          "end": 7432.56,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 7432.56,
+      "end": 7432.98,
+      "text": "and they check.",
+      "words": [
+        {
+          "word": " and",
+          "start": 7432.56,
+          "end": 7432.68,
+          "probability": 0.566
+        },
+        {
+          "word": " they",
+          "start": 7432.68,
+          "end": 7432.8,
+          "probability": 0.942
+        },
+        {
+          "word": " check.",
+          "start": 7432.8,
+          "end": 7432.98,
+          "probability": 0.533
+        }
+      ]
+    }
+  ]
+}

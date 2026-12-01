@@ -1,0 +1,822 @@
+{
+  "id": "ai_07",
+  "clip_start_s": 7897.0,
+  "clip_end_s": 7931.0,
+  "text": "wrong thing with AI for me. People are worried about losing their jobs. Now that's very serious, don't get me wrong. But the cost of operating an authoritarian regime like the Stasi has come down by five orders of magnitude. It used to cost like 20% of your GDP to run the Stasi and keep eyes on everyone. And 30% of the population were spying on the other 70%. It cost a lot to operate that. Now you can run it off Jamie's laptop. It's like it becomes a cheaper thing to do. And the other thing that no one seems to be talking about is like, yeah, they've solved maths. Nevermind maths, what about?",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7897.0,
+      "end": 7898.34,
+      "text": "wrong thing with AI for me.",
+      "words": [
+        {
+          "word": " wrong",
+          "start": 7897.0,
+          "end": 7897.18,
+          "probability": 0.054
+        },
+        {
+          "word": " thing",
+          "start": 7897.18,
+          "end": 7897.46,
+          "probability": 0.836
+        },
+        {
+          "word": " with",
+          "start": 7897.46,
+          "end": 7897.62,
+          "probability": 0.928
+        },
+        {
+          "word": " AI",
+          "start": 7897.62,
+          "end": 7897.86,
+          "probability": 0.788
+        },
+        {
+          "word": " for",
+          "start": 7897.86,
+          "end": 7898.14,
+          "probability": 0.546
+        },
+        {
+          "word": " me.",
+          "start": 7898.14,
+          "end": 7898.34,
+          "probability": 0.986
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7898.76,
+      "end": 7900.0,
+      "text": "People are worried about losing their jobs.",
+      "words": [
+        {
+          "word": " People",
+          "start": 7898.76,
+          "end": 7898.78,
+          "probability": 0.226
+        },
+        {
+          "word": " are",
+          "start": 7898.78,
+          "end": 7899.16,
+          "probability": 0.986
+        },
+        {
+          "word": " worried",
+          "start": 7899.16,
+          "end": 7899.3,
+          "probability": 0.942
+        },
+        {
+          "word": " about",
+          "start": 7899.3,
+          "end": 7899.46,
+          "probability": 0.995
+        },
+        {
+          "word": " losing",
+          "start": 7899.46,
+          "end": 7899.64,
+          "probability": 0.991
+        },
+        {
+          "word": " their",
+          "start": 7899.64,
+          "end": 7899.84,
+          "probability": 0.995
+        },
+        {
+          "word": " jobs.",
+          "start": 7899.84,
+          "end": 7900.0,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7900.16,
+      "end": 7901.56,
+      "text": "Now that's very serious, don't get me wrong.",
+      "words": [
+        {
+          "word": " Now",
+          "start": 7900.16,
+          "end": 7900.18,
+          "probability": 0.936
+        },
+        {
+          "word": " that's",
+          "start": 7900.18,
+          "end": 7900.44,
+          "probability": 0.883
+        },
+        {
+          "word": " very",
+          "start": 7900.44,
+          "end": 7900.64,
+          "probability": 0.994
+        },
+        {
+          "word": " serious,",
+          "start": 7900.64,
+          "end": 7900.94,
+          "probability": 0.997
+        },
+        {
+          "word": " don't",
+          "start": 7901.02,
+          "end": 7901.1,
+          "probability": 0.995
+        },
+        {
+          "word": " get",
+          "start": 7901.1,
+          "end": 7901.22,
+          "probability": 0.999
+        },
+        {
+          "word": " me",
+          "start": 7901.22,
+          "end": 7901.36,
+          "probability": 0.999
+        },
+        {
+          "word": " wrong.",
+          "start": 7901.36,
+          "end": 7901.56,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7902.16,
+      "end": 7905.04,
+      "text": "But the cost of operating an authoritarian regime",
+      "words": [
+        {
+          "word": " But",
+          "start": 7902.16,
+          "end": 7902.22,
+          "probability": 0.962
+        },
+        {
+          "word": " the",
+          "start": 7902.22,
+          "end": 7902.68,
+          "probability": 0.959
+        },
+        {
+          "word": " cost",
+          "start": 7902.68,
+          "end": 7902.94,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 7902.94,
+          "end": 7903.14,
+          "probability": 0.999
+        },
+        {
+          "word": " operating",
+          "start": 7903.14,
+          "end": 7903.66,
+          "probability": 0.995
+        },
+        {
+          "word": " an",
+          "start": 7903.66,
+          "end": 7903.9,
+          "probability": 0.977
+        },
+        {
+          "word": " authoritarian",
+          "start": 7903.9,
+          "end": 7904.52,
+          "probability": 0.998
+        },
+        {
+          "word": " regime",
+          "start": 7904.52,
+          "end": 7905.04,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7905.04,
+      "end": 7909.44,
+      "text": "like the Stasi has come down by five orders of magnitude.",
+      "words": [
+        {
+          "word": " like",
+          "start": 7905.04,
+          "end": 7905.48,
+          "probability": 0.653
+        },
+        {
+          "word": " the",
+          "start": 7905.48,
+          "end": 7905.68,
+          "probability": 0.99
+        },
+        {
+          "word": " Stasi",
+          "start": 7905.68,
+          "end": 7905.98,
+          "probability": 0.865
+        },
+        {
+          "word": " has",
+          "start": 7905.98,
+          "end": 7906.62,
+          "probability": 0.931
+        },
+        {
+          "word": " come",
+          "start": 7906.62,
+          "end": 7906.88,
+          "probability": 0.998
+        },
+        {
+          "word": " down",
+          "start": 7906.88,
+          "end": 7907.16,
+          "probability": 0.999
+        },
+        {
+          "word": " by",
+          "start": 7907.16,
+          "end": 7907.58,
+          "probability": 0.998
+        },
+        {
+          "word": " five",
+          "start": 7907.58,
+          "end": 7908.54,
+          "probability": 0.94
+        },
+        {
+          "word": " orders",
+          "start": 7908.54,
+          "end": 7908.8,
+          "probability": 0.985
+        },
+        {
+          "word": " of",
+          "start": 7908.8,
+          "end": 7909.02,
+          "probability": 0.999
+        },
+        {
+          "word": " magnitude.",
+          "start": 7909.02,
+          "end": 7909.44,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7909.82,
+      "end": 7914.08,
+      "text": "It used to cost like 20% of your GDP to run the Stasi",
+      "words": [
+        {
+          "word": " It",
+          "start": 7909.82,
+          "end": 7909.9,
+          "probability": 0.942
+        },
+        {
+          "word": " used",
+          "start": 7909.9,
+          "end": 7910.04,
+          "probability": 0.992
+        },
+        {
+          "word": " to",
+          "start": 7910.04,
+          "end": 7910.2,
+          "probability": 0.999
+        },
+        {
+          "word": " cost",
+          "start": 7910.2,
+          "end": 7910.36,
+          "probability": 0.998
+        },
+        {
+          "word": " like",
+          "start": 7910.36,
+          "end": 7910.58,
+          "probability": 0.89
+        },
+        {
+          "word": " 20",
+          "start": 7910.58,
+          "end": 7910.92,
+          "probability": 0.945
+        },
+        {
+          "word": "%",
+          "start": 7910.92,
+          "end": 7911.26,
+          "probability": 0.679
+        },
+        {
+          "word": " of",
+          "start": 7911.26,
+          "end": 7911.86,
+          "probability": 0.995
+        },
+        {
+          "word": " your",
+          "start": 7911.86,
+          "end": 7912.06,
+          "probability": 0.994
+        },
+        {
+          "word": " GDP",
+          "start": 7912.06,
+          "end": 7912.78,
+          "probability": 0.989
+        },
+        {
+          "word": " to",
+          "start": 7912.78,
+          "end": 7913.36,
+          "probability": 0.994
+        },
+        {
+          "word": " run",
+          "start": 7913.36,
+          "end": 7913.56,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 7913.56,
+          "end": 7913.76,
+          "probability": 0.994
+        },
+        {
+          "word": " Stasi",
+          "start": 7913.76,
+          "end": 7914.08,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 7914.08,
+      "end": 7915.48,
+      "text": "and keep eyes on everyone.",
+      "words": [
+        {
+          "word": " and",
+          "start": 7914.08,
+          "end": 7914.4,
+          "probability": 0.969
+        },
+        {
+          "word": " keep",
+          "start": 7914.4,
+          "end": 7914.6,
+          "probability": 0.999
+        },
+        {
+          "word": " eyes",
+          "start": 7914.6,
+          "end": 7914.94,
+          "probability": 0.997
+        },
+        {
+          "word": " on",
+          "start": 7914.94,
+          "end": 7915.14,
+          "probability": 0.999
+        },
+        {
+          "word": " everyone.",
+          "start": 7915.14,
+          "end": 7915.48,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 7915.9,
+      "end": 7918.92,
+      "text": "And 30% of the population were spying on the other 70%.",
+      "words": [
+        {
+          "word": " And",
+          "start": 7915.9,
+          "end": 7915.98,
+          "probability": 0.966
+        },
+        {
+          "word": " 30",
+          "start": 7915.98,
+          "end": 7916.24,
+          "probability": 0.99
+        },
+        {
+          "word": "%",
+          "start": 7916.24,
+          "end": 7916.48,
+          "probability": 0.993
+        },
+        {
+          "word": " of",
+          "start": 7916.48,
+          "end": 7916.6,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7916.6,
+          "end": 7916.72,
+          "probability": 0.999
+        },
+        {
+          "word": " population",
+          "start": 7916.72,
+          "end": 7917.12,
+          "probability": 0.999
+        },
+        {
+          "word": " were",
+          "start": 7917.12,
+          "end": 7917.36,
+          "probability": 0.972
+        },
+        {
+          "word": " spying",
+          "start": 7917.36,
+          "end": 7917.94,
+          "probability": 0.999
+        },
+        {
+          "word": " on",
+          "start": 7917.94,
+          "end": 7918.12,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 7918.12,
+          "end": 7918.2,
+          "probability": 0.999
+        },
+        {
+          "word": " other",
+          "start": 7918.2,
+          "end": 7918.36,
+          "probability": 0.998
+        },
+        {
+          "word": " 70%.",
+          "start": 7918.36,
+          "end": 7918.92,
+          "probability": 0.712
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 7918.92,
+      "end": 7920.7,
+      "text": "It cost a lot to operate that.",
+      "words": [
+        {
+          "word": " It",
+          "start": 7918.92,
+          "end": 7919.34,
+          "probability": 0.683
+        },
+        {
+          "word": " cost",
+          "start": 7919.34,
+          "end": 7919.6,
+          "probability": 0.74
+        },
+        {
+          "word": " a",
+          "start": 7919.6,
+          "end": 7919.8,
+          "probability": 0.999
+        },
+        {
+          "word": " lot",
+          "start": 7919.8,
+          "end": 7919.94,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 7919.94,
+          "end": 7920.18,
+          "probability": 0.999
+        },
+        {
+          "word": " operate",
+          "start": 7920.18,
+          "end": 7920.44,
+          "probability": 0.998
+        },
+        {
+          "word": " that.",
+          "start": 7920.44,
+          "end": 7920.7,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 7921.28,
+      "end": 7923.14,
+      "text": "Now you can run it off Jamie's laptop.",
+      "words": [
+        {
+          "word": " Now",
+          "start": 7921.28,
+          "end": 7921.46,
+          "probability": 0.893
+        },
+        {
+          "word": " you",
+          "start": 7921.46,
+          "end": 7921.68,
+          "probability": 0.909
+        },
+        {
+          "word": " can",
+          "start": 7921.68,
+          "end": 7921.82,
+          "probability": 0.994
+        },
+        {
+          "word": " run",
+          "start": 7921.82,
+          "end": 7921.94,
+          "probability": 0.998
+        },
+        {
+          "word": " it",
+          "start": 7921.94,
+          "end": 7922.06,
+          "probability": 0.994
+        },
+        {
+          "word": " off",
+          "start": 7922.06,
+          "end": 7922.36,
+          "probability": 0.995
+        },
+        {
+          "word": " Jamie's",
+          "start": 7922.36,
+          "end": 7922.94,
+          "probability": 0.945
+        },
+        {
+          "word": " laptop.",
+          "start": 7922.94,
+          "end": 7923.14,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 7923.48,
+      "end": 7926.04,
+      "text": "It's like it becomes a cheaper thing to do.",
+      "words": [
+        {
+          "word": " It's",
+          "start": 7923.48,
+          "end": 7923.66,
+          "probability": 0.587
+        },
+        {
+          "word": " like",
+          "start": 7923.66,
+          "end": 7923.86,
+          "probability": 0.97
+        },
+        {
+          "word": " it",
+          "start": 7923.86,
+          "end": 7924.06,
+          "probability": 0.73
+        },
+        {
+          "word": " becomes",
+          "start": 7924.06,
+          "end": 7924.54,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 7924.54,
+          "end": 7925.26,
+          "probability": 0.997
+        },
+        {
+          "word": " cheaper",
+          "start": 7925.26,
+          "end": 7925.5,
+          "probability": 0.998
+        },
+        {
+          "word": " thing",
+          "start": 7925.5,
+          "end": 7925.66,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 7925.66,
+          "end": 7925.82,
+          "probability": 0.999
+        },
+        {
+          "word": " do.",
+          "start": 7925.82,
+          "end": 7926.04,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 7926.4,
+      "end": 7928.02,
+      "text": "And the other thing that no one seems to be talking about",
+      "words": [
+        {
+          "word": " And",
+          "start": 7926.4,
+          "end": 7926.64,
+          "probability": 0.694
+        },
+        {
+          "word": " the",
+          "start": 7926.64,
+          "end": 7926.74,
+          "probability": 0.991
+        },
+        {
+          "word": " other",
+          "start": 7926.74,
+          "end": 7926.86,
+          "probability": 0.997
+        },
+        {
+          "word": " thing",
+          "start": 7926.86,
+          "end": 7927.02,
+          "probability": 0.991
+        },
+        {
+          "word": " that",
+          "start": 7927.02,
+          "end": 7927.14,
+          "probability": 0.878
+        },
+        {
+          "word": " no",
+          "start": 7927.14,
+          "end": 7927.26,
+          "probability": 0.987
+        },
+        {
+          "word": " one",
+          "start": 7927.26,
+          "end": 7927.36,
+          "probability": 0.969
+        },
+        {
+          "word": " seems",
+          "start": 7927.36,
+          "end": 7927.5,
+          "probability": 0.988
+        },
+        {
+          "word": " to",
+          "start": 7927.5,
+          "end": 7927.62,
+          "probability": 0.999
+        },
+        {
+          "word": " be",
+          "start": 7927.62,
+          "end": 7927.7,
+          "probability": 0.995
+        },
+        {
+          "word": " talking",
+          "start": 7927.7,
+          "end": 7927.86,
+          "probability": 0.996
+        },
+        {
+          "word": " about",
+          "start": 7927.86,
+          "end": 7928.02,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 7928.02,
+      "end": 7929.22,
+      "text": "is like, yeah, they've solved maths.",
+      "words": [
+        {
+          "word": " is",
+          "start": 7928.02,
+          "end": 7928.12,
+          "probability": 0.857
+        },
+        {
+          "word": " like,",
+          "start": 7928.12,
+          "end": 7928.28,
+          "probability": 0.83
+        },
+        {
+          "word": " yeah,",
+          "start": 7928.36,
+          "end": 7928.46,
+          "probability": 0.659
+        },
+        {
+          "word": " they've",
+          "start": 7928.56,
+          "end": 7928.66,
+          "probability": 0.961
+        },
+        {
+          "word": " solved",
+          "start": 7928.66,
+          "end": 7928.8,
+          "probability": 0.975
+        },
+        {
+          "word": " maths.",
+          "start": 7928.8,
+          "end": 7929.22,
+          "probability": 0.914
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 7929.98,
+      "end": 7930.92,
+      "text": "Nevermind maths, what about?",
+      "words": [
+        {
+          "word": " Nevermind",
+          "start": 7929.98,
+          "end": 7930.22,
+          "probability": 0.71
+        },
+        {
+          "word": " maths,",
+          "start": 7930.22,
+          "end": 7930.46,
+          "probability": 0.987
+        },
+        {
+          "word": " what",
+          "start": 7930.7,
+          "end": 7930.78,
+          "probability": 0.987
+        },
+        {
+          "word": " about?",
+          "start": 7930.78,
+          "end": 7930.92,
+          "probability": 0.996
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "id": "passion_08",
+  "clip_start_s": 8855.0,
+  "clip_end_s": 8887.0,
+  "text": "staff their empire. So they taught information and discipline, right? So I think we should teach like the ancient Greeks. We should teach for character. Yeah. Why learn any subject? Well every subject in school is the same subject. It's about attention. Being able to give something your attention. And in this world that we live in now with infinite information out there, it's about strategic ignorance. Pick some things in life and not to give a fuck about. Pick some stuff that you go, I don't know anything about that. It's okay, that's not gonna be my thing. This is gonna be my thing. And finding that...",
+  "segments": [
+    {
+      "id": 0,
+      "start": 8855.52,
+      "end": 8859.86,
+      "text": "staff their empire. So they taught information and discipline, right? So I",
+      "words": [
+        {
+          "word": " staff",
+          "start": 8855.52,
+          "end": 8855.96,
+          "probability": 0.1
+        },
+        {
+          "word": " their",
+          "start": 8855.96,
+          "end": 8856.2,
+          "probability": 0.895
+        },
+        {
+          "word": " empire.",
+          "start": 8856.2,
+          "end": 8856.58,
+          "probability": 0.731
+        },
+        {
+          "word": " So",
+          "start": 8856.9,
+          "end": 8856.96,
+          "probability": 0.9
+        },
+        {
+          "word": " they",
+          "start": 8856.96,
+          "end": 8857.12,
+          "probability": 0.93
+        },
+        {
+          "word": " taught",
+          "start": 8857.12,
+          "end": 8857.26,
+          "probability": 0.933
+        },
+        {
+          "word": " information",
+          "start": 8857.26,
+          "end": 8857.78,
+          "probability": 0.983
+        },
+        {
+          "word": " and",
+          "start": 8857.78,
+          "end": 8858.28,
+          "probability": 0.981
+        },
+        {
+          "word": " discipline,",
+          "start": 8858.28,
+          "end": 8858.6,
+          "probability": 0.993
+        },
+        {
+          "word": " right?",
+          "start": 8858.9,
+          "end": 8858.96,
+          "probability": 0.982
+        },
+        {
+          "word": " So",
+          "start": 8859.2,
+          "end": 8859.46,
+          "probability": 0.9
+        },
+        {
+          "word": " I",
+          "start": 8859.46,
+          "end": 8859.86,
+          "probability": 0.827
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 8859.86,
+      "end": 8863.64,
+      "text": "think we should teach like the ancient Greeks. We should teach for character.",
+      "words": [
+        {
+          "word": " think",
+          "start": 8859.86,
+          "end": 8860.02,
+          "probability": 1.0
+        },
+        {
+          "word": " we",
+          "start": 8860.02,
+          "end": 8860.16,
+          "probability": 0.997
+        },
+        {
+          "word": " should",
+          "start": 8860.16,
+          "end": 8860.3,
+          "probability": 1.0
+        },
+        {
+          "word": " teach",
+          "start": 8860.3,
+          "end": 8860.62,
+          "probability": 0.998
+        },
+        {
+          "word": " like",
+          "start": 8860.62,
+          "end": 8860.96,
+          "probability": 0.851
+        },
+        {
+          "word": " the",
+          "start": 8860.96,
+          "end": 8861.22,
+          "probability": 0.977
+        },
+        {
+          "word": " ancient",
+          "start": 8861.22,
+          "end": 8861.6,
+          "probability": 0.917
+        },
+        {
+          "word": " Greeks.",
+          "start": 8861.6,
+          "end": 8862.02,
+          "probability": 0.977
+        },
+        {
+          "word": " We",
+          "start": 8862.1,
+          "end": 8862.48,
+          "probability": 0.987
+        },
+        {
+          "word": " should",
+          "start": 8862.48,
+          "end": 8862.64,
+          "probability": 0.999
+        },
+        {
+          "word": " teach",
+          "start": 8862.64,
+          "end": 8862.94,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 8862.94,
+          "end": 8863.18,
+          "probability": 0.994
+        },
+        {
+          "word": " character.",
+          "start": 8863.18,
+          "end": 8863.64,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 8864.06,
+      "end": 8867.68,
+      "text": "Yeah. Why learn any subject? Well every subject in school is the same subject.",
+      "words": [
+        {
+          "word": " Yeah.",
+          "start": 8864.06,
+          "end": 8864.12,
+          "probability": 0.525
+        },
+        {
+          "word": " Why",
+          "start": 8864.26,
+          "end": 8864.44,
+          "probability": 0.965
+        },
+        {
+          "word": " learn",
+          "start": 8864.44,
+          "end": 8864.66,
+          "probability": 0.973
+        },
+        {
+          "word": " any",
+          "start": 8864.66,
+          "end": 8864.94,
+          "probability": 0.194
+        },
+        {
+          "word": " subject?",
+          "start": 8864.94,
+          "end": 8865.28,
+          "probability": 0.988
+        },
+        {
+          "word": " Well",
+          "start": 8865.78,
+          "end": 8865.78,
+          "probability": 0.819
+        },
+        {
+          "word": " every",
+          "start": 8865.78,
+          "end": 8866.14,
+          "probability": 0.397
+        },
+        {
+          "word": " subject",
+          "start": 8866.14,
+          "end": 8866.48,
+          "probability": 1.0
+        },
+        {
+          "word": " in",
+          "start": 8866.48,
+          "end": 8866.66,
+          "probability": 0.996
+        },
+        {
+          "word": " school",
+          "start": 8866.66,
+          "end": 8866.82,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 8866.82,
+          "end": 8866.96,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 8866.96,
+          "end": 8867.08,
+          "probability": 0.999
+        },
+        {
+          "word": " same",
+          "start": 8867.08,
+          "end": 8867.26,
+          "probability": 1.0
+        },
+        {
+          "word": " subject.",
+          "start": 8867.26,
+          "end": 8867.68,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8867.9,
+      "end": 8872.58,
+      "text": "It's about attention. Being able to give something your attention. And in this",
+      "words": [
+        {
+          "word": " It's",
+          "start": 8867.9,
+          "end": 8868.22,
+          "probability": 0.993
+        },
+        {
+          "word": " about",
+          "start": 8868.22,
+          "end": 8868.58,
+          "probability": 1.0
+        },
+        {
+          "word": " attention.",
+          "start": 8868.58,
+          "end": 8869.28,
+          "probability": 0.968
+        },
+        {
+          "word": " Being",
+          "start": 8869.64,
+          "end": 8869.76,
+          "probability": 0.991
+        },
+        {
+          "word": " able",
+          "start": 8869.76,
+          "end": 8869.9,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 8869.9,
+          "end": 8870.04,
+          "probability": 0.999
+        },
+        {
+          "word": " give",
+          "start": 8870.04,
+          "end": 8870.22,
+          "probability": 0.999
+        },
+        {
+          "word": " something",
+          "start": 8870.22,
+          "end": 8870.68,
+          "probability": 0.998
+        },
+        {
+          "word": " your",
+          "start": 8870.68,
+          "end": 8871.2,
+          "probability": 0.887
+        },
+        {
+          "word": " attention.",
+          "start": 8871.2,
+          "end": 8871.62,
+          "probability": 0.999
+        },
+        {
+          "word": " And",
+          "start": 8871.94,
+          "end": 8872.14,
+          "probability": 0.983
+        },
+        {
+          "word": " in",
+          "start": 8872.14,
+          "end": 8872.42,
+          "probability": 0.977
+        },
+        {
+          "word": " this",
+          "start": 8872.42,
+          "end": 8872.58,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8872.58,
+      "end": 8875.5,
+      "text": "world that we live in now with infinite information out there, it's about",
+      "words": [
+        {
+          "word": " world",
+          "start": 8872.58,
+          "end": 8872.78,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 8872.78,
+          "end": 8872.9,
+          "probability": 0.931
+        },
+        {
+          "word": " we",
+          "start": 8872.9,
+          "end": 8873.0,
+          "probability": 0.999
+        },
+        {
+          "word": " live",
+          "start": 8873.0,
+          "end": 8873.08,
+          "probability": 0.988
+        },
+        {
+          "word": " in",
+          "start": 8873.08,
+          "end": 8873.2,
+          "probability": 0.995
+        },
+        {
+          "word": " now",
+          "start": 8873.2,
+          "end": 8873.36,
+          "probability": 0.993
+        },
+        {
+          "word": " with",
+          "start": 8873.36,
+          "end": 8873.64,
+          "probability": 0.845
+        },
+        {
+          "word": " infinite",
+          "start": 8873.64,
+          "end": 8874.0,
+          "probability": 0.978
+        },
+        {
+          "word": " information",
+          "start": 8874.0,
+          "end": 8874.48,
+          "probability": 0.999
+        },
+        {
+          "word": " out",
+          "start": 8874.48,
+          "end": 8874.66,
+          "probability": 0.997
+        },
+        {
+          "word": " there,",
+          "start": 8874.66,
+          "end": 8874.9,
+          "probability": 0.999
+        },
+        {
+          "word": " it's",
+          "start": 8874.9,
+          "end": 8875.28,
+          "probability": 0.98
+        },
+        {
+          "word": " about",
+          "start": 8875.28,
+          "end": 8875.5,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 8875.5,
+      "end": 8880.36,
+      "text": "strategic ignorance. Pick some things in life and not to give a fuck about.",
+      "words": [
+        {
+          "word": " strategic",
+          "start": 8875.5,
+          "end": 8876.14,
+          "probability": 0.997
+        },
+        {
+          "word": " ignorance.",
+          "start": 8876.14,
+          "end": 8876.62,
+          "probability": 0.999
+        },
+        {
+          "word": " Pick",
+          "start": 8877.78,
+          "end": 8877.9,
+          "probability": 0.982
+        },
+        {
+          "word": " some",
+          "start": 8877.9,
+          "end": 8878.1,
+          "probability": 0.998
+        },
+        {
+          "word": " things",
+          "start": 8878.1,
+          "end": 8878.3,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 8878.3,
+          "end": 8878.48,
+          "probability": 0.999
+        },
+        {
+          "word": " life",
+          "start": 8878.48,
+          "end": 8878.72,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 8878.72,
+          "end": 8879.34,
+          "probability": 0.772
+        },
+        {
+          "word": " not",
+          "start": 8879.34,
+          "end": 8879.68,
+          "probability": 0.979
+        },
+        {
+          "word": " to",
+          "start": 8879.68,
+          "end": 8879.82,
+          "probability": 0.988
+        },
+        {
+          "word": " give",
+          "start": 8879.82,
+          "end": 8879.9,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 8879.9,
+          "end": 8880.04,
+          "probability": 0.996
+        },
+        {
+          "word": " fuck",
+          "start": 8880.04,
+          "end": 8880.12,
+          "probability": 0.891
+        },
+        {
+          "word": " about.",
+          "start": 8880.12,
+          "end": 8880.36,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 8880.9,
+      "end": 8883.76,
+      "text": "Pick some stuff that you go, I don't know anything about that. It's okay, that's",
+      "words": [
+        {
+          "word": " Pick",
+          "start": 8880.9,
+          "end": 8881.34,
+          "probability": 0.299
+        },
+        {
+          "word": " some",
+          "start": 8881.34,
+          "end": 8881.54,
+          "probability": 0.997
+        },
+        {
+          "word": " stuff",
+          "start": 8881.54,
+          "end": 8881.7,
+          "probability": 0.997
+        },
+        {
+          "word": " that",
+          "start": 8881.7,
+          "end": 8881.82,
+          "probability": 0.977
+        },
+        {
+          "word": " you",
+          "start": 8881.82,
+          "end": 8881.88,
+          "probability": 0.993
+        },
+        {
+          "word": " go,",
+          "start": 8881.88,
+          "end": 8882.04,
+          "probability": 0.956
+        },
+        {
+          "word": " I",
+          "start": 8882.22,
+          "end": 8882.32,
+          "probability": 0.221
+        },
+        {
+          "word": " don't",
+          "start": 8882.32,
+          "end": 8882.46,
+          "probability": 0.998
+        },
+        {
+          "word": " know",
+          "start": 8882.46,
+          "end": 8882.58,
+          "probability": 0.998
+        },
+        {
+          "word": " anything",
+          "start": 8882.58,
+          "end": 8882.86,
+          "probability": 0.996
+        },
+        {
+          "word": " about",
+          "start": 8882.86,
+          "end": 8883.08,
+          "probability": 0.999
+        },
+        {
+          "word": " that.",
+          "start": 8883.08,
+          "end": 8883.28,
+          "probability": 0.991
+        },
+        {
+          "word": " It's",
+          "start": 8883.3,
+          "end": 8883.44,
+          "probability": 0.908
+        },
+        {
+          "word": " okay,",
+          "start": 8883.44,
+          "end": 8883.56,
+          "probability": 0.879
+        },
+        {
+          "word": " that's",
+          "start": 8883.58,
+          "end": 8883.8,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 8883.8,
+      "end": 8886.98,
+      "text": "not gonna be my thing. This is gonna be my thing. And finding that...",
+      "words": [
+        {
+          "word": " not",
+          "start": 8883.8,
+          "end": 8883.86,
+          "probability": 0.068
+        },
+        {
+          "word": " gonna",
+          "start": 8883.86,
+          "end": 8884.0,
+          "probability": 0.293
+        },
+        {
+          "word": " be",
+          "start": 8884.0,
+          "end": 8884.12,
+          "probability": 0.995
+        },
+        {
+          "word": " my",
+          "start": 8884.12,
+          "end": 8884.24,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 8884.24,
+          "end": 8884.5,
+          "probability": 0.999
+        },
+        {
+          "word": " This",
+          "start": 8885.06,
+          "end": 8885.16,
+          "probability": 0.953
+        },
+        {
+          "word": " is",
+          "start": 8885.16,
+          "end": 8885.3,
+          "probability": 0.999
+        },
+        {
+          "word": " gonna",
+          "start": 8885.3,
+          "end": 8885.46,
+          "probability": 0.712
+        },
+        {
+          "word": " be",
+          "start": 8885.46,
+          "end": 8885.62,
+          "probability": 0.999
+        },
+        {
+          "word": " my",
+          "start": 8885.62,
+          "end": 8885.78,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 8885.78,
+          "end": 8886.02,
+          "probability": 0.999
+        },
+        {
+          "word": " And",
+          "start": 8886.18,
+          "end": 8886.2,
+          "probability": 0.943
+        },
+        {
+          "word": " finding",
+          "start": 8886.2,
+          "end": 8886.74,
+          "probability": 0.991
+        },
+        {
+          "word": " that...",
+          "start": 8886.74,
+          "end": 8886.98,
+          "probability": 0.679
+        }
+      ]
+    }
+  ]
+}

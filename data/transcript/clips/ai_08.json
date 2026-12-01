@@ -1,0 +1,520 @@
+{
+  "id": "ai_08",
+  "clip_start_s": 8567.0,
+  "clip_end_s": 8591.0,
+  "text": "and in whatever it means to be a tribal primate and join the hive or be like the people in the Amazon living. I don't know how you feel about it. Like I don't mind AI for admin kind of stuff, but like don't outsource any skill you're not comfortable losing. I don't think we're going to have a say. I think it's a process and I think this process is it started when they made.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 8567.0,
+      "end": 8574.18,
+      "text": "and in whatever it means to be a tribal primate and join the hive or be like the people in",
+      "words": [
+        {
+          "word": " and",
+          "start": 8567.0,
+          "end": 8567.28,
+          "probability": 0.307
+        },
+        {
+          "word": " in",
+          "start": 8567.28,
+          "end": 8567.5,
+          "probability": 0.731
+        },
+        {
+          "word": " whatever",
+          "start": 8567.5,
+          "end": 8567.94,
+          "probability": 0.874
+        },
+        {
+          "word": " it",
+          "start": 8567.94,
+          "end": 8568.16,
+          "probability": 0.99
+        },
+        {
+          "word": " means",
+          "start": 8568.16,
+          "end": 8568.52,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 8568.52,
+          "end": 8568.8,
+          "probability": 0.982
+        },
+        {
+          "word": " be",
+          "start": 8568.8,
+          "end": 8568.98,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 8568.98,
+          "end": 8569.34,
+          "probability": 0.994
+        },
+        {
+          "word": " tribal",
+          "start": 8569.34,
+          "end": 8569.78,
+          "probability": 0.97
+        },
+        {
+          "word": " primate",
+          "start": 8569.78,
+          "end": 8570.4,
+          "probability": 0.995
+        },
+        {
+          "word": " and",
+          "start": 8570.4,
+          "end": 8571.06,
+          "probability": 0.865
+        },
+        {
+          "word": " join",
+          "start": 8571.06,
+          "end": 8571.44,
+          "probability": 0.976
+        },
+        {
+          "word": " the",
+          "start": 8571.44,
+          "end": 8571.64,
+          "probability": 0.959
+        },
+        {
+          "word": " hive",
+          "start": 8571.64,
+          "end": 8572.06,
+          "probability": 0.953
+        },
+        {
+          "word": " or",
+          "start": 8572.06,
+          "end": 8572.76,
+          "probability": 0.55
+        },
+        {
+          "word": " be",
+          "start": 8572.76,
+          "end": 8573.2,
+          "probability": 0.978
+        },
+        {
+          "word": " like",
+          "start": 8573.2,
+          "end": 8573.68,
+          "probability": 0.969
+        },
+        {
+          "word": " the",
+          "start": 8573.68,
+          "end": 8573.88,
+          "probability": 0.986
+        },
+        {
+          "word": " people",
+          "start": 8573.88,
+          "end": 8574.06,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 8574.06,
+          "end": 8574.18,
+          "probability": 0.909
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 8574.18,
+      "end": 8575.12,
+      "text": "the Amazon living.",
+      "words": [
+        {
+          "word": " the",
+          "start": 8574.18,
+          "end": 8574.3,
+          "probability": 0.982
+        },
+        {
+          "word": " Amazon",
+          "start": 8574.3,
+          "end": 8574.7,
+          "probability": 0.815
+        },
+        {
+          "word": " living.",
+          "start": 8574.7,
+          "end": 8575.12,
+          "probability": 0.751
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 8575.12,
+      "end": 8576.1,
+      "text": "I don't know how you feel about it.",
+      "words": [
+        {
+          "word": " I",
+          "start": 8575.12,
+          "end": 8575.2,
+          "probability": 0.492
+        },
+        {
+          "word": " don't",
+          "start": 8575.2,
+          "end": 8575.28,
+          "probability": 0.848
+        },
+        {
+          "word": " know",
+          "start": 8575.28,
+          "end": 8575.34,
+          "probability": 0.926
+        },
+        {
+          "word": " how",
+          "start": 8575.34,
+          "end": 8575.44,
+          "probability": 0.985
+        },
+        {
+          "word": " you",
+          "start": 8575.44,
+          "end": 8575.6,
+          "probability": 0.99
+        },
+        {
+          "word": " feel",
+          "start": 8575.6,
+          "end": 8575.82,
+          "probability": 0.995
+        },
+        {
+          "word": " about",
+          "start": 8575.82,
+          "end": 8575.96,
+          "probability": 0.993
+        },
+        {
+          "word": " it.",
+          "start": 8575.96,
+          "end": 8576.1,
+          "probability": 0.973
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8576.24,
+      "end": 8582.28,
+      "text": "Like I don't mind AI for admin kind of stuff, but like don't outsource any skill you're",
+      "words": [
+        {
+          "word": " Like",
+          "start": 8576.24,
+          "end": 8576.24,
+          "probability": 0.543
+        },
+        {
+          "word": " I",
+          "start": 8576.24,
+          "end": 8576.46,
+          "probability": 0.67
+        },
+        {
+          "word": " don't",
+          "start": 8576.46,
+          "end": 8576.64,
+          "probability": 0.982
+        },
+        {
+          "word": " mind",
+          "start": 8576.64,
+          "end": 8576.84,
+          "probability": 0.998
+        },
+        {
+          "word": " AI",
+          "start": 8576.84,
+          "end": 8577.16,
+          "probability": 0.727
+        },
+        {
+          "word": " for",
+          "start": 8577.16,
+          "end": 8577.54,
+          "probability": 0.756
+        },
+        {
+          "word": " admin",
+          "start": 8577.54,
+          "end": 8578.2,
+          "probability": 0.966
+        },
+        {
+          "word": " kind",
+          "start": 8578.2,
+          "end": 8578.68,
+          "probability": 0.934
+        },
+        {
+          "word": " of",
+          "start": 8578.68,
+          "end": 8578.82,
+          "probability": 0.999
+        },
+        {
+          "word": " stuff,",
+          "start": 8578.82,
+          "end": 8579.12,
+          "probability": 1.0
+        },
+        {
+          "word": " but",
+          "start": 8579.12,
+          "end": 8579.64,
+          "probability": 0.997
+        },
+        {
+          "word": " like",
+          "start": 8579.64,
+          "end": 8579.88,
+          "probability": 0.939
+        },
+        {
+          "word": " don't",
+          "start": 8579.88,
+          "end": 8580.48,
+          "probability": 0.914
+        },
+        {
+          "word": " outsource",
+          "start": 8580.48,
+          "end": 8581.0,
+          "probability": 0.991
+        },
+        {
+          "word": " any",
+          "start": 8581.0,
+          "end": 8581.4,
+          "probability": 0.996
+        },
+        {
+          "word": " skill",
+          "start": 8581.4,
+          "end": 8581.76,
+          "probability": 0.995
+        },
+        {
+          "word": " you're",
+          "start": 8581.76,
+          "end": 8582.28,
+          "probability": 0.948
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8582.28,
+      "end": 8583.24,
+      "text": "not comfortable losing.",
+      "words": [
+        {
+          "word": " not",
+          "start": 8582.28,
+          "end": 8582.42,
+          "probability": 0.999
+        },
+        {
+          "word": " comfortable",
+          "start": 8582.42,
+          "end": 8582.8,
+          "probability": 1.0
+        },
+        {
+          "word": " losing.",
+          "start": 8582.8,
+          "end": 8583.24,
+          "probability": 0.992
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 8584.24,
+      "end": 8585.72,
+      "text": "I don't think we're going to have a say.",
+      "words": [
+        {
+          "word": " I",
+          "start": 8584.24,
+          "end": 8584.28,
+          "probability": 0.992
+        },
+        {
+          "word": " don't",
+          "start": 8584.28,
+          "end": 8584.48,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 8584.48,
+          "end": 8584.62,
+          "probability": 0.998
+        },
+        {
+          "word": " we're",
+          "start": 8584.62,
+          "end": 8584.86,
+          "probability": 0.972
+        },
+        {
+          "word": " going",
+          "start": 8584.86,
+          "end": 8584.94,
+          "probability": 0.726
+        },
+        {
+          "word": " to",
+          "start": 8584.94,
+          "end": 8585.02,
+          "probability": 0.999
+        },
+        {
+          "word": " have",
+          "start": 8585.02,
+          "end": 8585.22,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 8585.22,
+          "end": 8585.44,
+          "probability": 0.984
+        },
+        {
+          "word": " say.",
+          "start": 8585.44,
+          "end": 8585.72,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 8586.24,
+      "end": 8590.98,
+      "text": "I think it's a process and I think this process is it started when they made.",
+      "words": [
+        {
+          "word": " I",
+          "start": 8586.24,
+          "end": 8586.56,
+          "probability": 0.587
+        },
+        {
+          "word": " think",
+          "start": 8586.56,
+          "end": 8586.82,
+          "probability": 0.999
+        },
+        {
+          "word": " it's",
+          "start": 8586.82,
+          "end": 8587.08,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 8587.08,
+          "end": 8587.26,
+          "probability": 0.998
+        },
+        {
+          "word": " process",
+          "start": 8587.26,
+          "end": 8587.7,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 8587.7,
+          "end": 8587.94,
+          "probability": 0.773
+        },
+        {
+          "word": " I",
+          "start": 8587.94,
+          "end": 8588.02,
+          "probability": 0.988
+        },
+        {
+          "word": " think",
+          "start": 8588.02,
+          "end": 8588.18,
+          "probability": 0.999
+        },
+        {
+          "word": " this",
+          "start": 8588.18,
+          "end": 8588.36,
+          "probability": 0.995
+        },
+        {
+          "word": " process",
+          "start": 8588.36,
+          "end": 8588.84,
+          "probability": 0.98
+        },
+        {
+          "word": " is",
+          "start": 8588.84,
+          "end": 8589.12,
+          "probability": 0.807
+        },
+        {
+          "word": " it",
+          "start": 8589.12,
+          "end": 8590.04,
+          "probability": 0.428
+        },
+        {
+          "word": " started",
+          "start": 8590.04,
+          "end": 8590.54,
+          "probability": 0.991
+        },
+        {
+          "word": " when",
+          "start": 8590.54,
+          "end": 8590.8,
+          "probability": 0.958
+        },
+        {
+          "word": " they",
+          "start": 8590.8,
+          "end": 8590.98,
+          "probability": 0.919
+        },
+        {
+          "word": " made.",
+          "start": 8590.98,
+          "end": 8590.98,
+          "probability": 0.31
+        }
+      ]
+    }
+  ]
+}

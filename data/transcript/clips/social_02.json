@@ -1,0 +1,662 @@
+{
+  "id": "social_02",
+  "clip_start_s": 3929.0,
+  "clip_end_s": 3955.0,
+  "text": "And it's really interesting to kind of hold that space for people because you go, people are desperate to feel part of something, to kind of feel alive. Because you laugh with other people, you don't really laugh on your own. You don't laugh looking at stuff on your phone. You laugh when it's like, when you're in the room with other people. It's a signal, it's a social thing. Also, all the time that you're looking at a screen is pulling you away from the time you're with people. So if like, if human interaction was",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3929.0,
+      "end": 3932.76,
+      "text": "And it's really interesting to kind of hold that space for people because you go,",
+      "words": [
+        {
+          "word": " And",
+          "start": 3929.0,
+          "end": 3929.2,
+          "probability": 0.55
+        },
+        {
+          "word": " it's",
+          "start": 3929.2,
+          "end": 3929.78,
+          "probability": 0.979
+        },
+        {
+          "word": " really",
+          "start": 3929.78,
+          "end": 3930.2,
+          "probability": 0.484
+        },
+        {
+          "word": " interesting",
+          "start": 3930.2,
+          "end": 3930.6,
+          "probability": 0.996
+        },
+        {
+          "word": " to",
+          "start": 3930.6,
+          "end": 3930.8,
+          "probability": 0.993
+        },
+        {
+          "word": " kind",
+          "start": 3930.8,
+          "end": 3930.92,
+          "probability": 0.539
+        },
+        {
+          "word": " of",
+          "start": 3930.92,
+          "end": 3931.02,
+          "probability": 0.998
+        },
+        {
+          "word": " hold",
+          "start": 3931.02,
+          "end": 3931.2,
+          "probability": 0.995
+        },
+        {
+          "word": " that",
+          "start": 3931.2,
+          "end": 3931.4,
+          "probability": 0.996
+        },
+        {
+          "word": " space",
+          "start": 3931.4,
+          "end": 3931.68,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 3931.68,
+          "end": 3931.86,
+          "probability": 0.98
+        },
+        {
+          "word": " people",
+          "start": 3931.86,
+          "end": 3932.12,
+          "probability": 0.998
+        },
+        {
+          "word": " because",
+          "start": 3932.12,
+          "end": 3932.36,
+          "probability": 0.635
+        },
+        {
+          "word": " you",
+          "start": 3932.36,
+          "end": 3932.5,
+          "probability": 0.866
+        },
+        {
+          "word": " go,",
+          "start": 3932.5,
+          "end": 3932.76,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3933.2,
+      "end": 3937.2,
+      "text": "people are desperate to feel part of something, to kind of feel alive.",
+      "words": [
+        {
+          "word": " people",
+          "start": 3933.2,
+          "end": 3933.28,
+          "probability": 0.977
+        },
+        {
+          "word": " are",
+          "start": 3933.28,
+          "end": 3933.46,
+          "probability": 0.99
+        },
+        {
+          "word": " desperate",
+          "start": 3933.46,
+          "end": 3933.84,
+          "probability": 0.99
+        },
+        {
+          "word": " to",
+          "start": 3933.84,
+          "end": 3934.26,
+          "probability": 0.987
+        },
+        {
+          "word": " feel",
+          "start": 3934.26,
+          "end": 3934.8,
+          "probability": 0.98
+        },
+        {
+          "word": " part",
+          "start": 3934.8,
+          "end": 3935.14,
+          "probability": 0.941
+        },
+        {
+          "word": " of",
+          "start": 3935.14,
+          "end": 3935.32,
+          "probability": 0.987
+        },
+        {
+          "word": " something,",
+          "start": 3935.32,
+          "end": 3935.42,
+          "probability": 0.877
+        },
+        {
+          "word": " to",
+          "start": 3935.86,
+          "end": 3936.04,
+          "probability": 0.878
+        },
+        {
+          "word": " kind",
+          "start": 3936.04,
+          "end": 3936.34,
+          "probability": 0.919
+        },
+        {
+          "word": " of",
+          "start": 3936.34,
+          "end": 3936.48,
+          "probability": 0.999
+        },
+        {
+          "word": " feel",
+          "start": 3936.48,
+          "end": 3936.62,
+          "probability": 0.996
+        },
+        {
+          "word": " alive.",
+          "start": 3936.62,
+          "end": 3937.2,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3937.8,
+      "end": 3940.02,
+      "text": "Because you laugh with other people, you don't really laugh on your own.",
+      "words": [
+        {
+          "word": " Because",
+          "start": 3937.8,
+          "end": 3938.18,
+          "probability": 0.665
+        },
+        {
+          "word": " you",
+          "start": 3938.18,
+          "end": 3938.32,
+          "probability": 0.992
+        },
+        {
+          "word": " laugh",
+          "start": 3938.32,
+          "end": 3938.52,
+          "probability": 0.987
+        },
+        {
+          "word": " with",
+          "start": 3938.52,
+          "end": 3938.72,
+          "probability": 0.987
+        },
+        {
+          "word": " other",
+          "start": 3938.72,
+          "end": 3938.88,
+          "probability": 0.995
+        },
+        {
+          "word": " people,",
+          "start": 3938.88,
+          "end": 3939.1,
+          "probability": 1.0
+        },
+        {
+          "word": " you",
+          "start": 3939.16,
+          "end": 3939.18,
+          "probability": 0.988
+        },
+        {
+          "word": " don't",
+          "start": 3939.18,
+          "end": 3939.28,
+          "probability": 0.985
+        },
+        {
+          "word": " really",
+          "start": 3939.28,
+          "end": 3939.4,
+          "probability": 0.975
+        },
+        {
+          "word": " laugh",
+          "start": 3939.4,
+          "end": 3939.64,
+          "probability": 0.991
+        },
+        {
+          "word": " on",
+          "start": 3939.64,
+          "end": 3939.76,
+          "probability": 0.989
+        },
+        {
+          "word": " your",
+          "start": 3939.76,
+          "end": 3939.86,
+          "probability": 0.997
+        },
+        {
+          "word": " own.",
+          "start": 3939.86,
+          "end": 3940.02,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 3940.16,
+      "end": 3941.5,
+      "text": "You don't laugh looking at stuff on your phone.",
+      "words": [
+        {
+          "word": " You",
+          "start": 3940.16,
+          "end": 3940.16,
+          "probability": 0.991
+        },
+        {
+          "word": " don't",
+          "start": 3940.16,
+          "end": 3940.3,
+          "probability": 0.989
+        },
+        {
+          "word": " laugh",
+          "start": 3940.3,
+          "end": 3940.56,
+          "probability": 0.975
+        },
+        {
+          "word": " looking",
+          "start": 3940.56,
+          "end": 3940.76,
+          "probability": 0.944
+        },
+        {
+          "word": " at",
+          "start": 3940.76,
+          "end": 3940.92,
+          "probability": 0.984
+        },
+        {
+          "word": " stuff",
+          "start": 3940.92,
+          "end": 3941.0,
+          "probability": 0.995
+        },
+        {
+          "word": " on",
+          "start": 3941.0,
+          "end": 3941.12,
+          "probability": 0.993
+        },
+        {
+          "word": " your",
+          "start": 3941.12,
+          "end": 3941.22,
+          "probability": 0.997
+        },
+        {
+          "word": " phone.",
+          "start": 3941.22,
+          "end": 3941.5,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 3942.02,
+      "end": 3944.6,
+      "text": "You laugh when it's like, when you're in the room with other people.",
+      "words": [
+        {
+          "word": " You",
+          "start": 3942.02,
+          "end": 3942.08,
+          "probability": 0.813
+        },
+        {
+          "word": " laugh",
+          "start": 3942.08,
+          "end": 3942.34,
+          "probability": 0.997
+        },
+        {
+          "word": " when",
+          "start": 3942.34,
+          "end": 3942.48,
+          "probability": 0.977
+        },
+        {
+          "word": " it's",
+          "start": 3942.48,
+          "end": 3942.68,
+          "probability": 0.806
+        },
+        {
+          "word": " like,",
+          "start": 3942.68,
+          "end": 3943.0,
+          "probability": 0.967
+        },
+        {
+          "word": " when",
+          "start": 3943.32,
+          "end": 3943.4,
+          "probability": 0.983
+        },
+        {
+          "word": " you're",
+          "start": 3943.4,
+          "end": 3943.82,
+          "probability": 0.964
+        },
+        {
+          "word": " in",
+          "start": 3943.82,
+          "end": 3943.9,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 3943.9,
+          "end": 3944.0,
+          "probability": 0.969
+        },
+        {
+          "word": " room",
+          "start": 3944.0,
+          "end": 3944.12,
+          "probability": 0.999
+        },
+        {
+          "word": " with",
+          "start": 3944.12,
+          "end": 3944.26,
+          "probability": 0.996
+        },
+        {
+          "word": " other",
+          "start": 3944.26,
+          "end": 3944.38,
+          "probability": 0.998
+        },
+        {
+          "word": " people.",
+          "start": 3944.38,
+          "end": 3944.6,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 3944.72,
+      "end": 3946.0,
+      "text": "It's a signal, it's a social thing.",
+      "words": [
+        {
+          "word": " It's",
+          "start": 3944.72,
+          "end": 3944.78,
+          "probability": 0.98
+        },
+        {
+          "word": " a",
+          "start": 3944.78,
+          "end": 3944.92,
+          "probability": 0.987
+        },
+        {
+          "word": " signal,",
+          "start": 3944.92,
+          "end": 3945.18,
+          "probability": 0.996
+        },
+        {
+          "word": " it's",
+          "start": 3945.28,
+          "end": 3945.38,
+          "probability": 0.993
+        },
+        {
+          "word": " a",
+          "start": 3945.38,
+          "end": 3945.48,
+          "probability": 0.997
+        },
+        {
+          "word": " social",
+          "start": 3945.48,
+          "end": 3945.74,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 3945.74,
+          "end": 3946.0,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 3946.2,
+      "end": 3948.58,
+      "text": "Also, all the time that you're looking at a screen",
+      "words": [
+        {
+          "word": " Also,",
+          "start": 3946.2,
+          "end": 3946.42,
+          "probability": 0.669
+        },
+        {
+          "word": " all",
+          "start": 3946.82,
+          "end": 3947.04,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 3947.04,
+          "end": 3947.22,
+          "probability": 0.995
+        },
+        {
+          "word": " time",
+          "start": 3947.22,
+          "end": 3947.42,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 3947.42,
+          "end": 3947.58,
+          "probability": 0.967
+        },
+        {
+          "word": " you're",
+          "start": 3947.58,
+          "end": 3947.76,
+          "probability": 0.995
+        },
+        {
+          "word": " looking",
+          "start": 3947.76,
+          "end": 3947.94,
+          "probability": 0.999
+        },
+        {
+          "word": " at",
+          "start": 3947.94,
+          "end": 3948.08,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 3948.08,
+          "end": 3948.22,
+          "probability": 0.994
+        },
+        {
+          "word": " screen",
+          "start": 3948.22,
+          "end": 3948.58,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 3948.58,
+      "end": 3951.46,
+      "text": "is pulling you away from the time you're with people.",
+      "words": [
+        {
+          "word": " is",
+          "start": 3948.58,
+          "end": 3949.22,
+          "probability": 0.904
+        },
+        {
+          "word": " pulling",
+          "start": 3949.22,
+          "end": 3949.72,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 3949.72,
+          "end": 3949.94,
+          "probability": 0.999
+        },
+        {
+          "word": " away",
+          "start": 3949.94,
+          "end": 3950.24,
+          "probability": 0.999
+        },
+        {
+          "word": " from",
+          "start": 3950.24,
+          "end": 3950.42,
+          "probability": 0.993
+        },
+        {
+          "word": " the",
+          "start": 3950.42,
+          "end": 3950.54,
+          "probability": 0.995
+        },
+        {
+          "word": " time",
+          "start": 3950.54,
+          "end": 3950.78,
+          "probability": 1.0
+        },
+        {
+          "word": " you're",
+          "start": 3950.78,
+          "end": 3950.96,
+          "probability": 0.973
+        },
+        {
+          "word": " with",
+          "start": 3950.96,
+          "end": 3951.12,
+          "probability": 0.999
+        },
+        {
+          "word": " people.",
+          "start": 3951.12,
+          "end": 3951.46,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 3951.92,
+      "end": 3954.98,
+      "text": "So if like, if human interaction was",
+      "words": [
+        {
+          "word": " So",
+          "start": 3951.92,
+          "end": 3951.96,
+          "probability": 0.962
+        },
+        {
+          "word": " if",
+          "start": 3951.96,
+          "end": 3952.2,
+          "probability": 0.844
+        },
+        {
+          "word": " like,",
+          "start": 3952.2,
+          "end": 3952.42,
+          "probability": 0.579
+        },
+        {
+          "word": " if",
+          "start": 3953.42,
+          "end": 3953.64,
+          "probability": 0.97
+        },
+        {
+          "word": " human",
+          "start": 3953.64,
+          "end": 3953.9,
+          "probability": 0.994
+        },
+        {
+          "word": " interaction",
+          "start": 3953.9,
+          "end": 3954.54,
+          "probability": 0.999
+        },
+        {
+          "word": " was",
+          "start": 3954.54,
+          "end": 3954.98,
+          "probability": 0.984
+        }
+      ]
+    }
+  ]
+}

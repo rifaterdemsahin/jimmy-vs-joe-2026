@@ -1,0 +1,620 @@
+{
+  "id": "passion_06",
+  "clip_start_s": 4045.0,
+  "clip_end_s": 4070.0,
+  "text": "Well you're playing with someone but you've got very strict rules. A relationship is play. Sports play. Everything people are interested in is play. We don't stop playing because we grow old. We grow old because we stop playing. The great thing about our lives is we play all the time. I think we need more of that in our world. We need more play. More like people get so serious. I 100% agree. You know one of the great ways to learn martial arts",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4045.0,
+      "end": 4047.68,
+      "text": "Well you're playing with someone but you've got very strict rules.",
+      "words": [
+        {
+          "word": " Well",
+          "start": 4045.0,
+          "end": 4045.54,
+          "probability": 0.199
+        },
+        {
+          "word": " you're",
+          "start": 4045.54,
+          "end": 4045.76,
+          "probability": 0.658
+        },
+        {
+          "word": " playing",
+          "start": 4045.76,
+          "end": 4045.94,
+          "probability": 0.998
+        },
+        {
+          "word": " with",
+          "start": 4045.94,
+          "end": 4046.12,
+          "probability": 0.995
+        },
+        {
+          "word": " someone",
+          "start": 4046.12,
+          "end": 4046.34,
+          "probability": 0.994
+        },
+        {
+          "word": " but",
+          "start": 4046.34,
+          "end": 4046.48,
+          "probability": 0.529
+        },
+        {
+          "word": " you've",
+          "start": 4046.48,
+          "end": 4046.68,
+          "probability": 0.988
+        },
+        {
+          "word": " got",
+          "start": 4046.68,
+          "end": 4046.8,
+          "probability": 0.999
+        },
+        {
+          "word": " very",
+          "start": 4046.8,
+          "end": 4047.04,
+          "probability": 0.996
+        },
+        {
+          "word": " strict",
+          "start": 4047.04,
+          "end": 4047.32,
+          "probability": 0.995
+        },
+        {
+          "word": " rules.",
+          "start": 4047.32,
+          "end": 4047.68,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4047.82,
+      "end": 4049.76,
+      "text": "A relationship is play.",
+      "words": [
+        {
+          "word": " A",
+          "start": 4047.82,
+          "end": 4048.26,
+          "probability": 0.195
+        },
+        {
+          "word": " relationship",
+          "start": 4048.26,
+          "end": 4048.78,
+          "probability": 0.974
+        },
+        {
+          "word": " is",
+          "start": 4048.78,
+          "end": 4049.3,
+          "probability": 0.996
+        },
+        {
+          "word": " play.",
+          "start": 4049.3,
+          "end": 4049.76,
+          "probability": 0.985
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4050.24,
+      "end": 4051.12,
+      "text": "Sports play.",
+      "words": [
+        {
+          "word": " Sports",
+          "start": 4050.24,
+          "end": 4050.6,
+          "probability": 0.987
+        },
+        {
+          "word": " play.",
+          "start": 4050.6,
+          "end": 4051.12,
+          "probability": 0.762
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4051.6,
+      "end": 4053.66,
+      "text": "Everything people are interested in is play.",
+      "words": [
+        {
+          "word": " Everything",
+          "start": 4051.6,
+          "end": 4051.8,
+          "probability": 0.987
+        },
+        {
+          "word": " people",
+          "start": 4051.8,
+          "end": 4052.78,
+          "probability": 0.765
+        },
+        {
+          "word": " are",
+          "start": 4052.78,
+          "end": 4052.98,
+          "probability": 0.965
+        },
+        {
+          "word": " interested",
+          "start": 4052.98,
+          "end": 4053.16,
+          "probability": 0.993
+        },
+        {
+          "word": " in",
+          "start": 4053.16,
+          "end": 4053.36,
+          "probability": 0.932
+        },
+        {
+          "word": " is",
+          "start": 4053.36,
+          "end": 4053.46,
+          "probability": 0.962
+        },
+        {
+          "word": " play.",
+          "start": 4053.46,
+          "end": 4053.66,
+          "probability": 0.978
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4054.06,
+      "end": 4056.56,
+      "text": "We don't stop playing because we grow old.",
+      "words": [
+        {
+          "word": " We",
+          "start": 4054.06,
+          "end": 4054.14,
+          "probability": 0.992
+        },
+        {
+          "word": " don't",
+          "start": 4054.14,
+          "end": 4055.16,
+          "probability": 0.997
+        },
+        {
+          "word": " stop",
+          "start": 4055.16,
+          "end": 4055.38,
+          "probability": 0.943
+        },
+        {
+          "word": " playing",
+          "start": 4055.38,
+          "end": 4055.68,
+          "probability": 0.998
+        },
+        {
+          "word": " because",
+          "start": 4055.68,
+          "end": 4055.92,
+          "probability": 0.984
+        },
+        {
+          "word": " we",
+          "start": 4055.92,
+          "end": 4056.1,
+          "probability": 0.998
+        },
+        {
+          "word": " grow",
+          "start": 4056.1,
+          "end": 4056.28,
+          "probability": 0.992
+        },
+        {
+          "word": " old.",
+          "start": 4056.28,
+          "end": 4056.56,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4056.68,
+      "end": 4058.02,
+      "text": "We grow old because we stop playing.",
+      "words": [
+        {
+          "word": " We",
+          "start": 4056.68,
+          "end": 4056.74,
+          "probability": 0.985
+        },
+        {
+          "word": " grow",
+          "start": 4056.74,
+          "end": 4056.96,
+          "probability": 0.998
+        },
+        {
+          "word": " old",
+          "start": 4056.96,
+          "end": 4057.2,
+          "probability": 0.999
+        },
+        {
+          "word": " because",
+          "start": 4057.2,
+          "end": 4057.36,
+          "probability": 0.922
+        },
+        {
+          "word": " we",
+          "start": 4057.36,
+          "end": 4057.52,
+          "probability": 0.998
+        },
+        {
+          "word": " stop",
+          "start": 4057.52,
+          "end": 4057.7,
+          "probability": 0.907
+        },
+        {
+          "word": " playing.",
+          "start": 4057.7,
+          "end": 4058.02,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 4058.82,
+      "end": 4062.04,
+      "text": "The great thing about our lives is we play all the time.",
+      "words": [
+        {
+          "word": " The",
+          "start": 4058.82,
+          "end": 4058.86,
+          "probability": 0.975
+        },
+        {
+          "word": " great",
+          "start": 4058.86,
+          "end": 4059.42,
+          "probability": 0.998
+        },
+        {
+          "word": " thing",
+          "start": 4059.42,
+          "end": 4059.6,
+          "probability": 0.991
+        },
+        {
+          "word": " about",
+          "start": 4059.6,
+          "end": 4059.84,
+          "probability": 0.998
+        },
+        {
+          "word": " our",
+          "start": 4059.84,
+          "end": 4060.08,
+          "probability": 0.995
+        },
+        {
+          "word": " lives",
+          "start": 4060.08,
+          "end": 4060.3,
+          "probability": 0.988
+        },
+        {
+          "word": " is",
+          "start": 4060.3,
+          "end": 4060.44,
+          "probability": 0.993
+        },
+        {
+          "word": " we",
+          "start": 4060.44,
+          "end": 4060.64,
+          "probability": 0.879
+        },
+        {
+          "word": " play",
+          "start": 4060.64,
+          "end": 4060.98,
+          "probability": 0.997
+        },
+        {
+          "word": " all",
+          "start": 4060.98,
+          "end": 4061.58,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 4061.58,
+          "end": 4061.78,
+          "probability": 0.982
+        },
+        {
+          "word": " time.",
+          "start": 4061.78,
+          "end": 4062.04,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 4062.52,
+      "end": 4064.32,
+      "text": "I think we need more of that in our world.",
+      "words": [
+        {
+          "word": " I",
+          "start": 4062.52,
+          "end": 4062.62,
+          "probability": 0.993
+        },
+        {
+          "word": " think",
+          "start": 4062.62,
+          "end": 4062.76,
+          "probability": 0.999
+        },
+        {
+          "word": " we",
+          "start": 4062.76,
+          "end": 4062.9,
+          "probability": 0.995
+        },
+        {
+          "word": " need",
+          "start": 4062.9,
+          "end": 4063.06,
+          "probability": 0.998
+        },
+        {
+          "word": " more",
+          "start": 4063.06,
+          "end": 4063.32,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 4063.32,
+          "end": 4063.48,
+          "probability": 0.996
+        },
+        {
+          "word": " that",
+          "start": 4063.48,
+          "end": 4063.64,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 4063.64,
+          "end": 4063.84,
+          "probability": 0.997
+        },
+        {
+          "word": " our",
+          "start": 4063.84,
+          "end": 4064.02,
+          "probability": 0.996
+        },
+        {
+          "word": " world.",
+          "start": 4064.02,
+          "end": 4064.32,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 4064.54,
+      "end": 4065.28,
+      "text": "We need more play.",
+      "words": [
+        {
+          "word": " We",
+          "start": 4064.54,
+          "end": 4064.56,
+          "probability": 0.969
+        },
+        {
+          "word": " need",
+          "start": 4064.56,
+          "end": 4064.74,
+          "probability": 0.997
+        },
+        {
+          "word": " more",
+          "start": 4064.74,
+          "end": 4064.96,
+          "probability": 0.998
+        },
+        {
+          "word": " play.",
+          "start": 4064.96,
+          "end": 4065.28,
+          "probability": 0.864
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 4065.44,
+      "end": 4066.62,
+      "text": "More like people get so serious.",
+      "words": [
+        {
+          "word": " More",
+          "start": 4065.44,
+          "end": 4065.5,
+          "probability": 0.855
+        },
+        {
+          "word": " like",
+          "start": 4065.5,
+          "end": 4065.68,
+          "probability": 0.62
+        },
+        {
+          "word": " people",
+          "start": 4065.68,
+          "end": 4065.9,
+          "probability": 0.982
+        },
+        {
+          "word": " get",
+          "start": 4065.9,
+          "end": 4066.06,
+          "probability": 0.905
+        },
+        {
+          "word": " so",
+          "start": 4066.06,
+          "end": 4066.34,
+          "probability": 0.974
+        },
+        {
+          "word": " serious.",
+          "start": 4066.34,
+          "end": 4066.62,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 4066.86,
+      "end": 4067.1,
+      "text": "I 100% agree.",
+      "words": [
+        {
+          "word": " I",
+          "start": 4066.86,
+          "end": 4066.86,
+          "probability": 0.452
+        },
+        {
+          "word": " 100",
+          "start": 4066.86,
+          "end": 4066.86,
+          "probability": 0.921
+        },
+        {
+          "word": "%",
+          "start": 4066.86,
+          "end": 4066.86,
+          "probability": 0.885
+        },
+        {
+          "word": " agree.",
+          "start": 4066.86,
+          "end": 4067.1,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 4068.22,
+      "end": 4069.98,
+      "text": "You know one of the great ways to learn martial arts",
+      "words": [
+        {
+          "word": " You",
+          "start": 4068.22,
+          "end": 4068.28,
+          "probability": 0.879
+        },
+        {
+          "word": " know",
+          "start": 4068.28,
+          "end": 4068.38,
+          "probability": 0.998
+        },
+        {
+          "word": " one",
+          "start": 4068.38,
+          "end": 4068.46,
+          "probability": 0.777
+        },
+        {
+          "word": " of",
+          "start": 4068.46,
+          "end": 4068.54,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 4068.54,
+          "end": 4068.64,
+          "probability": 0.997
+        },
+        {
+          "word": " great",
+          "start": 4068.64,
+          "end": 4068.8,
+          "probability": 0.991
+        },
+        {
+          "word": " ways",
+          "start": 4068.8,
+          "end": 4069.02,
+          "probability": 0.987
+        },
+        {
+          "word": " to",
+          "start": 4069.02,
+          "end": 4069.2,
+          "probability": 0.996
+        },
+        {
+          "word": " learn",
+          "start": 4069.2,
+          "end": 4069.44,
+          "probability": 0.997
+        },
+        {
+          "word": " martial",
+          "start": 4069.44,
+          "end": 4069.76,
+          "probability": 0.993
+        },
+        {
+          "word": " arts",
+          "start": 4069.76,
+          "end": 4069.98,
+          "probability": 0.624
+        }
+      ]
+    }
+  ]
+}

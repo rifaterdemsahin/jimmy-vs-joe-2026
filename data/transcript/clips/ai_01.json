@@ -1,0 +1,534 @@
+{
+  "id": "ai_01",
+  "clip_start_s": 573.0,
+  "clip_end_s": 600.0,
+  "text": "on this right so I don't think I don't think we were created in God's image but I think we so wanted there to be a God that we created one in our image I'm going to describe something to you it's all-powerful all-knowing it can create miracles and it lives in a cloud now am I talking about God or AI and both Hegel and Nietzsche got to this 150 years ago they they they went well is",
+  "segments": [
+    {
+      "id": 0,
+      "start": 573.0,
+      "end": 578.76,
+      "text": "on this right so I don't think I don't think we were created in God's image but",
+      "words": [
+        {
+          "word": " on",
+          "start": 573.0,
+          "end": 573.24,
+          "probability": 0.542
+        },
+        {
+          "word": " this",
+          "start": 573.24,
+          "end": 573.4,
+          "probability": 0.992
+        },
+        {
+          "word": " right",
+          "start": 573.4,
+          "end": 573.58,
+          "probability": 0.48
+        },
+        {
+          "word": " so",
+          "start": 573.58,
+          "end": 573.74,
+          "probability": 0.594
+        },
+        {
+          "word": " I",
+          "start": 573.74,
+          "end": 574.0,
+          "probability": 0.924
+        },
+        {
+          "word": " don't",
+          "start": 574.0,
+          "end": 574.28,
+          "probability": 0.783
+        },
+        {
+          "word": " think",
+          "start": 574.28,
+          "end": 574.58,
+          "probability": 0.998
+        },
+        {
+          "word": " I",
+          "start": 574.58,
+          "end": 575.64,
+          "probability": 0.706
+        },
+        {
+          "word": " don't",
+          "start": 575.64,
+          "end": 575.76,
+          "probability": 0.993
+        },
+        {
+          "word": " think",
+          "start": 575.76,
+          "end": 575.88,
+          "probability": 0.999
+        },
+        {
+          "word": " we",
+          "start": 575.88,
+          "end": 576.04,
+          "probability": 0.999
+        },
+        {
+          "word": " were",
+          "start": 576.04,
+          "end": 576.18,
+          "probability": 0.993
+        },
+        {
+          "word": " created",
+          "start": 576.18,
+          "end": 576.56,
+          "probability": 0.983
+        },
+        {
+          "word": " in",
+          "start": 576.56,
+          "end": 576.76,
+          "probability": 0.999
+        },
+        {
+          "word": " God's",
+          "start": 576.76,
+          "end": 577.6,
+          "probability": 0.996
+        },
+        {
+          "word": " image",
+          "start": 577.6,
+          "end": 577.6,
+          "probability": 0.994
+        },
+        {
+          "word": " but",
+          "start": 577.6,
+          "end": 578.76,
+          "probability": 0.45
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 578.76,
+      "end": 583.54,
+      "text": "I think we so wanted there to be a God that we created one in our image I'm",
+      "words": [
+        {
+          "word": " I",
+          "start": 578.76,
+          "end": 578.96,
+          "probability": 0.984
+        },
+        {
+          "word": " think",
+          "start": 578.96,
+          "end": 579.16,
+          "probability": 0.999
+        },
+        {
+          "word": " we",
+          "start": 579.16,
+          "end": 579.36,
+          "probability": 0.999
+        },
+        {
+          "word": " so",
+          "start": 579.36,
+          "end": 579.64,
+          "probability": 0.992
+        },
+        {
+          "word": " wanted",
+          "start": 579.64,
+          "end": 580.08,
+          "probability": 0.997
+        },
+        {
+          "word": " there",
+          "start": 580.08,
+          "end": 580.28,
+          "probability": 0.995
+        },
+        {
+          "word": " to",
+          "start": 580.28,
+          "end": 580.44,
+          "probability": 1.0
+        },
+        {
+          "word": " be",
+          "start": 580.44,
+          "end": 580.62,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 580.62,
+          "end": 580.78,
+          "probability": 0.998
+        },
+        {
+          "word": " God",
+          "start": 580.78,
+          "end": 581.08,
+          "probability": 0.735
+        },
+        {
+          "word": " that",
+          "start": 581.08,
+          "end": 581.62,
+          "probability": 0.951
+        },
+        {
+          "word": " we",
+          "start": 581.62,
+          "end": 581.8,
+          "probability": 0.999
+        },
+        {
+          "word": " created",
+          "start": 581.8,
+          "end": 582.24,
+          "probability": 0.999
+        },
+        {
+          "word": " one",
+          "start": 582.24,
+          "end": 582.48,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 582.48,
+          "end": 582.7,
+          "probability": 0.999
+        },
+        {
+          "word": " our",
+          "start": 582.7,
+          "end": 582.94,
+          "probability": 0.996
+        },
+        {
+          "word": " image",
+          "start": 582.94,
+          "end": 583.3,
+          "probability": 0.999
+        },
+        {
+          "word": " I'm",
+          "start": 583.3,
+          "end": 583.54,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 583.54,
+      "end": 588.02,
+      "text": "going to describe something to you it's all-powerful all-knowing it can create",
+      "words": [
+        {
+          "word": " going",
+          "start": 583.54,
+          "end": 583.6,
+          "probability": 0.572
+        },
+        {
+          "word": " to",
+          "start": 583.6,
+          "end": 583.7,
+          "probability": 1.0
+        },
+        {
+          "word": " describe",
+          "start": 583.7,
+          "end": 584.0,
+          "probability": 0.998
+        },
+        {
+          "word": " something",
+          "start": 584.0,
+          "end": 584.3,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 584.3,
+          "end": 584.5,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 584.5,
+          "end": 584.7,
+          "probability": 1.0
+        },
+        {
+          "word": " it's",
+          "start": 584.7,
+          "end": 585.2,
+          "probability": 0.951
+        },
+        {
+          "word": " all",
+          "start": 585.2,
+          "end": 585.32,
+          "probability": 0.999
+        },
+        {
+          "word": "-powerful",
+          "start": 585.32,
+          "end": 585.74,
+          "probability": 0.794
+        },
+        {
+          "word": " all",
+          "start": 585.74,
+          "end": 586.54,
+          "probability": 0.953
+        },
+        {
+          "word": "-knowing",
+          "start": 586.54,
+          "end": 587.0,
+          "probability": 0.947
+        },
+        {
+          "word": " it",
+          "start": 587.0,
+          "end": 587.38,
+          "probability": 0.987
+        },
+        {
+          "word": " can",
+          "start": 587.38,
+          "end": 587.6,
+          "probability": 0.999
+        },
+        {
+          "word": " create",
+          "start": 587.6,
+          "end": 588.02,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 588.02,
+      "end": 594.84,
+      "text": "miracles and it lives in a cloud now am I talking about God or AI and both",
+      "words": [
+        {
+          "word": " miracles",
+          "start": 588.02,
+          "end": 588.44,
+          "probability": 0.995
+        },
+        {
+          "word": " and",
+          "start": 588.44,
+          "end": 588.74,
+          "probability": 0.999
+        },
+        {
+          "word": " it",
+          "start": 588.74,
+          "end": 588.84,
+          "probability": 0.998
+        },
+        {
+          "word": " lives",
+          "start": 588.84,
+          "end": 588.98,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 588.98,
+          "end": 589.1,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 589.1,
+          "end": 589.28,
+          "probability": 0.999
+        },
+        {
+          "word": " cloud",
+          "start": 589.28,
+          "end": 590.06,
+          "probability": 0.999
+        },
+        {
+          "word": " now",
+          "start": 590.06,
+          "end": 592.04,
+          "probability": 0.506
+        },
+        {
+          "word": " am",
+          "start": 592.04,
+          "end": 592.44,
+          "probability": 0.629
+        },
+        {
+          "word": " I",
+          "start": 592.44,
+          "end": 592.56,
+          "probability": 0.792
+        },
+        {
+          "word": " talking",
+          "start": 592.56,
+          "end": 592.82,
+          "probability": 0.927
+        },
+        {
+          "word": " about",
+          "start": 592.82,
+          "end": 593.08,
+          "probability": 1.0
+        },
+        {
+          "word": " God",
+          "start": 593.08,
+          "end": 593.36,
+          "probability": 0.959
+        },
+        {
+          "word": " or",
+          "start": 593.36,
+          "end": 593.54,
+          "probability": 0.971
+        },
+        {
+          "word": " AI",
+          "start": 593.54,
+          "end": 593.78,
+          "probability": 0.957
+        },
+        {
+          "word": " and",
+          "start": 593.78,
+          "end": 594.24,
+          "probability": 0.967
+        },
+        {
+          "word": " both",
+          "start": 594.24,
+          "end": 594.84,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 594.84,
+      "end": 599.92,
+      "text": "Hegel and Nietzsche got to this 150 years ago they they they went well is",
+      "words": [
+        {
+          "word": " Hegel",
+          "start": 594.84,
+          "end": 595.14,
+          "probability": 0.513
+        },
+        {
+          "word": " and",
+          "start": 595.14,
+          "end": 595.32,
+          "probability": 0.988
+        },
+        {
+          "word": " Nietzsche",
+          "start": 595.32,
+          "end": 595.52,
+          "probability": 0.985
+        },
+        {
+          "word": " got",
+          "start": 595.52,
+          "end": 595.72,
+          "probability": 0.987
+        },
+        {
+          "word": " to",
+          "start": 595.72,
+          "end": 595.88,
+          "probability": 0.947
+        },
+        {
+          "word": " this",
+          "start": 595.88,
+          "end": 596.16,
+          "probability": 0.997
+        },
+        {
+          "word": " 150",
+          "start": 596.16,
+          "end": 596.68,
+          "probability": 0.85
+        },
+        {
+          "word": " years",
+          "start": 596.68,
+          "end": 597.34,
+          "probability": 0.997
+        },
+        {
+          "word": " ago",
+          "start": 597.34,
+          "end": 597.58,
+          "probability": 0.998
+        },
+        {
+          "word": " they",
+          "start": 597.58,
+          "end": 597.9,
+          "probability": 0.082
+        },
+        {
+          "word": " they",
+          "start": 597.9,
+          "end": 598.24,
+          "probability": 0.644
+        },
+        {
+          "word": " they",
+          "start": 598.24,
+          "end": 598.56,
+          "probability": 0.865
+        },
+        {
+          "word": " went",
+          "start": 598.56,
+          "end": 598.72,
+          "probability": 0.88
+        },
+        {
+          "word": " well",
+          "start": 598.72,
+          "end": 599.06,
+          "probability": 0.624
+        },
+        {
+          "word": " is",
+          "start": 599.06,
+          "end": 599.92,
+          "probability": 0.622
+        }
+      ]
+    }
+  ]
+}

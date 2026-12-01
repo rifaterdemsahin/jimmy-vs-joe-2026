@@ -1,0 +1,692 @@
+{
+  "id": "addiction_06",
+  "clip_start_s": 4543.0,
+  "clip_end_s": 4569.0,
+  "text": "Like tomorrow is going to be slightly fucked up. So that thing of like, what could I do today that I would be super happy I did tomorrow? Like giving a gift to your future self. Like that thing of you'll look back on your life and whether it's with regret or nostalgia depends what you do today. Like that's too big to think about on your deathbed. But I could think about tomorrow. Like that chunking it down and going right, well if I write some jokes today and I test them tonight, I'll be so pleased I did that tomorrow.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4543.0,
+      "end": 4545.16,
+      "text": "Like tomorrow is going to be slightly fucked up.",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4543.0,
+          "end": 4543.44,
+          "probability": 0.158
+        },
+        {
+          "word": " tomorrow",
+          "start": 4543.44,
+          "end": 4543.64,
+          "probability": 0.507
+        },
+        {
+          "word": " is",
+          "start": 4543.64,
+          "end": 4543.74,
+          "probability": 0.521
+        },
+        {
+          "word": " going",
+          "start": 4543.74,
+          "end": 4543.86,
+          "probability": 0.587
+        },
+        {
+          "word": " to",
+          "start": 4543.86,
+          "end": 4543.92,
+          "probability": 0.998
+        },
+        {
+          "word": " be",
+          "start": 4543.92,
+          "end": 4544.06,
+          "probability": 0.997
+        },
+        {
+          "word": " slightly",
+          "start": 4544.06,
+          "end": 4544.58,
+          "probability": 0.992
+        },
+        {
+          "word": " fucked",
+          "start": 4544.58,
+          "end": 4544.76,
+          "probability": 0.843
+        },
+        {
+          "word": " up.",
+          "start": 4544.76,
+          "end": 4545.16,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4545.48,
+      "end": 4549.74,
+      "text": "So that thing of like, what could I do today that I would be super happy I did tomorrow?",
+      "words": [
+        {
+          "word": " So",
+          "start": 4545.48,
+          "end": 4545.52,
+          "probability": 0.857
+        },
+        {
+          "word": " that",
+          "start": 4545.52,
+          "end": 4545.82,
+          "probability": 0.855
+        },
+        {
+          "word": " thing",
+          "start": 4545.82,
+          "end": 4545.96,
+          "probability": 0.98
+        },
+        {
+          "word": " of",
+          "start": 4545.96,
+          "end": 4546.06,
+          "probability": 0.872
+        },
+        {
+          "word": " like,",
+          "start": 4546.06,
+          "end": 4546.18,
+          "probability": 0.864
+        },
+        {
+          "word": " what",
+          "start": 4546.22,
+          "end": 4546.36,
+          "probability": 0.786
+        },
+        {
+          "word": " could",
+          "start": 4546.36,
+          "end": 4546.52,
+          "probability": 0.936
+        },
+        {
+          "word": " I",
+          "start": 4546.52,
+          "end": 4546.62,
+          "probability": 0.995
+        },
+        {
+          "word": " do",
+          "start": 4546.62,
+          "end": 4546.8,
+          "probability": 0.999
+        },
+        {
+          "word": " today",
+          "start": 4546.8,
+          "end": 4547.28,
+          "probability": 0.997
+        },
+        {
+          "word": " that",
+          "start": 4547.28,
+          "end": 4548.1,
+          "probability": 0.764
+        },
+        {
+          "word": " I",
+          "start": 4548.1,
+          "end": 4548.22,
+          "probability": 0.995
+        },
+        {
+          "word": " would",
+          "start": 4548.22,
+          "end": 4548.36,
+          "probability": 0.949
+        },
+        {
+          "word": " be",
+          "start": 4548.36,
+          "end": 4548.52,
+          "probability": 0.999
+        },
+        {
+          "word": " super",
+          "start": 4548.52,
+          "end": 4548.68,
+          "probability": 0.999
+        },
+        {
+          "word": " happy",
+          "start": 4548.68,
+          "end": 4548.98,
+          "probability": 0.987
+        },
+        {
+          "word": " I",
+          "start": 4548.98,
+          "end": 4549.16,
+          "probability": 0.974
+        },
+        {
+          "word": " did",
+          "start": 4549.16,
+          "end": 4549.3,
+          "probability": 0.999
+        },
+        {
+          "word": " tomorrow?",
+          "start": 4549.3,
+          "end": 4549.74,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4550.26,
+      "end": 4551.9,
+      "text": "Like giving a gift to your future self.",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4550.26,
+          "end": 4550.28,
+          "probability": 0.979
+        },
+        {
+          "word": " giving",
+          "start": 4550.28,
+          "end": 4550.56,
+          "probability": 0.95
+        },
+        {
+          "word": " a",
+          "start": 4550.56,
+          "end": 4550.76,
+          "probability": 0.998
+        },
+        {
+          "word": " gift",
+          "start": 4550.76,
+          "end": 4550.92,
+          "probability": 0.997
+        },
+        {
+          "word": " to",
+          "start": 4550.92,
+          "end": 4551.1,
+          "probability": 0.998
+        },
+        {
+          "word": " your",
+          "start": 4551.1,
+          "end": 4551.24,
+          "probability": 0.998
+        },
+        {
+          "word": " future",
+          "start": 4551.24,
+          "end": 4551.48,
+          "probability": 0.999
+        },
+        {
+          "word": " self.",
+          "start": 4551.48,
+          "end": 4551.9,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4552.32,
+      "end": 4556.74,
+      "text": "Like that thing of you'll look back on your life and whether it's with regret or nostalgia",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4552.32,
+          "end": 4552.38,
+          "probability": 0.911
+        },
+        {
+          "word": " that",
+          "start": 4552.38,
+          "end": 4552.52,
+          "probability": 0.971
+        },
+        {
+          "word": " thing",
+          "start": 4552.52,
+          "end": 4552.68,
+          "probability": 0.997
+        },
+        {
+          "word": " of",
+          "start": 4552.68,
+          "end": 4552.84,
+          "probability": 0.99
+        },
+        {
+          "word": " you'll",
+          "start": 4552.84,
+          "end": 4553.36,
+          "probability": 0.738
+        },
+        {
+          "word": " look",
+          "start": 4553.36,
+          "end": 4553.5,
+          "probability": 0.998
+        },
+        {
+          "word": " back",
+          "start": 4553.5,
+          "end": 4553.7,
+          "probability": 0.999
+        },
+        {
+          "word": " on",
+          "start": 4553.7,
+          "end": 4553.9,
+          "probability": 0.998
+        },
+        {
+          "word": " your",
+          "start": 4553.9,
+          "end": 4554.02,
+          "probability": 0.998
+        },
+        {
+          "word": " life",
+          "start": 4554.02,
+          "end": 4554.28,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 4554.28,
+          "end": 4554.4,
+          "probability": 0.83
+        },
+        {
+          "word": " whether",
+          "start": 4554.4,
+          "end": 4554.6,
+          "probability": 0.994
+        },
+        {
+          "word": " it's",
+          "start": 4554.6,
+          "end": 4554.96,
+          "probability": 0.997
+        },
+        {
+          "word": " with",
+          "start": 4554.96,
+          "end": 4555.24,
+          "probability": 0.998
+        },
+        {
+          "word": " regret",
+          "start": 4555.24,
+          "end": 4555.92,
+          "probability": 0.992
+        },
+        {
+          "word": " or",
+          "start": 4555.92,
+          "end": 4556.16,
+          "probability": 0.994
+        },
+        {
+          "word": " nostalgia",
+          "start": 4556.16,
+          "end": 4556.74,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4556.74,
+      "end": 4557.98,
+      "text": "depends what you do today.",
+      "words": [
+        {
+          "word": " depends",
+          "start": 4556.74,
+          "end": 4557.12,
+          "probability": 0.828
+        },
+        {
+          "word": " what",
+          "start": 4557.12,
+          "end": 4557.34,
+          "probability": 0.755
+        },
+        {
+          "word": " you",
+          "start": 4557.34,
+          "end": 4557.46,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 4557.46,
+          "end": 4557.62,
+          "probability": 0.998
+        },
+        {
+          "word": " today.",
+          "start": 4557.62,
+          "end": 4557.98,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4558.54,
+      "end": 4561.18,
+      "text": "Like that's too big to think about on your deathbed.",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4558.54,
+          "end": 4558.64,
+          "probability": 0.808
+        },
+        {
+          "word": " that's",
+          "start": 4558.64,
+          "end": 4559.0,
+          "probability": 0.928
+        },
+        {
+          "word": " too",
+          "start": 4559.0,
+          "end": 4559.14,
+          "probability": 0.997
+        },
+        {
+          "word": " big",
+          "start": 4559.14,
+          "end": 4559.32,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 4559.32,
+          "end": 4559.52,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 4559.52,
+          "end": 4559.68,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 4559.68,
+          "end": 4559.96,
+          "probability": 0.999
+        },
+        {
+          "word": " on",
+          "start": 4559.96,
+          "end": 4560.32,
+          "probability": 0.987
+        },
+        {
+          "word": " your",
+          "start": 4560.32,
+          "end": 4560.64,
+          "probability": 0.752
+        },
+        {
+          "word": " deathbed.",
+          "start": 4560.64,
+          "end": 4561.18,
+          "probability": 0.781
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 4561.62,
+      "end": 4562.82,
+      "text": "But I could think about tomorrow.",
+      "words": [
+        {
+          "word": " But",
+          "start": 4561.62,
+          "end": 4561.88,
+          "probability": 0.995
+        },
+        {
+          "word": " I",
+          "start": 4561.88,
+          "end": 4561.96,
+          "probability": 0.995
+        },
+        {
+          "word": " could",
+          "start": 4561.96,
+          "end": 4562.06,
+          "probability": 0.805
+        },
+        {
+          "word": " think",
+          "start": 4562.06,
+          "end": 4562.16,
+          "probability": 0.998
+        },
+        {
+          "word": " about",
+          "start": 4562.16,
+          "end": 4562.32,
+          "probability": 0.996
+        },
+        {
+          "word": " tomorrow.",
+          "start": 4562.32,
+          "end": 4562.82,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 4563.64,
+      "end": 4566.96,
+      "text": "Like that chunking it down and going right, well if I write some jokes today and I test",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4563.64,
+          "end": 4563.66,
+          "probability": 0.986
+        },
+        {
+          "word": " that",
+          "start": 4563.66,
+          "end": 4563.92,
+          "probability": 0.854
+        },
+        {
+          "word": " chunking",
+          "start": 4563.92,
+          "end": 4564.48,
+          "probability": 0.926
+        },
+        {
+          "word": " it",
+          "start": 4564.48,
+          "end": 4564.6,
+          "probability": 0.997
+        },
+        {
+          "word": " down",
+          "start": 4564.6,
+          "end": 4564.78,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 4564.78,
+          "end": 4564.9,
+          "probability": 0.956
+        },
+        {
+          "word": " going",
+          "start": 4564.9,
+          "end": 4565.02,
+          "probability": 0.993
+        },
+        {
+          "word": " right,",
+          "start": 4565.02,
+          "end": 4565.18,
+          "probability": 0.309
+        },
+        {
+          "word": " well",
+          "start": 4565.28,
+          "end": 4565.3,
+          "probability": 0.929
+        },
+        {
+          "word": " if",
+          "start": 4565.3,
+          "end": 4565.42,
+          "probability": 0.626
+        },
+        {
+          "word": " I",
+          "start": 4565.42,
+          "end": 4565.54,
+          "probability": 0.993
+        },
+        {
+          "word": " write",
+          "start": 4565.54,
+          "end": 4565.74,
+          "probability": 0.997
+        },
+        {
+          "word": " some",
+          "start": 4565.74,
+          "end": 4565.9,
+          "probability": 0.999
+        },
+        {
+          "word": " jokes",
+          "start": 4565.9,
+          "end": 4566.16,
+          "probability": 0.999
+        },
+        {
+          "word": " today",
+          "start": 4566.16,
+          "end": 4566.46,
+          "probability": 0.996
+        },
+        {
+          "word": " and",
+          "start": 4566.46,
+          "end": 4566.6,
+          "probability": 0.953
+        },
+        {
+          "word": " I",
+          "start": 4566.6,
+          "end": 4566.72,
+          "probability": 0.993
+        },
+        {
+          "word": " test",
+          "start": 4566.72,
+          "end": 4566.96,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 4566.96,
+      "end": 4568.98,
+      "text": "them tonight, I'll be so pleased I did that tomorrow.",
+      "words": [
+        {
+          "word": " them",
+          "start": 4566.96,
+          "end": 4567.18,
+          "probability": 0.993
+        },
+        {
+          "word": " tonight,",
+          "start": 4567.18,
+          "end": 4567.54,
+          "probability": 0.999
+        },
+        {
+          "word": " I'll",
+          "start": 4567.82,
+          "end": 4567.96,
+          "probability": 0.941
+        },
+        {
+          "word": " be",
+          "start": 4567.96,
+          "end": 4568.02,
+          "probability": 0.999
+        },
+        {
+          "word": " so",
+          "start": 4568.02,
+          "end": 4568.14,
+          "probability": 0.999
+        },
+        {
+          "word": " pleased",
+          "start": 4568.14,
+          "end": 4568.4,
+          "probability": 0.998
+        },
+        {
+          "word": " I",
+          "start": 4568.4,
+          "end": 4568.54,
+          "probability": 0.918
+        },
+        {
+          "word": " did",
+          "start": 4568.54,
+          "end": 4568.66,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 4568.66,
+          "end": 4568.82,
+          "probability": 0.998
+        },
+        {
+          "word": " tomorrow.",
+          "start": 4568.82,
+          "end": 4568.98,
+          "probability": 0.984
+        }
+      ]
+    }
+  ]
+}

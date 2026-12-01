@@ -1,0 +1,686 @@
+{
+  "id": "social_06",
+  "clip_start_s": 7651.0,
+  "clip_end_s": 7677.0,
+  "text": "Well it's that weird thing isn't it where you go it's the convenience of this stuff. I had this kind of take on it like it's a little bit all over the place but the idea that you go it's the nets and webs right that's what we're talking about the internet and the worldwide web but what are nets and webs? They're things that capture you right and there used to be a thing when I was a kid when we would talk about like Amazonian people or whatever would and some brave explorer would go there and they're trying to take their photo.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7651.0,
+      "end": 7654.98,
+      "text": "Well it's that weird thing isn't it where you go it's the convenience of this stuff.",
+      "words": [
+        {
+          "word": " Well",
+          "start": 7651.0,
+          "end": 7651.24,
+          "probability": 0.739
+        },
+        {
+          "word": " it's",
+          "start": 7651.24,
+          "end": 7651.44,
+          "probability": 0.782
+        },
+        {
+          "word": " that",
+          "start": 7651.44,
+          "end": 7651.6,
+          "probability": 0.981
+        },
+        {
+          "word": " weird",
+          "start": 7651.6,
+          "end": 7651.86,
+          "probability": 0.992
+        },
+        {
+          "word": " thing",
+          "start": 7651.86,
+          "end": 7652.08,
+          "probability": 0.988
+        },
+        {
+          "word": " isn't",
+          "start": 7652.08,
+          "end": 7652.2,
+          "probability": 0.767
+        },
+        {
+          "word": " it",
+          "start": 7652.2,
+          "end": 7652.28,
+          "probability": 0.96
+        },
+        {
+          "word": " where",
+          "start": 7652.28,
+          "end": 7652.4,
+          "probability": 0.597
+        },
+        {
+          "word": " you",
+          "start": 7652.4,
+          "end": 7652.54,
+          "probability": 0.991
+        },
+        {
+          "word": " go",
+          "start": 7652.54,
+          "end": 7652.82,
+          "probability": 0.996
+        },
+        {
+          "word": " it's",
+          "start": 7652.82,
+          "end": 7653.68,
+          "probability": 0.789
+        },
+        {
+          "word": " the",
+          "start": 7653.68,
+          "end": 7653.86,
+          "probability": 0.561
+        },
+        {
+          "word": " convenience",
+          "start": 7653.86,
+          "end": 7654.32,
+          "probability": 0.994
+        },
+        {
+          "word": " of",
+          "start": 7654.32,
+          "end": 7654.54,
+          "probability": 0.998
+        },
+        {
+          "word": " this",
+          "start": 7654.54,
+          "end": 7654.68,
+          "probability": 0.987
+        },
+        {
+          "word": " stuff.",
+          "start": 7654.68,
+          "end": 7654.98,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7655.3,
+      "end": 7659.42,
+      "text": "I had this kind of take on it like it's a little bit all over the place but the idea that you go",
+      "words": [
+        {
+          "word": " I",
+          "start": 7655.3,
+          "end": 7655.38,
+          "probability": 0.991
+        },
+        {
+          "word": " had",
+          "start": 7655.38,
+          "end": 7655.48,
+          "probability": 0.878
+        },
+        {
+          "word": " this",
+          "start": 7655.48,
+          "end": 7655.64,
+          "probability": 0.997
+        },
+        {
+          "word": " kind",
+          "start": 7655.64,
+          "end": 7655.82,
+          "probability": 0.892
+        },
+        {
+          "word": " of",
+          "start": 7655.82,
+          "end": 7655.92,
+          "probability": 0.998
+        },
+        {
+          "word": " take",
+          "start": 7655.92,
+          "end": 7656.1,
+          "probability": 0.996
+        },
+        {
+          "word": " on",
+          "start": 7656.1,
+          "end": 7656.22,
+          "probability": 0.998
+        },
+        {
+          "word": " it",
+          "start": 7656.22,
+          "end": 7656.32,
+          "probability": 0.994
+        },
+        {
+          "word": " like",
+          "start": 7656.32,
+          "end": 7656.5,
+          "probability": 0.548
+        },
+        {
+          "word": " it's",
+          "start": 7656.5,
+          "end": 7656.9,
+          "probability": 0.976
+        },
+        {
+          "word": " a",
+          "start": 7656.9,
+          "end": 7656.98,
+          "probability": 0.807
+        },
+        {
+          "word": " little",
+          "start": 7656.98,
+          "end": 7657.12,
+          "probability": 0.997
+        },
+        {
+          "word": " bit",
+          "start": 7657.12,
+          "end": 7657.34,
+          "probability": 0.998
+        },
+        {
+          "word": " all",
+          "start": 7657.34,
+          "end": 7657.9,
+          "probability": 0.994
+        },
+        {
+          "word": " over",
+          "start": 7657.9,
+          "end": 7658.06,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7658.06,
+          "end": 7658.16,
+          "probability": 0.999
+        },
+        {
+          "word": " place",
+          "start": 7658.16,
+          "end": 7658.32,
+          "probability": 1.0
+        },
+        {
+          "word": " but",
+          "start": 7658.32,
+          "end": 7658.48,
+          "probability": 0.774
+        },
+        {
+          "word": " the",
+          "start": 7658.48,
+          "end": 7658.6,
+          "probability": 0.997
+        },
+        {
+          "word": " idea",
+          "start": 7658.6,
+          "end": 7658.82,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 7658.82,
+          "end": 7658.96,
+          "probability": 0.992
+        },
+        {
+          "word": " you",
+          "start": 7658.96,
+          "end": 7659.06,
+          "probability": 0.997
+        },
+        {
+          "word": " go",
+          "start": 7659.06,
+          "end": 7659.42,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7660.16,
+      "end": 7663.52,
+      "text": "it's the nets and webs right that's what we're talking about the internet and the",
+      "words": [
+        {
+          "word": " it's",
+          "start": 7660.16,
+          "end": 7660.52,
+          "probability": 0.875
+        },
+        {
+          "word": " the",
+          "start": 7660.52,
+          "end": 7660.7,
+          "probability": 0.767
+        },
+        {
+          "word": " nets",
+          "start": 7660.7,
+          "end": 7661.0,
+          "probability": 0.912
+        },
+        {
+          "word": " and",
+          "start": 7661.0,
+          "end": 7661.22,
+          "probability": 0.998
+        },
+        {
+          "word": " webs",
+          "start": 7661.22,
+          "end": 7661.42,
+          "probability": 0.89
+        },
+        {
+          "word": " right",
+          "start": 7661.42,
+          "end": 7661.7,
+          "probability": 0.832
+        },
+        {
+          "word": " that's",
+          "start": 7661.7,
+          "end": 7661.94,
+          "probability": 0.701
+        },
+        {
+          "word": " what",
+          "start": 7661.94,
+          "end": 7662.04,
+          "probability": 0.997
+        },
+        {
+          "word": " we're",
+          "start": 7662.04,
+          "end": 7662.18,
+          "probability": 0.989
+        },
+        {
+          "word": " talking",
+          "start": 7662.18,
+          "end": 7662.3,
+          "probability": 0.998
+        },
+        {
+          "word": " about",
+          "start": 7662.3,
+          "end": 7662.44,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7662.44,
+          "end": 7662.58,
+          "probability": 0.776
+        },
+        {
+          "word": " internet",
+          "start": 7662.58,
+          "end": 7662.88,
+          "probability": 0.955
+        },
+        {
+          "word": " and",
+          "start": 7662.88,
+          "end": 7663.38,
+          "probability": 0.553
+        },
+        {
+          "word": " the",
+          "start": 7663.38,
+          "end": 7663.52,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7663.52,
+      "end": 7668.44,
+      "text": "worldwide web but what are nets and webs? They're things that capture you right and there used to be",
+      "words": [
+        {
+          "word": " worldwide",
+          "start": 7663.52,
+          "end": 7663.72,
+          "probability": 0.518
+        },
+        {
+          "word": " web",
+          "start": 7663.72,
+          "end": 7664.06,
+          "probability": 0.996
+        },
+        {
+          "word": " but",
+          "start": 7664.06,
+          "end": 7664.6,
+          "probability": 0.378
+        },
+        {
+          "word": " what",
+          "start": 7664.6,
+          "end": 7664.74,
+          "probability": 0.998
+        },
+        {
+          "word": " are",
+          "start": 7664.74,
+          "end": 7664.86,
+          "probability": 0.996
+        },
+        {
+          "word": " nets",
+          "start": 7664.86,
+          "end": 7665.06,
+          "probability": 0.986
+        },
+        {
+          "word": " and",
+          "start": 7665.06,
+          "end": 7665.24,
+          "probability": 0.999
+        },
+        {
+          "word": " webs?",
+          "start": 7665.24,
+          "end": 7665.52,
+          "probability": 0.985
+        },
+        {
+          "word": " They're",
+          "start": 7666.1,
+          "end": 7666.24,
+          "probability": 0.684
+        },
+        {
+          "word": " things",
+          "start": 7666.24,
+          "end": 7666.4,
+          "probability": 0.968
+        },
+        {
+          "word": " that",
+          "start": 7666.4,
+          "end": 7666.62,
+          "probability": 0.999
+        },
+        {
+          "word": " capture",
+          "start": 7666.62,
+          "end": 7667.02,
+          "probability": 0.998
+        },
+        {
+          "word": " you",
+          "start": 7667.02,
+          "end": 7667.28,
+          "probability": 0.999
+        },
+        {
+          "word": " right",
+          "start": 7667.28,
+          "end": 7667.5,
+          "probability": 0.852
+        },
+        {
+          "word": " and",
+          "start": 7667.5,
+          "end": 7667.94,
+          "probability": 0.663
+        },
+        {
+          "word": " there",
+          "start": 7667.94,
+          "end": 7668.04,
+          "probability": 0.838
+        },
+        {
+          "word": " used",
+          "start": 7668.04,
+          "end": 7668.22,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 7668.22,
+          "end": 7668.36,
+          "probability": 1.0
+        },
+        {
+          "word": " be",
+          "start": 7668.36,
+          "end": 7668.44,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7668.44,
+      "end": 7673.82,
+      "text": "a thing when I was a kid when we would talk about like Amazonian people or whatever would and",
+      "words": [
+        {
+          "word": " a",
+          "start": 7668.44,
+          "end": 7668.6,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 7668.6,
+          "end": 7668.9,
+          "probability": 0.999
+        },
+        {
+          "word": " when",
+          "start": 7668.9,
+          "end": 7669.18,
+          "probability": 0.988
+        },
+        {
+          "word": " I",
+          "start": 7669.18,
+          "end": 7669.28,
+          "probability": 0.878
+        },
+        {
+          "word": " was",
+          "start": 7669.28,
+          "end": 7669.4,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 7669.4,
+          "end": 7669.6,
+          "probability": 0.999
+        },
+        {
+          "word": " kid",
+          "start": 7669.6,
+          "end": 7669.8,
+          "probability": 1.0
+        },
+        {
+          "word": " when",
+          "start": 7669.8,
+          "end": 7670.36,
+          "probability": 0.958
+        },
+        {
+          "word": " we",
+          "start": 7670.36,
+          "end": 7670.48,
+          "probability": 0.999
+        },
+        {
+          "word": " would",
+          "start": 7670.48,
+          "end": 7670.6,
+          "probability": 0.985
+        },
+        {
+          "word": " talk",
+          "start": 7670.6,
+          "end": 7670.78,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 7670.78,
+          "end": 7671.04,
+          "probability": 0.999
+        },
+        {
+          "word": " like",
+          "start": 7671.04,
+          "end": 7671.74,
+          "probability": 0.932
+        },
+        {
+          "word": " Amazonian",
+          "start": 7671.74,
+          "end": 7672.82,
+          "probability": 0.825
+        },
+        {
+          "word": " people",
+          "start": 7672.82,
+          "end": 7673.06,
+          "probability": 0.998
+        },
+        {
+          "word": " or",
+          "start": 7673.06,
+          "end": 7673.16,
+          "probability": 0.977
+        },
+        {
+          "word": " whatever",
+          "start": 7673.16,
+          "end": 7673.4,
+          "probability": 0.998
+        },
+        {
+          "word": " would",
+          "start": 7673.4,
+          "end": 7673.56,
+          "probability": 0.719
+        },
+        {
+          "word": " and",
+          "start": 7673.56,
+          "end": 7673.82,
+          "probability": 0.915
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7673.82,
+      "end": 7676.98,
+      "text": "some brave explorer would go there and they're trying to take their photo.",
+      "words": [
+        {
+          "word": " some",
+          "start": 7673.82,
+          "end": 7674.4,
+          "probability": 0.273
+        },
+        {
+          "word": " brave",
+          "start": 7674.4,
+          "end": 7675.0,
+          "probability": 0.853
+        },
+        {
+          "word": " explorer",
+          "start": 7675.0,
+          "end": 7675.4,
+          "probability": 0.991
+        },
+        {
+          "word": " would",
+          "start": 7675.4,
+          "end": 7675.6,
+          "probability": 0.999
+        },
+        {
+          "word": " go",
+          "start": 7675.6,
+          "end": 7675.76,
+          "probability": 1.0
+        },
+        {
+          "word": " there",
+          "start": 7675.76,
+          "end": 7675.98,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 7675.98,
+          "end": 7676.1,
+          "probability": 0.997
+        },
+        {
+          "word": " they're",
+          "start": 7676.1,
+          "end": 7676.26,
+          "probability": 0.773
+        },
+        {
+          "word": " trying",
+          "start": 7676.26,
+          "end": 7676.34,
+          "probability": 0.989
+        },
+        {
+          "word": " to",
+          "start": 7676.34,
+          "end": 7676.44,
+          "probability": 0.985
+        },
+        {
+          "word": " take",
+          "start": 7676.44,
+          "end": 7676.54,
+          "probability": 0.983
+        },
+        {
+          "word": " their",
+          "start": 7676.54,
+          "end": 7676.68,
+          "probability": 0.983
+        },
+        {
+          "word": " photo.",
+          "start": 7676.68,
+          "end": 7676.98,
+          "probability": 0.914
+        }
+      ]
+    }
+  ]
+}

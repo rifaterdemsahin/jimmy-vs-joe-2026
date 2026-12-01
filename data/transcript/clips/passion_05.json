@@ -1,0 +1,894 @@
+{
+  "id": "passion_05",
+  "clip_start_s": 3523.0,
+  "clip_end_s": 3555.0,
+  "text": "or not make, how do I, like people ask me how to like, get asked about being you know, young people that want to be musicians or want to be comedians. So how do I do this? How do I make money doing this? You go, no, no, just do it. Just don't worry about making money. If you get good, then yeah, then maybe, but the 10,000 hours will apply. You will have to work so hard at this to get good. But even if you just do it as a hobby, it's going to increase your enjoyment of this thing for the rest of your life. Yeah, even if I meet people that have done, oh, I did a little bit of comedy. I did like, you know, 10 gigs back in the 90s.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3523.0,
+      "end": 3527.4,
+      "text": "or not make, how do I, like people ask me how to like, get asked about being you know,",
+      "words": [
+        {
+          "word": " or",
+          "start": 3523.0,
+          "end": 3523.28,
+          "probability": 0.222
+        },
+        {
+          "word": " not",
+          "start": 3523.28,
+          "end": 3523.42,
+          "probability": 0.953
+        },
+        {
+          "word": " make,",
+          "start": 3523.42,
+          "end": 3523.58,
+          "probability": 0.438
+        },
+        {
+          "word": " how",
+          "start": 3523.66,
+          "end": 3523.82,
+          "probability": 0.656
+        },
+        {
+          "word": " do",
+          "start": 3523.82,
+          "end": 3523.94,
+          "probability": 0.981
+        },
+        {
+          "word": " I,",
+          "start": 3523.94,
+          "end": 3524.14,
+          "probability": 0.92
+        },
+        {
+          "word": " like",
+          "start": 3524.5,
+          "end": 3524.54,
+          "probability": 0.61
+        },
+        {
+          "word": " people",
+          "start": 3524.54,
+          "end": 3524.72,
+          "probability": 0.863
+        },
+        {
+          "word": " ask",
+          "start": 3524.72,
+          "end": 3524.88,
+          "probability": 0.972
+        },
+        {
+          "word": " me",
+          "start": 3524.88,
+          "end": 3525.06,
+          "probability": 0.997
+        },
+        {
+          "word": " how",
+          "start": 3525.06,
+          "end": 3525.24,
+          "probability": 0.788
+        },
+        {
+          "word": " to",
+          "start": 3525.24,
+          "end": 3525.42,
+          "probability": 0.789
+        },
+        {
+          "word": " like,",
+          "start": 3525.42,
+          "end": 3525.96,
+          "probability": 0.736
+        },
+        {
+          "word": " get",
+          "start": 3525.96,
+          "end": 3526.16,
+          "probability": 0.885
+        },
+        {
+          "word": " asked",
+          "start": 3526.16,
+          "end": 3526.32,
+          "probability": 0.998
+        },
+        {
+          "word": " about",
+          "start": 3526.32,
+          "end": 3526.54,
+          "probability": 0.998
+        },
+        {
+          "word": " being",
+          "start": 3526.54,
+          "end": 3526.86,
+          "probability": 0.992
+        },
+        {
+          "word": " you",
+          "start": 3526.86,
+          "end": 3527.24,
+          "probability": 0.208
+        },
+        {
+          "word": " know,",
+          "start": 3527.24,
+          "end": 3527.4,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3527.42,
+      "end": 3530.88,
+      "text": "young people that want to be musicians or want to be comedians. So how do I do this?",
+      "words": [
+        {
+          "word": " young",
+          "start": 3527.42,
+          "end": 3527.58,
+          "probability": 0.995
+        },
+        {
+          "word": " people",
+          "start": 3527.58,
+          "end": 3527.78,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 3527.78,
+          "end": 3527.88,
+          "probability": 0.792
+        },
+        {
+          "word": " want",
+          "start": 3527.88,
+          "end": 3527.98,
+          "probability": 0.758
+        },
+        {
+          "word": " to",
+          "start": 3527.98,
+          "end": 3528.06,
+          "probability": 0.999
+        },
+        {
+          "word": " be",
+          "start": 3528.06,
+          "end": 3528.18,
+          "probability": 0.998
+        },
+        {
+          "word": " musicians",
+          "start": 3528.18,
+          "end": 3528.66,
+          "probability": 0.998
+        },
+        {
+          "word": " or",
+          "start": 3528.66,
+          "end": 3528.88,
+          "probability": 0.863
+        },
+        {
+          "word": " want",
+          "start": 3528.88,
+          "end": 3529.0,
+          "probability": 0.966
+        },
+        {
+          "word": " to",
+          "start": 3529.0,
+          "end": 3529.08,
+          "probability": 0.998
+        },
+        {
+          "word": " be",
+          "start": 3529.08,
+          "end": 3529.18,
+          "probability": 0.999
+        },
+        {
+          "word": " comedians.",
+          "start": 3529.18,
+          "end": 3529.6,
+          "probability": 0.998
+        },
+        {
+          "word": " So",
+          "start": 3529.74,
+          "end": 3530.1,
+          "probability": 0.545
+        },
+        {
+          "word": " how",
+          "start": 3530.1,
+          "end": 3530.3,
+          "probability": 0.909
+        },
+        {
+          "word": " do",
+          "start": 3530.3,
+          "end": 3530.4,
+          "probability": 0.998
+        },
+        {
+          "word": " I",
+          "start": 3530.4,
+          "end": 3530.48,
+          "probability": 0.989
+        },
+        {
+          "word": " do",
+          "start": 3530.48,
+          "end": 3530.62,
+          "probability": 0.998
+        },
+        {
+          "word": " this?",
+          "start": 3530.62,
+          "end": 3530.88,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3531.02,
+      "end": 3535.04,
+      "text": "How do I make money doing this? You go, no, no, just do it. Just don't worry about making",
+      "words": [
+        {
+          "word": " How",
+          "start": 3531.02,
+          "end": 3531.1,
+          "probability": 0.882
+        },
+        {
+          "word": " do",
+          "start": 3531.1,
+          "end": 3531.18,
+          "probability": 0.962
+        },
+        {
+          "word": " I",
+          "start": 3531.18,
+          "end": 3531.28,
+          "probability": 0.986
+        },
+        {
+          "word": " make",
+          "start": 3531.28,
+          "end": 3531.38,
+          "probability": 0.999
+        },
+        {
+          "word": " money",
+          "start": 3531.38,
+          "end": 3531.62,
+          "probability": 0.999
+        },
+        {
+          "word": " doing",
+          "start": 3531.62,
+          "end": 3531.8,
+          "probability": 0.995
+        },
+        {
+          "word": " this?",
+          "start": 3531.8,
+          "end": 3532.06,
+          "probability": 0.999
+        },
+        {
+          "word": " You",
+          "start": 3532.24,
+          "end": 3532.32,
+          "probability": 0.96
+        },
+        {
+          "word": " go,",
+          "start": 3532.32,
+          "end": 3532.44,
+          "probability": 0.986
+        },
+        {
+          "word": " no,",
+          "start": 3532.6,
+          "end": 3532.68,
+          "probability": 0.77
+        },
+        {
+          "word": " no,",
+          "start": 3532.72,
+          "end": 3532.84,
+          "probability": 0.962
+        },
+        {
+          "word": " just",
+          "start": 3532.88,
+          "end": 3533.02,
+          "probability": 0.998
+        },
+        {
+          "word": " do",
+          "start": 3533.02,
+          "end": 3533.2,
+          "probability": 0.999
+        },
+        {
+          "word": " it.",
+          "start": 3533.2,
+          "end": 3533.5,
+          "probability": 0.998
+        },
+        {
+          "word": " Just",
+          "start": 3533.98,
+          "end": 3534.2,
+          "probability": 0.982
+        },
+        {
+          "word": " don't",
+          "start": 3534.2,
+          "end": 3534.44,
+          "probability": 0.95
+        },
+        {
+          "word": " worry",
+          "start": 3534.44,
+          "end": 3534.68,
+          "probability": 0.742
+        },
+        {
+          "word": " about",
+          "start": 3534.68,
+          "end": 3534.84,
+          "probability": 0.999
+        },
+        {
+          "word": " making",
+          "start": 3534.84,
+          "end": 3535.04,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 3535.04,
+      "end": 3539.32,
+      "text": "money. If you get good, then yeah, then maybe, but the 10,000 hours will apply. You will",
+      "words": [
+        {
+          "word": " money.",
+          "start": 3535.04,
+          "end": 3535.22,
+          "probability": 0.999
+        },
+        {
+          "word": " If",
+          "start": 3535.22,
+          "end": 3535.38,
+          "probability": 0.993
+        },
+        {
+          "word": " you",
+          "start": 3535.38,
+          "end": 3535.52,
+          "probability": 1.0
+        },
+        {
+          "word": " get",
+          "start": 3535.52,
+          "end": 3535.68,
+          "probability": 0.999
+        },
+        {
+          "word": " good,",
+          "start": 3535.68,
+          "end": 3535.92,
+          "probability": 0.997
+        },
+        {
+          "word": " then",
+          "start": 3536.04,
+          "end": 3536.14,
+          "probability": 0.994
+        },
+        {
+          "word": " yeah,",
+          "start": 3536.14,
+          "end": 3536.36,
+          "probability": 0.212
+        },
+        {
+          "word": " then",
+          "start": 3536.48,
+          "end": 3536.5,
+          "probability": 0.722
+        },
+        {
+          "word": " maybe,",
+          "start": 3536.5,
+          "end": 3536.8,
+          "probability": 0.995
+        },
+        {
+          "word": " but",
+          "start": 3536.8,
+          "end": 3537.16,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 3537.16,
+          "end": 3537.32,
+          "probability": 0.998
+        },
+        {
+          "word": " 10",
+          "start": 3537.32,
+          "end": 3537.54,
+          "probability": 0.931
+        },
+        {
+          "word": ",000",
+          "start": 3537.54,
+          "end": 3537.84,
+          "probability": 0.993
+        },
+        {
+          "word": " hours",
+          "start": 3537.84,
+          "end": 3538.08,
+          "probability": 0.99
+        },
+        {
+          "word": " will",
+          "start": 3538.08,
+          "end": 3538.3,
+          "probability": 0.997
+        },
+        {
+          "word": " apply.",
+          "start": 3538.3,
+          "end": 3538.68,
+          "probability": 0.999
+        },
+        {
+          "word": " You",
+          "start": 3538.84,
+          "end": 3539.14,
+          "probability": 0.995
+        },
+        {
+          "word": " will",
+          "start": 3539.14,
+          "end": 3539.32,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 3539.32,
+      "end": 3544.74,
+      "text": "have to work so hard at this to get good. But even if you just do it as a hobby, it's",
+      "words": [
+        {
+          "word": " have",
+          "start": 3539.32,
+          "end": 3539.52,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 3539.52,
+          "end": 3540.06,
+          "probability": 0.999
+        },
+        {
+          "word": " work",
+          "start": 3540.06,
+          "end": 3540.56,
+          "probability": 0.985
+        },
+        {
+          "word": " so",
+          "start": 3540.56,
+          "end": 3540.9,
+          "probability": 0.997
+        },
+        {
+          "word": " hard",
+          "start": 3540.9,
+          "end": 3541.22,
+          "probability": 0.999
+        },
+        {
+          "word": " at",
+          "start": 3541.22,
+          "end": 3541.38,
+          "probability": 0.996
+        },
+        {
+          "word": " this",
+          "start": 3541.38,
+          "end": 3541.66,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 3541.66,
+          "end": 3542.2,
+          "probability": 0.908
+        },
+        {
+          "word": " get",
+          "start": 3542.2,
+          "end": 3542.32,
+          "probability": 0.999
+        },
+        {
+          "word": " good.",
+          "start": 3542.32,
+          "end": 3542.52,
+          "probability": 0.993
+        },
+        {
+          "word": " But",
+          "start": 3542.62,
+          "end": 3542.78,
+          "probability": 0.995
+        },
+        {
+          "word": " even",
+          "start": 3542.78,
+          "end": 3543.02,
+          "probability": 0.998
+        },
+        {
+          "word": " if",
+          "start": 3543.02,
+          "end": 3543.16,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 3543.16,
+          "end": 3543.3,
+          "probability": 1.0
+        },
+        {
+          "word": " just",
+          "start": 3543.3,
+          "end": 3543.46,
+          "probability": 0.997
+        },
+        {
+          "word": " do",
+          "start": 3543.46,
+          "end": 3543.58,
+          "probability": 0.999
+        },
+        {
+          "word": " it",
+          "start": 3543.58,
+          "end": 3543.68,
+          "probability": 0.661
+        },
+        {
+          "word": " as",
+          "start": 3543.68,
+          "end": 3543.78,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 3543.78,
+          "end": 3544.0,
+          "probability": 0.999
+        },
+        {
+          "word": " hobby,",
+          "start": 3544.0,
+          "end": 3544.24,
+          "probability": 0.999
+        },
+        {
+          "word": " it's",
+          "start": 3544.24,
+          "end": 3544.74,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 3544.74,
+      "end": 3549.72,
+      "text": "going to increase your enjoyment of this thing for the rest of your life. Yeah, even if I",
+      "words": [
+        {
+          "word": " going",
+          "start": 3544.74,
+          "end": 3544.82,
+          "probability": 0.889
+        },
+        {
+          "word": " to",
+          "start": 3544.82,
+          "end": 3544.96,
+          "probability": 0.999
+        },
+        {
+          "word": " increase",
+          "start": 3544.96,
+          "end": 3545.36,
+          "probability": 0.999
+        },
+        {
+          "word": " your",
+          "start": 3545.36,
+          "end": 3545.72,
+          "probability": 0.999
+        },
+        {
+          "word": " enjoyment",
+          "start": 3545.72,
+          "end": 3546.32,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 3546.32,
+          "end": 3546.5,
+          "probability": 0.999
+        },
+        {
+          "word": " this",
+          "start": 3546.5,
+          "end": 3546.68,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 3546.68,
+          "end": 3546.96,
+          "probability": 0.998
+        },
+        {
+          "word": " for",
+          "start": 3546.96,
+          "end": 3547.46,
+          "probability": 0.953
+        },
+        {
+          "word": " the",
+          "start": 3547.46,
+          "end": 3547.66,
+          "probability": 1.0
+        },
+        {
+          "word": " rest",
+          "start": 3547.66,
+          "end": 3547.9,
+          "probability": 1.0
+        },
+        {
+          "word": " of",
+          "start": 3547.9,
+          "end": 3548.1,
+          "probability": 0.999
+        },
+        {
+          "word": " your",
+          "start": 3548.1,
+          "end": 3548.28,
+          "probability": 0.999
+        },
+        {
+          "word": " life.",
+          "start": 3548.28,
+          "end": 3548.62,
+          "probability": 0.999
+        },
+        {
+          "word": " Yeah,",
+          "start": 3548.82,
+          "end": 3548.84,
+          "probability": 0.351
+        },
+        {
+          "word": " even",
+          "start": 3548.94,
+          "end": 3549.14,
+          "probability": 0.618
+        },
+        {
+          "word": " if",
+          "start": 3549.14,
+          "end": 3549.48,
+          "probability": 0.996
+        },
+        {
+          "word": " I",
+          "start": 3549.48,
+          "end": 3549.72,
+          "probability": 0.323
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 3549.72,
+      "end": 3553.96,
+      "text": "meet people that have done, oh, I did a little bit of comedy. I did like, you know, 10 gigs",
+      "words": [
+        {
+          "word": " meet",
+          "start": 3549.72,
+          "end": 3549.92,
+          "probability": 0.014
+        },
+        {
+          "word": " people",
+          "start": 3549.92,
+          "end": 3550.18,
+          "probability": 0.997
+        },
+        {
+          "word": " that",
+          "start": 3550.18,
+          "end": 3550.32,
+          "probability": 0.987
+        },
+        {
+          "word": " have",
+          "start": 3550.32,
+          "end": 3550.48,
+          "probability": 0.98
+        },
+        {
+          "word": " done,",
+          "start": 3550.48,
+          "end": 3550.76,
+          "probability": 0.99
+        },
+        {
+          "word": " oh,",
+          "start": 3550.96,
+          "end": 3551.12,
+          "probability": 0.292
+        },
+        {
+          "word": " I",
+          "start": 3551.16,
+          "end": 3551.2,
+          "probability": 0.982
+        },
+        {
+          "word": " did",
+          "start": 3551.2,
+          "end": 3551.3,
+          "probability": 0.995
+        },
+        {
+          "word": " a",
+          "start": 3551.3,
+          "end": 3551.38,
+          "probability": 0.994
+        },
+        {
+          "word": " little",
+          "start": 3551.38,
+          "end": 3551.46,
+          "probability": 0.995
+        },
+        {
+          "word": " bit",
+          "start": 3551.46,
+          "end": 3551.56,
+          "probability": 0.986
+        },
+        {
+          "word": " of",
+          "start": 3551.56,
+          "end": 3551.72,
+          "probability": 0.997
+        },
+        {
+          "word": " comedy.",
+          "start": 3551.72,
+          "end": 3551.96,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 3552.28,
+          "end": 3552.32,
+          "probability": 0.994
+        },
+        {
+          "word": " did",
+          "start": 3552.32,
+          "end": 3552.48,
+          "probability": 0.999
+        },
+        {
+          "word": " like,",
+          "start": 3552.48,
+          "end": 3552.8,
+          "probability": 0.779
+        },
+        {
+          "word": " you",
+          "start": 3553.04,
+          "end": 3553.16,
+          "probability": 0.969
+        },
+        {
+          "word": " know,",
+          "start": 3553.16,
+          "end": 3553.3,
+          "probability": 0.999
+        },
+        {
+          "word": " 10",
+          "start": 3553.42,
+          "end": 3553.52,
+          "probability": 0.73
+        },
+        {
+          "word": " gigs",
+          "start": 3553.52,
+          "end": 3553.96,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 3553.96,
+      "end": 3554.88,
+      "text": "back in the 90s.",
+      "words": [
+        {
+          "word": " back",
+          "start": 3553.96,
+          "end": 3554.5,
+          "probability": 0.906
+        },
+        {
+          "word": " in",
+          "start": 3554.5,
+          "end": 3554.68,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 3554.68,
+          "end": 3554.76,
+          "probability": 0.994
+        },
+        {
+          "word": " 90s.",
+          "start": 3554.76,
+          "end": 3554.88,
+          "probability": 0.714
+        }
+      ]
+    }
+  ]
+}

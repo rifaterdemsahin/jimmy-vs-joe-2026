@@ -1,0 +1,570 @@
+{
+  "id": "passion_04",
+  "clip_start_s": 3055.0,
+  "clip_end_s": 3081.0,
+  "text": "at the right time to kind of because comedy feels like it's it it's it's such an interesting thing to get into i want more people to kind of get into comedy i think that's the like you know that idea of like the opposite of being a spectator is not being a professional the opposite of being a spectator is being a participant and i think comedy is such a wonderful thing to kind of because you you're you're writing down and ordering your thoughts right",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3055.0,
+      "end": 3060.12,
+      "text": "at the right time to kind of because comedy feels like it's it it's it's such an interesting thing",
+      "words": [
+        {
+          "word": " at",
+          "start": 3055.0,
+          "end": 3055.16,
+          "probability": 0.174
+        },
+        {
+          "word": " the",
+          "start": 3055.16,
+          "end": 3055.28,
+          "probability": 0.994
+        },
+        {
+          "word": " right",
+          "start": 3055.28,
+          "end": 3055.46,
+          "probability": 0.997
+        },
+        {
+          "word": " time",
+          "start": 3055.46,
+          "end": 3055.84,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 3055.84,
+          "end": 3055.96,
+          "probability": 0.711
+        },
+        {
+          "word": " kind",
+          "start": 3055.96,
+          "end": 3056.1,
+          "probability": 0.948
+        },
+        {
+          "word": " of",
+          "start": 3056.1,
+          "end": 3056.5,
+          "probability": 0.996
+        },
+        {
+          "word": " because",
+          "start": 3056.5,
+          "end": 3056.7,
+          "probability": 0.346
+        },
+        {
+          "word": " comedy",
+          "start": 3056.7,
+          "end": 3056.96,
+          "probability": 0.983
+        },
+        {
+          "word": " feels",
+          "start": 3056.96,
+          "end": 3057.22,
+          "probability": 0.997
+        },
+        {
+          "word": " like",
+          "start": 3057.22,
+          "end": 3057.46,
+          "probability": 0.997
+        },
+        {
+          "word": " it's",
+          "start": 3057.46,
+          "end": 3058.38,
+          "probability": 0.984
+        },
+        {
+          "word": " it",
+          "start": 3058.38,
+          "end": 3058.52,
+          "probability": 0.65
+        },
+        {
+          "word": " it's",
+          "start": 3058.52,
+          "end": 3059.26,
+          "probability": 0.73
+        },
+        {
+          "word": " it's",
+          "start": 3059.26,
+          "end": 3059.34,
+          "probability": 0.869
+        },
+        {
+          "word": " such",
+          "start": 3059.34,
+          "end": 3059.46,
+          "probability": 0.998
+        },
+        {
+          "word": " an",
+          "start": 3059.46,
+          "end": 3059.6,
+          "probability": 0.999
+        },
+        {
+          "word": " interesting",
+          "start": 3059.6,
+          "end": 3059.9,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 3059.9,
+          "end": 3060.12,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3060.12,
+      "end": 3064.68,
+      "text": "to get into i want more people to kind of get into comedy i think that's the like you know that idea",
+      "words": [
+        {
+          "word": " to",
+          "start": 3060.12,
+          "end": 3060.28,
+          "probability": 0.998
+        },
+        {
+          "word": " get",
+          "start": 3060.28,
+          "end": 3060.42,
+          "probability": 0.999
+        },
+        {
+          "word": " into",
+          "start": 3060.42,
+          "end": 3060.6,
+          "probability": 0.604
+        },
+        {
+          "word": " i",
+          "start": 3060.6,
+          "end": 3060.74,
+          "probability": 0.373
+        },
+        {
+          "word": " want",
+          "start": 3060.74,
+          "end": 3060.86,
+          "probability": 0.999
+        },
+        {
+          "word": " more",
+          "start": 3060.86,
+          "end": 3061.04,
+          "probability": 1.0
+        },
+        {
+          "word": " people",
+          "start": 3061.04,
+          "end": 3061.24,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 3061.24,
+          "end": 3061.34,
+          "probability": 0.966
+        },
+        {
+          "word": " kind",
+          "start": 3061.34,
+          "end": 3061.44,
+          "probability": 0.972
+        },
+        {
+          "word": " of",
+          "start": 3061.44,
+          "end": 3061.52,
+          "probability": 1.0
+        },
+        {
+          "word": " get",
+          "start": 3061.52,
+          "end": 3061.6,
+          "probability": 1.0
+        },
+        {
+          "word": " into",
+          "start": 3061.6,
+          "end": 3061.76,
+          "probability": 1.0
+        },
+        {
+          "word": " comedy",
+          "start": 3061.76,
+          "end": 3062.0,
+          "probability": 0.999
+        },
+        {
+          "word": " i",
+          "start": 3062.0,
+          "end": 3062.14,
+          "probability": 0.955
+        },
+        {
+          "word": " think",
+          "start": 3062.14,
+          "end": 3062.26,
+          "probability": 1.0
+        },
+        {
+          "word": " that's",
+          "start": 3062.26,
+          "end": 3062.54,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 3062.54,
+          "end": 3063.12,
+          "probability": 0.997
+        },
+        {
+          "word": " like",
+          "start": 3063.12,
+          "end": 3063.92,
+          "probability": 0.839
+        },
+        {
+          "word": " you",
+          "start": 3063.92,
+          "end": 3064.26,
+          "probability": 0.762
+        },
+        {
+          "word": " know",
+          "start": 3064.26,
+          "end": 3064.34,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 3064.34,
+          "end": 3064.44,
+          "probability": 0.706
+        },
+        {
+          "word": " idea",
+          "start": 3064.44,
+          "end": 3064.68,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3064.68,
+      "end": 3070.22,
+      "text": "of like the opposite of being a spectator is not being a professional the opposite of being a",
+      "words": [
+        {
+          "word": " of",
+          "start": 3064.68,
+          "end": 3064.84,
+          "probability": 1.0
+        },
+        {
+          "word": " like",
+          "start": 3064.84,
+          "end": 3065.16,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 3065.16,
+          "end": 3065.78,
+          "probability": 0.998
+        },
+        {
+          "word": " opposite",
+          "start": 3065.78,
+          "end": 3066.12,
+          "probability": 1.0
+        },
+        {
+          "word": " of",
+          "start": 3066.12,
+          "end": 3066.34,
+          "probability": 1.0
+        },
+        {
+          "word": " being",
+          "start": 3066.34,
+          "end": 3066.64,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 3066.64,
+          "end": 3067.0,
+          "probability": 1.0
+        },
+        {
+          "word": " spectator",
+          "start": 3067.0,
+          "end": 3067.74,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 3067.74,
+          "end": 3068.22,
+          "probability": 0.999
+        },
+        {
+          "word": " not",
+          "start": 3068.22,
+          "end": 3068.36,
+          "probability": 1.0
+        },
+        {
+          "word": " being",
+          "start": 3068.36,
+          "end": 3068.54,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 3068.54,
+          "end": 3068.68,
+          "probability": 1.0
+        },
+        {
+          "word": " professional",
+          "start": 3068.68,
+          "end": 3069.1,
+          "probability": 1.0
+        },
+        {
+          "word": " the",
+          "start": 3069.1,
+          "end": 3069.46,
+          "probability": 0.972
+        },
+        {
+          "word": " opposite",
+          "start": 3069.46,
+          "end": 3069.68,
+          "probability": 1.0
+        },
+        {
+          "word": " of",
+          "start": 3069.68,
+          "end": 3069.82,
+          "probability": 0.999
+        },
+        {
+          "word": " being",
+          "start": 3069.82,
+          "end": 3069.94,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 3069.94,
+          "end": 3070.22,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 3070.22,
+      "end": 3076.36,
+      "text": "spectator is being a participant and i think comedy is such a wonderful thing to kind of",
+      "words": [
+        {
+          "word": " spectator",
+          "start": 3070.22,
+          "end": 3070.66,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 3070.66,
+          "end": 3070.78,
+          "probability": 0.998
+        },
+        {
+          "word": " being",
+          "start": 3070.78,
+          "end": 3070.94,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 3070.94,
+          "end": 3071.1,
+          "probability": 1.0
+        },
+        {
+          "word": " participant",
+          "start": 3071.1,
+          "end": 3071.6,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 3071.6,
+          "end": 3072.74,
+          "probability": 0.907
+        },
+        {
+          "word": " i",
+          "start": 3072.74,
+          "end": 3073.2,
+          "probability": 0.986
+        },
+        {
+          "word": " think",
+          "start": 3073.2,
+          "end": 3073.4,
+          "probability": 1.0
+        },
+        {
+          "word": " comedy",
+          "start": 3073.4,
+          "end": 3074.28,
+          "probability": 0.492
+        },
+        {
+          "word": " is",
+          "start": 3074.28,
+          "end": 3074.42,
+          "probability": 0.989
+        },
+        {
+          "word": " such",
+          "start": 3074.42,
+          "end": 3074.54,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 3074.54,
+          "end": 3074.92,
+          "probability": 1.0
+        },
+        {
+          "word": " wonderful",
+          "start": 3074.92,
+          "end": 3075.58,
+          "probability": 1.0
+        },
+        {
+          "word": " thing",
+          "start": 3075.58,
+          "end": 3075.86,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 3075.86,
+          "end": 3076.0,
+          "probability": 0.993
+        },
+        {
+          "word": " kind",
+          "start": 3076.0,
+          "end": 3076.18,
+          "probability": 0.996
+        },
+        {
+          "word": " of",
+          "start": 3076.18,
+          "end": 3076.36,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 3076.36,
+      "end": 3080.28,
+      "text": "because you you're you're writing down and ordering your thoughts right",
+      "words": [
+        {
+          "word": " because",
+          "start": 3076.36,
+          "end": 3076.56,
+          "probability": 0.991
+        },
+        {
+          "word": " you",
+          "start": 3076.56,
+          "end": 3076.86,
+          "probability": 0.998
+        },
+        {
+          "word": " you're",
+          "start": 3076.86,
+          "end": 3077.4,
+          "probability": 0.976
+        },
+        {
+          "word": " you're",
+          "start": 3077.4,
+          "end": 3077.86,
+          "probability": 0.995
+        },
+        {
+          "word": " writing",
+          "start": 3077.86,
+          "end": 3078.12,
+          "probability": 1.0
+        },
+        {
+          "word": " down",
+          "start": 3078.12,
+          "end": 3078.42,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 3078.42,
+          "end": 3078.6,
+          "probability": 1.0
+        },
+        {
+          "word": " ordering",
+          "start": 3078.6,
+          "end": 3078.92,
+          "probability": 1.0
+        },
+        {
+          "word": " your",
+          "start": 3078.92,
+          "end": 3079.2,
+          "probability": 1.0
+        },
+        {
+          "word": " thoughts",
+          "start": 3079.2,
+          "end": 3079.64,
+          "probability": 1.0
+        },
+        {
+          "word": " right",
+          "start": 3079.64,
+          "end": 3080.28,
+          "probability": 0.982
+        }
+      ]
+    }
+  ]
+}

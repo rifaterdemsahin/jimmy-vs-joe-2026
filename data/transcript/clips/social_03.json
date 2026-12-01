@@ -1,0 +1,574 @@
+{
+  "id": "social_03",
+  "clip_start_s": 4835.0,
+  "clip_end_s": 4863.0,
+  "text": "other people's lives. You're taking time from your own life to do things you love. Yeah and that idea that you go the social media, the idea the phone now is religion, right? And the church used to ask for one hour a week. The phone is asking for four or five hours a day. It's not giving you much back. And if you put something out there, right? If you post something, you're making an offering and then you see whether you get likes.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4835.0,
+      "end": 4838.72,
+      "text": "other people's lives. You're taking time from your own life to do things you love.",
+      "words": [
+        {
+          "word": " other",
+          "start": 4835.0,
+          "end": 4835.16,
+          "probability": 0.484
+        },
+        {
+          "word": " people's",
+          "start": 4835.16,
+          "end": 4835.5,
+          "probability": 0.965
+        },
+        {
+          "word": " lives.",
+          "start": 4835.5,
+          "end": 4835.74,
+          "probability": 0.994
+        },
+        {
+          "word": " You're",
+          "start": 4836.06,
+          "end": 4836.38,
+          "probability": 0.968
+        },
+        {
+          "word": " taking",
+          "start": 4836.38,
+          "end": 4836.7,
+          "probability": 0.998
+        },
+        {
+          "word": " time",
+          "start": 4836.7,
+          "end": 4837.04,
+          "probability": 0.995
+        },
+        {
+          "word": " from",
+          "start": 4837.04,
+          "end": 4837.26,
+          "probability": 0.992
+        },
+        {
+          "word": " your",
+          "start": 4837.26,
+          "end": 4837.4,
+          "probability": 0.996
+        },
+        {
+          "word": " own",
+          "start": 4837.4,
+          "end": 4837.6,
+          "probability": 0.999
+        },
+        {
+          "word": " life",
+          "start": 4837.6,
+          "end": 4837.78,
+          "probability": 0.995
+        },
+        {
+          "word": " to",
+          "start": 4837.78,
+          "end": 4837.94,
+          "probability": 0.991
+        },
+        {
+          "word": " do",
+          "start": 4837.94,
+          "end": 4838.06,
+          "probability": 0.964
+        },
+        {
+          "word": " things",
+          "start": 4838.06,
+          "end": 4838.26,
+          "probability": 0.879
+        },
+        {
+          "word": " you",
+          "start": 4838.26,
+          "end": 4838.44,
+          "probability": 0.911
+        },
+        {
+          "word": " love.",
+          "start": 4838.44,
+          "end": 4838.72,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4839.2,
+      "end": 4843.34,
+      "text": "Yeah and that idea that you go the social media, the idea the phone",
+      "words": [
+        {
+          "word": " Yeah",
+          "start": 4839.2,
+          "end": 4839.22,
+          "probability": 0.592
+        },
+        {
+          "word": " and",
+          "start": 4839.22,
+          "end": 4839.54,
+          "probability": 0.381
+        },
+        {
+          "word": " that",
+          "start": 4839.54,
+          "end": 4839.68,
+          "probability": 0.848
+        },
+        {
+          "word": " idea",
+          "start": 4839.68,
+          "end": 4839.94,
+          "probability": 0.993
+        },
+        {
+          "word": " that",
+          "start": 4839.94,
+          "end": 4840.08,
+          "probability": 0.975
+        },
+        {
+          "word": " you",
+          "start": 4840.08,
+          "end": 4840.18,
+          "probability": 0.985
+        },
+        {
+          "word": " go",
+          "start": 4840.18,
+          "end": 4840.44,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 4840.44,
+          "end": 4840.92,
+          "probability": 0.429
+        },
+        {
+          "word": " social",
+          "start": 4840.92,
+          "end": 4841.44,
+          "probability": 0.638
+        },
+        {
+          "word": " media,",
+          "start": 4841.44,
+          "end": 4841.78,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 4842.12,
+          "end": 4842.24,
+          "probability": 0.988
+        },
+        {
+          "word": " idea",
+          "start": 4842.24,
+          "end": 4842.52,
+          "probability": 0.96
+        },
+        {
+          "word": " the",
+          "start": 4842.52,
+          "end": 4842.96,
+          "probability": 0.367
+        },
+        {
+          "word": " phone",
+          "start": 4842.96,
+          "end": 4843.34,
+          "probability": 0.675
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4843.34,
+      "end": 4848.52,
+      "text": "now is religion, right? And the church used to ask for one hour a",
+      "words": [
+        {
+          "word": " now",
+          "start": 4843.34,
+          "end": 4843.66,
+          "probability": 0.99
+        },
+        {
+          "word": " is",
+          "start": 4843.66,
+          "end": 4844.08,
+          "probability": 0.961
+        },
+        {
+          "word": " religion,",
+          "start": 4844.08,
+          "end": 4845.26,
+          "probability": 0.763
+        },
+        {
+          "word": " right?",
+          "start": 4845.72,
+          "end": 4845.76,
+          "probability": 0.962
+        },
+        {
+          "word": " And",
+          "start": 4845.96,
+          "end": 4845.96,
+          "probability": 0.584
+        },
+        {
+          "word": " the",
+          "start": 4845.96,
+          "end": 4846.54,
+          "probability": 0.941
+        },
+        {
+          "word": " church",
+          "start": 4846.54,
+          "end": 4846.76,
+          "probability": 0.874
+        },
+        {
+          "word": " used",
+          "start": 4846.76,
+          "end": 4846.96,
+          "probability": 0.989
+        },
+        {
+          "word": " to",
+          "start": 4846.96,
+          "end": 4847.12,
+          "probability": 0.998
+        },
+        {
+          "word": " ask",
+          "start": 4847.12,
+          "end": 4847.34,
+          "probability": 0.998
+        },
+        {
+          "word": " for",
+          "start": 4847.34,
+          "end": 4847.58,
+          "probability": 0.995
+        },
+        {
+          "word": " one",
+          "start": 4847.58,
+          "end": 4847.78,
+          "probability": 0.943
+        },
+        {
+          "word": " hour",
+          "start": 4847.78,
+          "end": 4848.12,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 4848.12,
+          "end": 4848.52,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4848.52,
+      "end": 4852.74,
+      "text": "week. The phone is asking for four or five hours a day. It's not giving you",
+      "words": [
+        {
+          "word": " week.",
+          "start": 4848.52,
+          "end": 4848.74,
+          "probability": 0.999
+        },
+        {
+          "word": " The",
+          "start": 4849.16,
+          "end": 4849.28,
+          "probability": 0.991
+        },
+        {
+          "word": " phone",
+          "start": 4849.28,
+          "end": 4849.46,
+          "probability": 1.0
+        },
+        {
+          "word": " is",
+          "start": 4849.46,
+          "end": 4849.6,
+          "probability": 0.998
+        },
+        {
+          "word": " asking",
+          "start": 4849.6,
+          "end": 4849.88,
+          "probability": 1.0
+        },
+        {
+          "word": " for",
+          "start": 4849.88,
+          "end": 4850.12,
+          "probability": 0.992
+        },
+        {
+          "word": " four",
+          "start": 4850.12,
+          "end": 4850.3,
+          "probability": 0.877
+        },
+        {
+          "word": " or",
+          "start": 4850.3,
+          "end": 4850.46,
+          "probability": 0.753
+        },
+        {
+          "word": " five",
+          "start": 4850.46,
+          "end": 4850.58,
+          "probability": 0.999
+        },
+        {
+          "word": " hours",
+          "start": 4850.58,
+          "end": 4850.92,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 4850.92,
+          "end": 4851.28,
+          "probability": 0.998
+        },
+        {
+          "word": " day.",
+          "start": 4851.28,
+          "end": 4851.6,
+          "probability": 1.0
+        },
+        {
+          "word": " It's",
+          "start": 4851.78,
+          "end": 4852.04,
+          "probability": 0.717
+        },
+        {
+          "word": " not",
+          "start": 4852.04,
+          "end": 4852.26,
+          "probability": 1.0
+        },
+        {
+          "word": " giving",
+          "start": 4852.26,
+          "end": 4852.56,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 4852.56,
+          "end": 4852.74,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4852.74,
+      "end": 4855.8,
+      "text": "much back. And if you put something out there, right?",
+      "words": [
+        {
+          "word": " much",
+          "start": 4852.74,
+          "end": 4852.96,
+          "probability": 0.998
+        },
+        {
+          "word": " back.",
+          "start": 4852.96,
+          "end": 4853.28,
+          "probability": 0.992
+        },
+        {
+          "word": " And",
+          "start": 4853.62,
+          "end": 4853.66,
+          "probability": 0.633
+        },
+        {
+          "word": " if",
+          "start": 4853.66,
+          "end": 4853.94,
+          "probability": 0.645
+        },
+        {
+          "word": " you",
+          "start": 4853.94,
+          "end": 4854.7,
+          "probability": 0.998
+        },
+        {
+          "word": " put",
+          "start": 4854.7,
+          "end": 4854.92,
+          "probability": 0.984
+        },
+        {
+          "word": " something",
+          "start": 4854.92,
+          "end": 4855.18,
+          "probability": 0.999
+        },
+        {
+          "word": " out",
+          "start": 4855.18,
+          "end": 4855.4,
+          "probability": 0.999
+        },
+        {
+          "word": " there,",
+          "start": 4855.4,
+          "end": 4855.6,
+          "probability": 0.996
+        },
+        {
+          "word": " right?",
+          "start": 4855.74,
+          "end": 4855.8,
+          "probability": 0.779
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4855.96,
+      "end": 4861.94,
+      "text": "If you post something, you're making an offering and then you see",
+      "words": [
+        {
+          "word": " If",
+          "start": 4855.96,
+          "end": 4856.06,
+          "probability": 0.97
+        },
+        {
+          "word": " you",
+          "start": 4856.06,
+          "end": 4856.42,
+          "probability": 0.998
+        },
+        {
+          "word": " post",
+          "start": 4856.42,
+          "end": 4856.68,
+          "probability": 0.889
+        },
+        {
+          "word": " something,",
+          "start": 4856.68,
+          "end": 4857.08,
+          "probability": 0.999
+        },
+        {
+          "word": " you're",
+          "start": 4857.54,
+          "end": 4857.76,
+          "probability": 0.995
+        },
+        {
+          "word": " making",
+          "start": 4857.76,
+          "end": 4858.04,
+          "probability": 0.999
+        },
+        {
+          "word": " an",
+          "start": 4858.04,
+          "end": 4860.42,
+          "probability": 0.946
+        },
+        {
+          "word": " offering",
+          "start": 4860.42,
+          "end": 4860.82,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 4860.82,
+          "end": 4861.52,
+          "probability": 0.735
+        },
+        {
+          "word": " then",
+          "start": 4861.52,
+          "end": 4861.64,
+          "probability": 0.991
+        },
+        {
+          "word": " you",
+          "start": 4861.64,
+          "end": 4861.74,
+          "probability": 0.998
+        },
+        {
+          "word": " see",
+          "start": 4861.74,
+          "end": 4861.94,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 4861.94,
+      "end": 4862.78,
+      "text": "whether you get likes.",
+      "words": [
+        {
+          "word": " whether",
+          "start": 4861.94,
+          "end": 4862.12,
+          "probability": 0.968
+        },
+        {
+          "word": " you",
+          "start": 4862.12,
+          "end": 4862.24,
+          "probability": 0.998
+        },
+        {
+          "word": " get",
+          "start": 4862.24,
+          "end": 4862.42,
+          "probability": 0.996
+        },
+        {
+          "word": " likes.",
+          "start": 4862.42,
+          "end": 4862.78,
+          "probability": 0.881
+        }
+      ]
+    }
+  ]
+}

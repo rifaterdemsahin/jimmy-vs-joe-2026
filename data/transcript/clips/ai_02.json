@@ -1,0 +1,554 @@
+{
+  "id": "ai_02",
+  "clip_start_s": 1555.0,
+  "clip_end_s": 1583.0,
+  "text": "certainly came from gain of function research, which is like looking for a gas leak with a with a lit match, right? So it's just inherently dangerous. But this is kind of the I don't know if it is even a conspiracy now, but the the search for AGI strikes me as a similar kind of thing, right? You're searching for the last invention, the last thing that you'll ever need. You know, this can the conspiracy about solstice? Well, I think AGI",
+  "segments": [
+    {
+      "id": 0,
+      "start": 1555.0,
+      "end": 1559.64,
+      "text": "certainly came from gain of function research, which is like looking for a gas leak with a with",
+      "words": [
+        {
+          "word": " certainly",
+          "start": 1555.0,
+          "end": 1555.38,
+          "probability": 0.839
+        },
+        {
+          "word": " came",
+          "start": 1555.38,
+          "end": 1555.58,
+          "probability": 0.995
+        },
+        {
+          "word": " from",
+          "start": 1555.58,
+          "end": 1555.78,
+          "probability": 0.999
+        },
+        {
+          "word": " gain",
+          "start": 1555.78,
+          "end": 1555.94,
+          "probability": 0.965
+        },
+        {
+          "word": " of",
+          "start": 1555.94,
+          "end": 1556.08,
+          "probability": 0.684
+        },
+        {
+          "word": " function",
+          "start": 1556.08,
+          "end": 1556.32,
+          "probability": 0.99
+        },
+        {
+          "word": " research,",
+          "start": 1556.32,
+          "end": 1556.72,
+          "probability": 0.995
+        },
+        {
+          "word": " which",
+          "start": 1557.1,
+          "end": 1557.12,
+          "probability": 0.977
+        },
+        {
+          "word": " is",
+          "start": 1557.12,
+          "end": 1557.26,
+          "probability": 0.992
+        },
+        {
+          "word": " like",
+          "start": 1557.26,
+          "end": 1557.38,
+          "probability": 0.978
+        },
+        {
+          "word": " looking",
+          "start": 1557.38,
+          "end": 1557.58,
+          "probability": 0.997
+        },
+        {
+          "word": " for",
+          "start": 1557.58,
+          "end": 1557.76,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 1557.76,
+          "end": 1558.0,
+          "probability": 0.997
+        },
+        {
+          "word": " gas",
+          "start": 1558.0,
+          "end": 1558.24,
+          "probability": 0.503
+        },
+        {
+          "word": " leak",
+          "start": 1558.24,
+          "end": 1558.82,
+          "probability": 0.925
+        },
+        {
+          "word": " with",
+          "start": 1558.82,
+          "end": 1559.32,
+          "probability": 0.722
+        },
+        {
+          "word": " a",
+          "start": 1559.32,
+          "end": 1559.56,
+          "probability": 0.974
+        },
+        {
+          "word": " with",
+          "start": 1559.56,
+          "end": 1559.64,
+          "probability": 0.428
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1559.64,
+      "end": 1565.94,
+      "text": "a lit match, right? So it's just inherently dangerous. But this is kind of the I don't",
+      "words": [
+        {
+          "word": " a",
+          "start": 1559.64,
+          "end": 1559.78,
+          "probability": 0.998
+        },
+        {
+          "word": " lit",
+          "start": 1559.78,
+          "end": 1559.92,
+          "probability": 0.908
+        },
+        {
+          "word": " match,",
+          "start": 1559.92,
+          "end": 1560.4,
+          "probability": 0.998
+        },
+        {
+          "word": " right?",
+          "start": 1560.76,
+          "end": 1560.88,
+          "probability": 0.996
+        },
+        {
+          "word": " So",
+          "start": 1561.22,
+          "end": 1561.46,
+          "probability": 0.994
+        },
+        {
+          "word": " it's",
+          "start": 1561.46,
+          "end": 1561.94,
+          "probability": 0.979
+        },
+        {
+          "word": " just",
+          "start": 1561.94,
+          "end": 1562.16,
+          "probability": 0.999
+        },
+        {
+          "word": " inherently",
+          "start": 1562.16,
+          "end": 1562.68,
+          "probability": 1.0
+        },
+        {
+          "word": " dangerous.",
+          "start": 1562.68,
+          "end": 1563.14,
+          "probability": 0.999
+        },
+        {
+          "word": " But",
+          "start": 1563.64,
+          "end": 1563.8,
+          "probability": 0.994
+        },
+        {
+          "word": " this",
+          "start": 1563.8,
+          "end": 1563.98,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 1563.98,
+          "end": 1564.18,
+          "probability": 0.999
+        },
+        {
+          "word": " kind",
+          "start": 1564.18,
+          "end": 1564.36,
+          "probability": 0.994
+        },
+        {
+          "word": " of",
+          "start": 1564.36,
+          "end": 1564.48,
+          "probability": 1.0
+        },
+        {
+          "word": " the",
+          "start": 1564.48,
+          "end": 1564.8,
+          "probability": 0.923
+        },
+        {
+          "word": " I",
+          "start": 1564.8,
+          "end": 1565.82,
+          "probability": 0.344
+        },
+        {
+          "word": " don't",
+          "start": 1565.82,
+          "end": 1565.94,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 1565.94,
+      "end": 1572.0,
+      "text": "know if it is even a conspiracy now, but the the search for AGI strikes me as a similar kind of",
+      "words": [
+        {
+          "word": " know",
+          "start": 1565.94,
+          "end": 1566.02,
+          "probability": 0.823
+        },
+        {
+          "word": " if",
+          "start": 1566.02,
+          "end": 1566.06,
+          "probability": 0.968
+        },
+        {
+          "word": " it",
+          "start": 1566.06,
+          "end": 1566.16,
+          "probability": 0.997
+        },
+        {
+          "word": " is",
+          "start": 1566.16,
+          "end": 1566.32,
+          "probability": 0.92
+        },
+        {
+          "word": " even",
+          "start": 1566.32,
+          "end": 1566.48,
+          "probability": 0.912
+        },
+        {
+          "word": " a",
+          "start": 1566.48,
+          "end": 1566.62,
+          "probability": 0.996
+        },
+        {
+          "word": " conspiracy",
+          "start": 1566.62,
+          "end": 1567.06,
+          "probability": 0.999
+        },
+        {
+          "word": " now,",
+          "start": 1567.06,
+          "end": 1567.3,
+          "probability": 0.99
+        },
+        {
+          "word": " but",
+          "start": 1567.4,
+          "end": 1567.46,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 1567.46,
+          "end": 1567.88,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 1567.88,
+          "end": 1568.34,
+          "probability": 0.773
+        },
+        {
+          "word": " search",
+          "start": 1568.34,
+          "end": 1568.86,
+          "probability": 0.8
+        },
+        {
+          "word": " for",
+          "start": 1568.86,
+          "end": 1569.22,
+          "probability": 0.999
+        },
+        {
+          "word": " AGI",
+          "start": 1569.22,
+          "end": 1570.02,
+          "probability": 0.909
+        },
+        {
+          "word": " strikes",
+          "start": 1570.02,
+          "end": 1570.76,
+          "probability": 0.954
+        },
+        {
+          "word": " me",
+          "start": 1570.76,
+          "end": 1570.96,
+          "probability": 1.0
+        },
+        {
+          "word": " as",
+          "start": 1570.96,
+          "end": 1571.08,
+          "probability": 0.985
+        },
+        {
+          "word": " a",
+          "start": 1571.08,
+          "end": 1571.24,
+          "probability": 0.99
+        },
+        {
+          "word": " similar",
+          "start": 1571.24,
+          "end": 1571.56,
+          "probability": 1.0
+        },
+        {
+          "word": " kind",
+          "start": 1571.56,
+          "end": 1571.86,
+          "probability": 0.996
+        },
+        {
+          "word": " of",
+          "start": 1571.86,
+          "end": 1572.0,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 1572.0,
+      "end": 1578.42,
+      "text": "thing, right? You're searching for the last invention, the last thing that you'll ever need.",
+      "words": [
+        {
+          "word": " thing,",
+          "start": 1572.0,
+          "end": 1572.24,
+          "probability": 1.0
+        },
+        {
+          "word": " right?",
+          "start": 1572.44,
+          "end": 1572.54,
+          "probability": 0.999
+        },
+        {
+          "word": " You're",
+          "start": 1573.48,
+          "end": 1573.94,
+          "probability": 0.853
+        },
+        {
+          "word": " searching",
+          "start": 1573.94,
+          "end": 1574.28,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 1574.28,
+          "end": 1574.78,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 1574.78,
+          "end": 1575.44,
+          "probability": 0.997
+        },
+        {
+          "word": " last",
+          "start": 1575.44,
+          "end": 1575.96,
+          "probability": 0.542
+        },
+        {
+          "word": " invention,",
+          "start": 1575.96,
+          "end": 1576.44,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 1576.8,
+          "end": 1576.9,
+          "probability": 0.999
+        },
+        {
+          "word": " last",
+          "start": 1576.9,
+          "end": 1577.1,
+          "probability": 1.0
+        },
+        {
+          "word": " thing",
+          "start": 1577.1,
+          "end": 1577.26,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 1577.26,
+          "end": 1577.36,
+          "probability": 0.999
+        },
+        {
+          "word": " you'll",
+          "start": 1577.36,
+          "end": 1577.52,
+          "probability": 0.997
+        },
+        {
+          "word": " ever",
+          "start": 1577.52,
+          "end": 1577.72,
+          "probability": 0.997
+        },
+        {
+          "word": " need.",
+          "start": 1577.72,
+          "end": 1578.42,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 1579.06,
+      "end": 1581.18,
+      "text": "You know, this can the conspiracy about solstice?",
+      "words": [
+        {
+          "word": " You",
+          "start": 1579.06,
+          "end": 1579.16,
+          "probability": 0.8
+        },
+        {
+          "word": " know,",
+          "start": 1579.16,
+          "end": 1579.3,
+          "probability": 0.87
+        },
+        {
+          "word": " this",
+          "start": 1579.38,
+          "end": 1579.42,
+          "probability": 0.713
+        },
+        {
+          "word": " can",
+          "start": 1579.42,
+          "end": 1579.64,
+          "probability": 0.253
+        },
+        {
+          "word": " the",
+          "start": 1579.64,
+          "end": 1579.88,
+          "probability": 0.539
+        },
+        {
+          "word": " conspiracy",
+          "start": 1579.88,
+          "end": 1580.3,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 1580.3,
+          "end": 1580.58,
+          "probability": 0.999
+        },
+        {
+          "word": " solstice?",
+          "start": 1580.58,
+          "end": 1581.18,
+          "probability": 0.961
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 1581.18,
+      "end": 1582.98,
+      "text": "Well, I think AGI",
+      "words": [
+        {
+          "word": " Well,",
+          "start": 1581.18,
+          "end": 1582.04,
+          "probability": 0.728
+        },
+        {
+          "word": " I",
+          "start": 1582.16,
+          "end": 1582.16,
+          "probability": 0.997
+        },
+        {
+          "word": " think",
+          "start": 1582.16,
+          "end": 1582.42,
+          "probability": 0.998
+        },
+        {
+          "word": " AGI",
+          "start": 1582.42,
+          "end": 1582.98,
+          "probability": 0.935
+        }
+      ]
+    }
+  ]
+}

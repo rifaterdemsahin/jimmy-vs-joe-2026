@@ -1,0 +1,945 @@
+{
+  "id": "addiction_07",
+  "clip_start_s": 9565.0,
+  "clip_end_s": 9609.0,
+  "text": "I find the thing, I write a lot in the car. I like writing when I'm driving. So you shut the music off, not just... Shutting off. So my theory is like, boredom is unappreciated serenity. Right, you wanna get in places where you're bored. I wanna be in a sauna just with my thoughts. And just think. I wanna be in a car doing something that I've got unconscious competence, I don't have to think about driving a car. Driving the car, let things bubble up, let things happen, sit in boredom for a while. We've miscoded stuff in our society, right? So boredom is a problem now, massively overstimulated. And the answers you're looking for are in the silence you're avoiding. And you go, and people talk about problems.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 9565.0,
+      "end": 9567.34,
+      "text": "I find the thing, I write a lot in the car.",
+      "words": [
+        {
+          "word": " I",
+          "start": 9565.0,
+          "end": 9565.68,
+          "probability": 0.306
+        },
+        {
+          "word": " find",
+          "start": 9565.68,
+          "end": 9566.16,
+          "probability": 0.697
+        },
+        {
+          "word": " the",
+          "start": 9566.16,
+          "end": 9566.34,
+          "probability": 0.803
+        },
+        {
+          "word": " thing,",
+          "start": 9566.34,
+          "end": 9566.48,
+          "probability": 0.982
+        },
+        {
+          "word": " I",
+          "start": 9566.66,
+          "end": 9566.68,
+          "probability": 0.976
+        },
+        {
+          "word": " write",
+          "start": 9566.68,
+          "end": 9566.86,
+          "probability": 0.99
+        },
+        {
+          "word": " a",
+          "start": 9566.86,
+          "end": 9566.96,
+          "probability": 0.976
+        },
+        {
+          "word": " lot",
+          "start": 9566.96,
+          "end": 9567.04,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 9567.04,
+          "end": 9567.14,
+          "probability": 0.974
+        },
+        {
+          "word": " the",
+          "start": 9567.14,
+          "end": 9567.22,
+          "probability": 0.953
+        },
+        {
+          "word": " car.",
+          "start": 9567.22,
+          "end": 9567.34,
+          "probability": 0.992
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 9567.8,
+      "end": 9569.3,
+      "text": "I like writing when I'm driving.",
+      "words": [
+        {
+          "word": " I",
+          "start": 9567.8,
+          "end": 9568.2,
+          "probability": 0.846
+        },
+        {
+          "word": " like",
+          "start": 9568.2,
+          "end": 9568.44,
+          "probability": 0.994
+        },
+        {
+          "word": " writing",
+          "start": 9568.44,
+          "end": 9568.78,
+          "probability": 0.995
+        },
+        {
+          "word": " when",
+          "start": 9568.78,
+          "end": 9568.92,
+          "probability": 0.958
+        },
+        {
+          "word": " I'm",
+          "start": 9568.92,
+          "end": 9569.1,
+          "probability": 0.981
+        },
+        {
+          "word": " driving.",
+          "start": 9569.1,
+          "end": 9569.3,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9569.94,
+      "end": 9572.04,
+      "text": "So you shut the music off, not just...",
+      "words": [
+        {
+          "word": " So",
+          "start": 9569.94,
+          "end": 9570.02,
+          "probability": 0.541
+        },
+        {
+          "word": " you",
+          "start": 9570.02,
+          "end": 9570.16,
+          "probability": 0.906
+        },
+        {
+          "word": " shut",
+          "start": 9570.16,
+          "end": 9570.38,
+          "probability": 0.963
+        },
+        {
+          "word": " the",
+          "start": 9570.38,
+          "end": 9570.56,
+          "probability": 0.979
+        },
+        {
+          "word": " music",
+          "start": 9570.56,
+          "end": 9570.84,
+          "probability": 0.999
+        },
+        {
+          "word": " off,",
+          "start": 9570.84,
+          "end": 9571.3,
+          "probability": 0.985
+        },
+        {
+          "word": " not",
+          "start": 9571.72,
+          "end": 9571.8,
+          "probability": 0.839
+        },
+        {
+          "word": " just...",
+          "start": 9571.8,
+          "end": 9572.04,
+          "probability": 0.361
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9572.04,
+      "end": 9572.32,
+      "text": "Shutting off.",
+      "words": [
+        {
+          "word": " Shutting",
+          "start": 9572.04,
+          "end": 9572.1,
+          "probability": 0.687
+        },
+        {
+          "word": " off.",
+          "start": 9572.1,
+          "end": 9572.32,
+          "probability": 0.616
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9572.9,
+      "end": 9576.6,
+      "text": "So my theory is like, boredom is unappreciated serenity.",
+      "words": [
+        {
+          "word": " So",
+          "start": 9572.9,
+          "end": 9573.04,
+          "probability": 0.345
+        },
+        {
+          "word": " my",
+          "start": 9573.04,
+          "end": 9573.48,
+          "probability": 0.917
+        },
+        {
+          "word": " theory",
+          "start": 9573.48,
+          "end": 9573.68,
+          "probability": 0.989
+        },
+        {
+          "word": " is",
+          "start": 9573.68,
+          "end": 9573.86,
+          "probability": 0.981
+        },
+        {
+          "word": " like,",
+          "start": 9573.86,
+          "end": 9574.12,
+          "probability": 0.638
+        },
+        {
+          "word": " boredom",
+          "start": 9574.34,
+          "end": 9574.68,
+          "probability": 0.96
+        },
+        {
+          "word": " is",
+          "start": 9574.68,
+          "end": 9575.1,
+          "probability": 0.995
+        },
+        {
+          "word": " unappreciated",
+          "start": 9575.1,
+          "end": 9576.06,
+          "probability": 0.996
+        },
+        {
+          "word": " serenity.",
+          "start": 9576.06,
+          "end": 9576.6,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 9578.06,
+      "end": 9580.18,
+      "text": "Right, you wanna get in places where you're bored.",
+      "words": [
+        {
+          "word": " Right,",
+          "start": 9578.06,
+          "end": 9578.46,
+          "probability": 0.468
+        },
+        {
+          "word": " you",
+          "start": 9578.56,
+          "end": 9578.74,
+          "probability": 0.995
+        },
+        {
+          "word": " wanna",
+          "start": 9578.74,
+          "end": 9578.96,
+          "probability": 0.31
+        },
+        {
+          "word": " get",
+          "start": 9578.96,
+          "end": 9579.12,
+          "probability": 0.995
+        },
+        {
+          "word": " in",
+          "start": 9579.12,
+          "end": 9579.26,
+          "probability": 0.985
+        },
+        {
+          "word": " places",
+          "start": 9579.26,
+          "end": 9579.5,
+          "probability": 0.99
+        },
+        {
+          "word": " where",
+          "start": 9579.5,
+          "end": 9579.74,
+          "probability": 0.992
+        },
+        {
+          "word": " you're",
+          "start": 9579.74,
+          "end": 9579.98,
+          "probability": 0.967
+        },
+        {
+          "word": " bored.",
+          "start": 9579.98,
+          "end": 9580.18,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 9580.78,
+      "end": 9582.78,
+      "text": "I wanna be in a sauna just with my thoughts.",
+      "words": [
+        {
+          "word": " I",
+          "start": 9580.78,
+          "end": 9580.98,
+          "probability": 0.986
+        },
+        {
+          "word": " wanna",
+          "start": 9580.98,
+          "end": 9581.1,
+          "probability": 0.935
+        },
+        {
+          "word": " be",
+          "start": 9581.1,
+          "end": 9581.24,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 9581.24,
+          "end": 9581.32,
+          "probability": 0.996
+        },
+        {
+          "word": " a",
+          "start": 9581.32,
+          "end": 9581.46,
+          "probability": 0.987
+        },
+        {
+          "word": " sauna",
+          "start": 9581.46,
+          "end": 9581.72,
+          "probability": 0.999
+        },
+        {
+          "word": " just",
+          "start": 9581.72,
+          "end": 9582.08,
+          "probability": 0.565
+        },
+        {
+          "word": " with",
+          "start": 9582.08,
+          "end": 9582.32,
+          "probability": 0.997
+        },
+        {
+          "word": " my",
+          "start": 9582.32,
+          "end": 9582.48,
+          "probability": 0.999
+        },
+        {
+          "word": " thoughts.",
+          "start": 9582.48,
+          "end": 9582.78,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 9582.92,
+      "end": 9583.44,
+      "text": "And just think.",
+      "words": [
+        {
+          "word": " And",
+          "start": 9582.92,
+          "end": 9583.04,
+          "probability": 0.897
+        },
+        {
+          "word": " just",
+          "start": 9583.04,
+          "end": 9583.22,
+          "probability": 0.997
+        },
+        {
+          "word": " think.",
+          "start": 9583.22,
+          "end": 9583.44,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 9583.6,
+      "end": 9585.54,
+      "text": "I wanna be in a car doing something",
+      "words": [
+        {
+          "word": " I",
+          "start": 9583.6,
+          "end": 9583.66,
+          "probability": 0.994
+        },
+        {
+          "word": " wanna",
+          "start": 9583.66,
+          "end": 9583.8,
+          "probability": 0.97
+        },
+        {
+          "word": " be",
+          "start": 9583.8,
+          "end": 9583.98,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 9583.98,
+          "end": 9584.1,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 9584.1,
+          "end": 9584.26,
+          "probability": 0.982
+        },
+        {
+          "word": " car",
+          "start": 9584.26,
+          "end": 9584.52,
+          "probability": 1.0
+        },
+        {
+          "word": " doing",
+          "start": 9584.52,
+          "end": 9585.14,
+          "probability": 0.7
+        },
+        {
+          "word": " something",
+          "start": 9585.14,
+          "end": 9585.54,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 9585.54,
+      "end": 9588.04,
+      "text": "that I've got unconscious competence,",
+      "words": [
+        {
+          "word": " that",
+          "start": 9585.54,
+          "end": 9585.88,
+          "probability": 0.98
+        },
+        {
+          "word": " I've",
+          "start": 9585.88,
+          "end": 9586.04,
+          "probability": 0.974
+        },
+        {
+          "word": " got",
+          "start": 9586.04,
+          "end": 9586.28,
+          "probability": 0.998
+        },
+        {
+          "word": " unconscious",
+          "start": 9586.28,
+          "end": 9587.18,
+          "probability": 0.972
+        },
+        {
+          "word": " competence,",
+          "start": 9587.18,
+          "end": 9588.04,
+          "probability": 0.942
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 9588.22,
+      "end": 9590.48,
+      "text": "I don't have to think about driving a car.",
+      "words": [
+        {
+          "word": " I",
+          "start": 9588.22,
+          "end": 9588.22,
+          "probability": 0.852
+        },
+        {
+          "word": " don't",
+          "start": 9588.22,
+          "end": 9588.28,
+          "probability": 0.969
+        },
+        {
+          "word": " have",
+          "start": 9588.28,
+          "end": 9588.36,
+          "probability": 0.993
+        },
+        {
+          "word": " to",
+          "start": 9588.36,
+          "end": 9588.5,
+          "probability": 0.996
+        },
+        {
+          "word": " think",
+          "start": 9588.5,
+          "end": 9588.64,
+          "probability": 0.997
+        },
+        {
+          "word": " about",
+          "start": 9588.64,
+          "end": 9588.86,
+          "probability": 0.998
+        },
+        {
+          "word": " driving",
+          "start": 9588.86,
+          "end": 9589.16,
+          "probability": 0.99
+        },
+        {
+          "word": " a",
+          "start": 9589.16,
+          "end": 9590.22,
+          "probability": 0.919
+        },
+        {
+          "word": " car.",
+          "start": 9590.22,
+          "end": 9590.48,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 9590.92,
+      "end": 9593.7,
+      "text": "Driving the car, let things bubble up,",
+      "words": [
+        {
+          "word": " Driving",
+          "start": 9590.92,
+          "end": 9591.08,
+          "probability": 0.665
+        },
+        {
+          "word": " the",
+          "start": 9591.08,
+          "end": 9591.26,
+          "probability": 0.896
+        },
+        {
+          "word": " car,",
+          "start": 9591.26,
+          "end": 9591.58,
+          "probability": 0.999
+        },
+        {
+          "word": " let",
+          "start": 9592.92,
+          "end": 9593.06,
+          "probability": 0.985
+        },
+        {
+          "word": " things",
+          "start": 9593.06,
+          "end": 9593.26,
+          "probability": 0.993
+        },
+        {
+          "word": " bubble",
+          "start": 9593.26,
+          "end": 9593.46,
+          "probability": 0.987
+        },
+        {
+          "word": " up,",
+          "start": 9593.46,
+          "end": 9593.7,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 9593.7,
+      "end": 9596.3,
+      "text": "let things happen, sit in boredom for a while.",
+      "words": [
+        {
+          "word": " let",
+          "start": 9593.7,
+          "end": 9593.86,
+          "probability": 0.15
+        },
+        {
+          "word": " things",
+          "start": 9593.86,
+          "end": 9594.54,
+          "probability": 0.961
+        },
+        {
+          "word": " happen,",
+          "start": 9594.54,
+          "end": 9594.72,
+          "probability": 0.614
+        },
+        {
+          "word": " sit",
+          "start": 9594.92,
+          "end": 9595.16,
+          "probability": 0.368
+        },
+        {
+          "word": " in",
+          "start": 9595.16,
+          "end": 9595.46,
+          "probability": 0.994
+        },
+        {
+          "word": " boredom",
+          "start": 9595.46,
+          "end": 9595.86,
+          "probability": 0.997
+        },
+        {
+          "word": " for",
+          "start": 9595.86,
+          "end": 9596.08,
+          "probability": 0.992
+        },
+        {
+          "word": " a",
+          "start": 9596.08,
+          "end": 9596.2,
+          "probability": 0.904
+        },
+        {
+          "word": " while.",
+          "start": 9596.2,
+          "end": 9596.3,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 9596.54,
+      "end": 9598.84,
+      "text": "We've miscoded stuff in our society, right?",
+      "words": [
+        {
+          "word": " We've",
+          "start": 9596.54,
+          "end": 9597.02,
+          "probability": 0.943
+        },
+        {
+          "word": " miscoded",
+          "start": 9597.02,
+          "end": 9597.62,
+          "probability": 0.898
+        },
+        {
+          "word": " stuff",
+          "start": 9597.62,
+          "end": 9597.92,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 9597.92,
+          "end": 9598.1,
+          "probability": 0.998
+        },
+        {
+          "word": " our",
+          "start": 9598.1,
+          "end": 9598.22,
+          "probability": 0.997
+        },
+        {
+          "word": " society,",
+          "start": 9598.22,
+          "end": 9598.62,
+          "probability": 0.999
+        },
+        {
+          "word": " right?",
+          "start": 9598.84,
+          "end": 9598.84,
+          "probability": 0.27
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 9598.98,
+      "end": 9601.84,
+      "text": "So boredom is a problem now, massively overstimulated.",
+      "words": [
+        {
+          "word": " So",
+          "start": 9598.98,
+          "end": 9598.98,
+          "probability": 0.99
+        },
+        {
+          "word": " boredom",
+          "start": 9598.98,
+          "end": 9599.3,
+          "probability": 0.833
+        },
+        {
+          "word": " is",
+          "start": 9599.3,
+          "end": 9599.48,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 9599.48,
+          "end": 9599.62,
+          "probability": 0.993
+        },
+        {
+          "word": " problem",
+          "start": 9599.62,
+          "end": 9599.84,
+          "probability": 0.999
+        },
+        {
+          "word": " now,",
+          "start": 9599.84,
+          "end": 9600.02,
+          "probability": 0.454
+        },
+        {
+          "word": " massively",
+          "start": 9600.26,
+          "end": 9600.68,
+          "probability": 0.514
+        },
+        {
+          "word": " overstimulated.",
+          "start": 9600.68,
+          "end": 9601.84,
+          "probability": 0.944
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 9602.12,
+      "end": 9603.98,
+      "text": "And the answers you're looking for",
+      "words": [
+        {
+          "word": " And",
+          "start": 9602.12,
+          "end": 9602.12,
+          "probability": 0.713
+        },
+        {
+          "word": " the",
+          "start": 9602.12,
+          "end": 9602.98,
+          "probability": 0.988
+        },
+        {
+          "word": " answers",
+          "start": 9602.98,
+          "end": 9603.26,
+          "probability": 0.994
+        },
+        {
+          "word": " you're",
+          "start": 9603.26,
+          "end": 9603.48,
+          "probability": 0.991
+        },
+        {
+          "word": " looking",
+          "start": 9603.48,
+          "end": 9603.66,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 9603.66,
+          "end": 9603.98,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 9603.98,
+      "end": 9605.28,
+      "text": "are in the silence you're avoiding.",
+      "words": [
+        {
+          "word": " are",
+          "start": 9603.98,
+          "end": 9604.12,
+          "probability": 0.977
+        },
+        {
+          "word": " in",
+          "start": 9604.12,
+          "end": 9604.22,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 9604.22,
+          "end": 9604.4,
+          "probability": 0.999
+        },
+        {
+          "word": " silence",
+          "start": 9604.4,
+          "end": 9604.74,
+          "probability": 0.998
+        },
+        {
+          "word": " you're",
+          "start": 9604.74,
+          "end": 9604.98,
+          "probability": 0.979
+        },
+        {
+          "word": " avoiding.",
+          "start": 9604.98,
+          "end": 9605.28,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 9605.94,
+      "end": 9605.94,
+      "text": "",
+      "words": []
+    },
+    {
+      "id": 18,
+      "start": 9606.98,
+      "end": 9608.98,
+      "text": "And you go, and people talk about problems.",
+      "words": [
+        {
+          "word": " And",
+          "start": 9606.98,
+          "end": 9606.98,
+          "probability": 0.646
+        },
+        {
+          "word": " you",
+          "start": 9606.98,
+          "end": 9607.34,
+          "probability": 0.176
+        },
+        {
+          "word": " go,",
+          "start": 9607.34,
+          "end": 9607.54,
+          "probability": 0.991
+        },
+        {
+          "word": " and",
+          "start": 9608.02,
+          "end": 9608.12,
+          "probability": 0.952
+        },
+        {
+          "word": " people",
+          "start": 9608.12,
+          "end": 9608.28,
+          "probability": 0.992
+        },
+        {
+          "word": " talk",
+          "start": 9608.28,
+          "end": 9608.46,
+          "probability": 0.997
+        },
+        {
+          "word": " about",
+          "start": 9608.46,
+          "end": 9608.66,
+          "probability": 0.999
+        },
+        {
+          "word": " problems.",
+          "start": 9608.66,
+          "end": 9608.98,
+          "probability": 0.845
+        }
+      ]
+    }
+  ]
+}

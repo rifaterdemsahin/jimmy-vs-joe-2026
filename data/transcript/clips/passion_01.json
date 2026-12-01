@@ -1,0 +1,590 @@
+{
+  "id": "passion_01",
+  "clip_start_s": 495.0,
+  "clip_end_s": 519.0,
+  "text": "Well I kind of think that thing about... This is like a storm going on in my head all the time. I sometimes think about that with anxiety. You know that idea that like, anxiety is thought without control. And a flow state is control without thought. Hmm. Like the idea that you could be in a flow state where you're not, you're kind of, you're not thinking you're just doing the thing. Sometimes on stage you can hit that. And then, but the anxiety...",
+  "segments": [
+    {
+      "id": 0,
+      "start": 495.0,
+      "end": 496.7,
+      "text": "Well I kind of think that thing about...",
+      "words": [
+        {
+          "word": " Well",
+          "start": 495.0,
+          "end": 495.4,
+          "probability": 0.545
+        },
+        {
+          "word": " I",
+          "start": 495.4,
+          "end": 495.54,
+          "probability": 0.617
+        },
+        {
+          "word": " kind",
+          "start": 495.54,
+          "end": 495.66,
+          "probability": 0.662
+        },
+        {
+          "word": " of",
+          "start": 495.66,
+          "end": 495.76,
+          "probability": 0.989
+        },
+        {
+          "word": " think",
+          "start": 495.76,
+          "end": 495.88,
+          "probability": 0.613
+        },
+        {
+          "word": " that",
+          "start": 495.88,
+          "end": 496.06,
+          "probability": 0.576
+        },
+        {
+          "word": " thing",
+          "start": 496.06,
+          "end": 496.2,
+          "probability": 0.394
+        },
+        {
+          "word": " about...",
+          "start": 496.2,
+          "end": 496.7,
+          "probability": 0.634
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 496.7,
+      "end": 498.12,
+      "text": "This is like a storm going on in my head all the time.",
+      "words": [
+        {
+          "word": " This",
+          "start": 496.7,
+          "end": 496.7,
+          "probability": 0.114
+        },
+        {
+          "word": " is",
+          "start": 496.7,
+          "end": 496.7,
+          "probability": 0.957
+        },
+        {
+          "word": " like",
+          "start": 496.7,
+          "end": 496.7,
+          "probability": 0.725
+        },
+        {
+          "word": " a",
+          "start": 496.7,
+          "end": 496.7,
+          "probability": 0.984
+        },
+        {
+          "word": " storm",
+          "start": 496.7,
+          "end": 496.7,
+          "probability": 0.986
+        },
+        {
+          "word": " going",
+          "start": 496.7,
+          "end": 496.94,
+          "probability": 0.979
+        },
+        {
+          "word": " on",
+          "start": 496.94,
+          "end": 497.1,
+          "probability": 0.995
+        },
+        {
+          "word": " in",
+          "start": 497.1,
+          "end": 497.18,
+          "probability": 0.992
+        },
+        {
+          "word": " my",
+          "start": 497.18,
+          "end": 497.3,
+          "probability": 0.997
+        },
+        {
+          "word": " head",
+          "start": 497.3,
+          "end": 497.58,
+          "probability": 0.999
+        },
+        {
+          "word": " all",
+          "start": 497.58,
+          "end": 497.84,
+          "probability": 0.701
+        },
+        {
+          "word": " the",
+          "start": 497.84,
+          "end": 497.96,
+          "probability": 0.986
+        },
+        {
+          "word": " time.",
+          "start": 497.96,
+          "end": 498.12,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 498.14,
+      "end": 499.6,
+      "text": "I sometimes think about that with anxiety.",
+      "words": [
+        {
+          "word": " I",
+          "start": 498.14,
+          "end": 498.14,
+          "probability": 0.92
+        },
+        {
+          "word": " sometimes",
+          "start": 498.14,
+          "end": 498.14,
+          "probability": 0.98
+        },
+        {
+          "word": " think",
+          "start": 498.14,
+          "end": 498.3,
+          "probability": 0.991
+        },
+        {
+          "word": " about",
+          "start": 498.3,
+          "end": 498.46,
+          "probability": 0.987
+        },
+        {
+          "word": " that",
+          "start": 498.46,
+          "end": 498.64,
+          "probability": 0.97
+        },
+        {
+          "word": " with",
+          "start": 498.64,
+          "end": 498.84,
+          "probability": 0.991
+        },
+        {
+          "word": " anxiety.",
+          "start": 498.84,
+          "end": 499.6,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 500.16,
+      "end": 504.16,
+      "text": "You know that idea that like, anxiety is thought without control.",
+      "words": [
+        {
+          "word": " You",
+          "start": 500.16,
+          "end": 500.18,
+          "probability": 0.731
+        },
+        {
+          "word": " know",
+          "start": 500.18,
+          "end": 500.22,
+          "probability": 0.993
+        },
+        {
+          "word": " that",
+          "start": 500.22,
+          "end": 500.34,
+          "probability": 0.627
+        },
+        {
+          "word": " idea",
+          "start": 500.34,
+          "end": 500.56,
+          "probability": 0.992
+        },
+        {
+          "word": " that",
+          "start": 500.56,
+          "end": 500.76,
+          "probability": 0.948
+        },
+        {
+          "word": " like,",
+          "start": 500.76,
+          "end": 501.08,
+          "probability": 0.835
+        },
+        {
+          "word": " anxiety",
+          "start": 501.7,
+          "end": 502.16,
+          "probability": 0.989
+        },
+        {
+          "word": " is",
+          "start": 502.16,
+          "end": 502.64,
+          "probability": 0.998
+        },
+        {
+          "word": " thought",
+          "start": 502.64,
+          "end": 503.18,
+          "probability": 0.994
+        },
+        {
+          "word": " without",
+          "start": 503.18,
+          "end": 503.6,
+          "probability": 0.998
+        },
+        {
+          "word": " control.",
+          "start": 503.6,
+          "end": 504.16,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 504.98,
+      "end": 507.76,
+      "text": "And a flow state is control without thought.",
+      "words": [
+        {
+          "word": " And",
+          "start": 504.98,
+          "end": 505.12,
+          "probability": 0.968
+        },
+        {
+          "word": " a",
+          "start": 505.12,
+          "end": 505.32,
+          "probability": 0.986
+        },
+        {
+          "word": " flow",
+          "start": 505.32,
+          "end": 505.48,
+          "probability": 0.987
+        },
+        {
+          "word": " state",
+          "start": 505.48,
+          "end": 505.8,
+          "probability": 0.945
+        },
+        {
+          "word": " is",
+          "start": 505.8,
+          "end": 506.44,
+          "probability": 0.955
+        },
+        {
+          "word": " control",
+          "start": 506.44,
+          "end": 506.9,
+          "probability": 0.775
+        },
+        {
+          "word": " without",
+          "start": 506.9,
+          "end": 507.22,
+          "probability": 0.998
+        },
+        {
+          "word": " thought.",
+          "start": 507.22,
+          "end": 507.76,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 509.14,
+      "end": 509.3,
+      "text": "Hmm.",
+      "words": [
+        {
+          "word": " Hmm.",
+          "start": 509.14,
+          "end": 509.3,
+          "probability": 0.263
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 509.54,
+      "end": 515.48,
+      "text": "Like the idea that you could be in a flow state where you're not, you're kind of, you're not thinking you're just doing the thing.",
+      "words": [
+        {
+          "word": " Like",
+          "start": 509.54,
+          "end": 509.66,
+          "probability": 0.971
+        },
+        {
+          "word": " the",
+          "start": 509.66,
+          "end": 509.84,
+          "probability": 0.904
+        },
+        {
+          "word": " idea",
+          "start": 509.84,
+          "end": 510.5,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 510.5,
+          "end": 510.7,
+          "probability": 0.99
+        },
+        {
+          "word": " you",
+          "start": 510.7,
+          "end": 510.82,
+          "probability": 0.997
+        },
+        {
+          "word": " could",
+          "start": 510.82,
+          "end": 510.98,
+          "probability": 0.965
+        },
+        {
+          "word": " be",
+          "start": 510.98,
+          "end": 511.1,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 511.1,
+          "end": 511.18,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 511.18,
+          "end": 511.28,
+          "probability": 0.993
+        },
+        {
+          "word": " flow",
+          "start": 511.28,
+          "end": 511.6,
+          "probability": 0.999
+        },
+        {
+          "word": " state",
+          "start": 511.6,
+          "end": 511.98,
+          "probability": 0.995
+        },
+        {
+          "word": " where",
+          "start": 511.98,
+          "end": 512.48,
+          "probability": 0.97
+        },
+        {
+          "word": " you're",
+          "start": 512.48,
+          "end": 513.2,
+          "probability": 0.912
+        },
+        {
+          "word": " not,",
+          "start": 513.2,
+          "end": 513.36,
+          "probability": 0.985
+        },
+        {
+          "word": " you're",
+          "start": 513.68,
+          "end": 514.04,
+          "probability": 0.761
+        },
+        {
+          "word": " kind",
+          "start": 514.04,
+          "end": 514.1,
+          "probability": 0.69
+        },
+        {
+          "word": " of,",
+          "start": 514.1,
+          "end": 514.22,
+          "probability": 0.992
+        },
+        {
+          "word": " you're",
+          "start": 514.28,
+          "end": 514.38,
+          "probability": 0.992
+        },
+        {
+          "word": " not",
+          "start": 514.38,
+          "end": 514.46,
+          "probability": 0.996
+        },
+        {
+          "word": " thinking",
+          "start": 514.46,
+          "end": 514.7,
+          "probability": 0.994
+        },
+        {
+          "word": " you're",
+          "start": 514.7,
+          "end": 514.9,
+          "probability": 0.814
+        },
+        {
+          "word": " just",
+          "start": 514.9,
+          "end": 515.02,
+          "probability": 0.992
+        },
+        {
+          "word": " doing",
+          "start": 515.02,
+          "end": 515.2,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 515.2,
+          "end": 515.34,
+          "probability": 0.992
+        },
+        {
+          "word": " thing.",
+          "start": 515.34,
+          "end": 515.48,
+          "probability": 0.961
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 515.62,
+      "end": 517.0,
+      "text": "Sometimes on stage you can hit that.",
+      "words": [
+        {
+          "word": " Sometimes",
+          "start": 515.62,
+          "end": 515.72,
+          "probability": 0.768
+        },
+        {
+          "word": " on",
+          "start": 515.72,
+          "end": 515.98,
+          "probability": 0.929
+        },
+        {
+          "word": " stage",
+          "start": 515.98,
+          "end": 516.26,
+          "probability": 0.961
+        },
+        {
+          "word": " you",
+          "start": 516.26,
+          "end": 516.44,
+          "probability": 0.925
+        },
+        {
+          "word": " can",
+          "start": 516.44,
+          "end": 516.58,
+          "probability": 0.991
+        },
+        {
+          "word": " hit",
+          "start": 516.58,
+          "end": 516.72,
+          "probability": 0.997
+        },
+        {
+          "word": " that.",
+          "start": 516.72,
+          "end": 517.0,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 517.5,
+      "end": 518.98,
+      "text": "And then, but the anxiety...",
+      "words": [
+        {
+          "word": " And",
+          "start": 517.5,
+          "end": 517.52,
+          "probability": 0.753
+        },
+        {
+          "word": " then,",
+          "start": 517.52,
+          "end": 517.64,
+          "probability": 0.99
+        },
+        {
+          "word": " but",
+          "start": 517.72,
+          "end": 517.8,
+          "probability": 0.992
+        },
+        {
+          "word": " the",
+          "start": 517.8,
+          "end": 518.0,
+          "probability": 0.979
+        },
+        {
+          "word": " anxiety...",
+          "start": 518.0,
+          "end": 518.98,
+          "probability": 0.772
+        }
+      ]
+    }
+  ]
+}

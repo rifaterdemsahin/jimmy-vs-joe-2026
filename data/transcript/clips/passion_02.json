@@ -1,0 +1,822 @@
+{
+  "id": "passion_02",
+  "clip_start_s": 2685.0,
+  "clip_end_s": 2721.0,
+  "text": "You could be excited about. You spoke to Chris Williamson about this recently. He's got this really lovely take on discipline, motivation, and obsession. Like the idea, discipline is you can force yourself to do the thing. That'll get you two weeks into January doing sit-ups and no further. And then there's motivation, I wanna do this thing. I wanna do it. And then there's obsession, I can't not do this thing. And we're very lucky in life that we found obsessions. Things that it doesn't, we're just like, I would do it if there's no money and it doesn't matter. I'm just, I'm into it. Yes. But the issue with pool.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 2685.0,
+      "end": 2686.48,
+      "text": "You could be excited about.",
+      "words": [
+        {
+          "word": " You",
+          "start": 2685.0,
+          "end": 2685.52,
+          "probability": 0.144
+        },
+        {
+          "word": " could",
+          "start": 2685.52,
+          "end": 2685.68,
+          "probability": 0.305
+        },
+        {
+          "word": " be",
+          "start": 2685.68,
+          "end": 2685.8,
+          "probability": 0.993
+        },
+        {
+          "word": " excited",
+          "start": 2685.8,
+          "end": 2686.2,
+          "probability": 0.983
+        },
+        {
+          "word": " about.",
+          "start": 2686.2,
+          "end": 2686.48,
+          "probability": 0.982
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2686.86,
+      "end": 2688.66,
+      "text": "You spoke to Chris Williamson about this recently.",
+      "words": [
+        {
+          "word": " You",
+          "start": 2686.86,
+          "end": 2686.96,
+          "probability": 0.657
+        },
+        {
+          "word": " spoke",
+          "start": 2686.96,
+          "end": 2687.18,
+          "probability": 0.953
+        },
+        {
+          "word": " to",
+          "start": 2687.18,
+          "end": 2687.38,
+          "probability": 0.984
+        },
+        {
+          "word": " Chris",
+          "start": 2687.38,
+          "end": 2687.6,
+          "probability": 0.988
+        },
+        {
+          "word": " Williamson",
+          "start": 2687.6,
+          "end": 2687.92,
+          "probability": 0.995
+        },
+        {
+          "word": " about",
+          "start": 2687.92,
+          "end": 2688.18,
+          "probability": 0.936
+        },
+        {
+          "word": " this",
+          "start": 2688.18,
+          "end": 2688.36,
+          "probability": 0.991
+        },
+        {
+          "word": " recently.",
+          "start": 2688.36,
+          "end": 2688.66,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2688.96,
+      "end": 2691.88,
+      "text": "He's got this really lovely take on discipline,",
+      "words": [
+        {
+          "word": " He's",
+          "start": 2688.96,
+          "end": 2689.08,
+          "probability": 0.983
+        },
+        {
+          "word": " got",
+          "start": 2689.08,
+          "end": 2689.16,
+          "probability": 0.997
+        },
+        {
+          "word": " this",
+          "start": 2689.16,
+          "end": 2689.3,
+          "probability": 0.994
+        },
+        {
+          "word": " really",
+          "start": 2689.3,
+          "end": 2689.5,
+          "probability": 0.971
+        },
+        {
+          "word": " lovely",
+          "start": 2689.5,
+          "end": 2689.76,
+          "probability": 0.997
+        },
+        {
+          "word": " take",
+          "start": 2689.76,
+          "end": 2690.14,
+          "probability": 0.999
+        },
+        {
+          "word": " on",
+          "start": 2690.14,
+          "end": 2691.12,
+          "probability": 0.987
+        },
+        {
+          "word": " discipline,",
+          "start": 2691.12,
+          "end": 2691.88,
+          "probability": 0.884
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 2692.8,
+      "end": 2694.46,
+      "text": "motivation, and obsession.",
+      "words": [
+        {
+          "word": " motivation,",
+          "start": 2692.8,
+          "end": 2693.24,
+          "probability": 0.997
+        },
+        {
+          "word": " and",
+          "start": 2693.94,
+          "end": 2694.04,
+          "probability": 0.996
+        },
+        {
+          "word": " obsession.",
+          "start": 2694.04,
+          "end": 2694.46,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 2694.78,
+      "end": 2698.34,
+      "text": "Like the idea, discipline is you can force yourself",
+      "words": [
+        {
+          "word": " Like",
+          "start": 2694.78,
+          "end": 2694.82,
+          "probability": 0.559
+        },
+        {
+          "word": " the",
+          "start": 2694.82,
+          "end": 2694.9,
+          "probability": 0.718
+        },
+        {
+          "word": " idea,",
+          "start": 2694.9,
+          "end": 2695.18,
+          "probability": 0.999
+        },
+        {
+          "word": " discipline",
+          "start": 2695.42,
+          "end": 2695.92,
+          "probability": 0.332
+        },
+        {
+          "word": " is",
+          "start": 2695.92,
+          "end": 2696.54,
+          "probability": 0.954
+        },
+        {
+          "word": " you",
+          "start": 2696.54,
+          "end": 2697.52,
+          "probability": 0.769
+        },
+        {
+          "word": " can",
+          "start": 2697.52,
+          "end": 2697.92,
+          "probability": 0.327
+        },
+        {
+          "word": " force",
+          "start": 2697.92,
+          "end": 2698.1,
+          "probability": 0.998
+        },
+        {
+          "word": " yourself",
+          "start": 2698.1,
+          "end": 2698.34,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 2698.34,
+      "end": 2699.02,
+      "text": "to do the thing.",
+      "words": [
+        {
+          "word": " to",
+          "start": 2698.34,
+          "end": 2698.52,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 2698.52,
+          "end": 2698.6,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 2698.6,
+          "end": 2698.76,
+          "probability": 0.994
+        },
+        {
+          "word": " thing.",
+          "start": 2698.76,
+          "end": 2699.02,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 2699.58,
+      "end": 2701.8,
+      "text": "That'll get you two weeks into January doing sit-ups",
+      "words": [
+        {
+          "word": " That'll",
+          "start": 2699.58,
+          "end": 2700.02,
+          "probability": 0.585
+        },
+        {
+          "word": " get",
+          "start": 2700.02,
+          "end": 2700.1,
+          "probability": 0.996
+        },
+        {
+          "word": " you",
+          "start": 2700.1,
+          "end": 2700.2,
+          "probability": 0.991
+        },
+        {
+          "word": " two",
+          "start": 2700.2,
+          "end": 2700.38,
+          "probability": 0.975
+        },
+        {
+          "word": " weeks",
+          "start": 2700.38,
+          "end": 2700.54,
+          "probability": 0.998
+        },
+        {
+          "word": " into",
+          "start": 2700.54,
+          "end": 2700.78,
+          "probability": 0.992
+        },
+        {
+          "word": " January",
+          "start": 2700.78,
+          "end": 2701.14,
+          "probability": 0.995
+        },
+        {
+          "word": " doing",
+          "start": 2701.14,
+          "end": 2701.4,
+          "probability": 0.977
+        },
+        {
+          "word": " sit",
+          "start": 2701.4,
+          "end": 2701.62,
+          "probability": 0.996
+        },
+        {
+          "word": "-ups",
+          "start": 2701.62,
+          "end": 2701.8,
+          "probability": 0.837
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 2701.8,
+      "end": 2702.9,
+      "text": "and no further.",
+      "words": [
+        {
+          "word": " and",
+          "start": 2701.8,
+          "end": 2702.42,
+          "probability": 0.799
+        },
+        {
+          "word": " no",
+          "start": 2702.42,
+          "end": 2702.56,
+          "probability": 0.995
+        },
+        {
+          "word": " further.",
+          "start": 2702.56,
+          "end": 2702.9,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 2703.32,
+      "end": 2705.22,
+      "text": "And then there's motivation, I wanna do this thing.",
+      "words": [
+        {
+          "word": " And",
+          "start": 2703.32,
+          "end": 2703.4,
+          "probability": 0.853
+        },
+        {
+          "word": " then",
+          "start": 2703.4,
+          "end": 2703.52,
+          "probability": 0.978
+        },
+        {
+          "word": " there's",
+          "start": 2703.52,
+          "end": 2703.7,
+          "probability": 0.975
+        },
+        {
+          "word": " motivation,",
+          "start": 2703.7,
+          "end": 2704.12,
+          "probability": 0.996
+        },
+        {
+          "word": " I",
+          "start": 2704.22,
+          "end": 2704.36,
+          "probability": 0.626
+        },
+        {
+          "word": " wanna",
+          "start": 2704.36,
+          "end": 2704.58,
+          "probability": 0.575
+        },
+        {
+          "word": " do",
+          "start": 2704.58,
+          "end": 2704.8,
+          "probability": 0.995
+        },
+        {
+          "word": " this",
+          "start": 2704.8,
+          "end": 2705.0,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 2705.0,
+          "end": 2705.22,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 2705.68,
+      "end": 2706.36,
+      "text": "I wanna do it.",
+      "words": [
+        {
+          "word": " I",
+          "start": 2705.68,
+          "end": 2705.8,
+          "probability": 0.971
+        },
+        {
+          "word": " wanna",
+          "start": 2705.8,
+          "end": 2705.94,
+          "probability": 0.962
+        },
+        {
+          "word": " do",
+          "start": 2705.94,
+          "end": 2706.1,
+          "probability": 0.998
+        },
+        {
+          "word": " it.",
+          "start": 2706.1,
+          "end": 2706.36,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 2706.42,
+      "end": 2709.48,
+      "text": "And then there's obsession, I can't not do this thing.",
+      "words": [
+        {
+          "word": " And",
+          "start": 2706.42,
+          "end": 2706.6,
+          "probability": 0.989
+        },
+        {
+          "word": " then",
+          "start": 2706.6,
+          "end": 2706.72,
+          "probability": 0.988
+        },
+        {
+          "word": " there's",
+          "start": 2706.72,
+          "end": 2706.88,
+          "probability": 0.988
+        },
+        {
+          "word": " obsession,",
+          "start": 2706.88,
+          "end": 2707.36,
+          "probability": 0.996
+        },
+        {
+          "word": " I",
+          "start": 2707.7,
+          "end": 2707.92,
+          "probability": 0.998
+        },
+        {
+          "word": " can't",
+          "start": 2707.92,
+          "end": 2708.38,
+          "probability": 0.979
+        },
+        {
+          "word": " not",
+          "start": 2708.38,
+          "end": 2708.6,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 2708.6,
+          "end": 2708.9,
+          "probability": 0.998
+        },
+        {
+          "word": " this",
+          "start": 2708.9,
+          "end": 2709.14,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 2709.14,
+          "end": 2709.48,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 2710.06,
+      "end": 2712.78,
+      "text": "And we're very lucky in life that we found obsessions.",
+      "words": [
+        {
+          "word": " And",
+          "start": 2710.06,
+          "end": 2710.42,
+          "probability": 0.974
+        },
+        {
+          "word": " we're",
+          "start": 2710.42,
+          "end": 2710.64,
+          "probability": 0.998
+        },
+        {
+          "word": " very",
+          "start": 2710.64,
+          "end": 2710.82,
+          "probability": 0.999
+        },
+        {
+          "word": " lucky",
+          "start": 2710.82,
+          "end": 2711.08,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 2711.08,
+          "end": 2711.28,
+          "probability": 0.992
+        },
+        {
+          "word": " life",
+          "start": 2711.28,
+          "end": 2711.42,
+          "probability": 0.996
+        },
+        {
+          "word": " that",
+          "start": 2711.42,
+          "end": 2711.58,
+          "probability": 0.991
+        },
+        {
+          "word": " we",
+          "start": 2711.58,
+          "end": 2711.72,
+          "probability": 0.998
+        },
+        {
+          "word": " found",
+          "start": 2711.72,
+          "end": 2712.12,
+          "probability": 0.947
+        },
+        {
+          "word": " obsessions.",
+          "start": 2712.12,
+          "end": 2712.78,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 2713.3,
+      "end": 2715.34,
+      "text": "Things that it doesn't, we're just like,",
+      "words": [
+        {
+          "word": " Things",
+          "start": 2713.3,
+          "end": 2713.5,
+          "probability": 0.247
+        },
+        {
+          "word": " that",
+          "start": 2713.5,
+          "end": 2713.74,
+          "probability": 0.889
+        },
+        {
+          "word": " it",
+          "start": 2713.74,
+          "end": 2713.86,
+          "probability": 0.803
+        },
+        {
+          "word": " doesn't,",
+          "start": 2713.86,
+          "end": 2714.16,
+          "probability": 0.991
+        },
+        {
+          "word": " we're",
+          "start": 2714.44,
+          "end": 2714.96,
+          "probability": 0.566
+        },
+        {
+          "word": " just",
+          "start": 2714.96,
+          "end": 2715.06,
+          "probability": 0.989
+        },
+        {
+          "word": " like,",
+          "start": 2715.06,
+          "end": 2715.34,
+          "probability": 0.981
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 2715.74,
+      "end": 2717.28,
+      "text": "I would do it if there's no money and it doesn't matter.",
+      "words": [
+        {
+          "word": " I",
+          "start": 2715.74,
+          "end": 2715.74,
+          "probability": 0.14
+        },
+        {
+          "word": " would",
+          "start": 2715.74,
+          "end": 2715.86,
+          "probability": 0.732
+        },
+        {
+          "word": " do",
+          "start": 2715.86,
+          "end": 2715.96,
+          "probability": 0.989
+        },
+        {
+          "word": " it",
+          "start": 2715.96,
+          "end": 2716.1,
+          "probability": 0.657
+        },
+        {
+          "word": " if",
+          "start": 2716.1,
+          "end": 2716.18,
+          "probability": 0.422
+        },
+        {
+          "word": " there's",
+          "start": 2716.18,
+          "end": 2716.38,
+          "probability": 0.983
+        },
+        {
+          "word": " no",
+          "start": 2716.38,
+          "end": 2716.5,
+          "probability": 0.991
+        },
+        {
+          "word": " money",
+          "start": 2716.5,
+          "end": 2716.68,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 2716.68,
+          "end": 2716.8,
+          "probability": 0.125
+        },
+        {
+          "word": " it",
+          "start": 2716.8,
+          "end": 2716.94,
+          "probability": 0.99
+        },
+        {
+          "word": " doesn't",
+          "start": 2716.94,
+          "end": 2717.14,
+          "probability": 0.998
+        },
+        {
+          "word": " matter.",
+          "start": 2717.14,
+          "end": 2717.28,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 2717.4,
+      "end": 2718.4,
+      "text": "I'm just, I'm into it.",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 2717.4,
+          "end": 2717.48,
+          "probability": 0.996
+        },
+        {
+          "word": " just,",
+          "start": 2717.48,
+          "end": 2717.6,
+          "probability": 0.419
+        },
+        {
+          "word": " I'm",
+          "start": 2717.78,
+          "end": 2717.9,
+          "probability": 0.999
+        },
+        {
+          "word": " into",
+          "start": 2717.9,
+          "end": 2718.08,
+          "probability": 0.998
+        },
+        {
+          "word": " it.",
+          "start": 2718.08,
+          "end": 2718.4,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 2718.82,
+      "end": 2718.9,
+      "text": "Yes.",
+      "words": [
+        {
+          "word": " Yes.",
+          "start": 2718.82,
+          "end": 2718.9,
+          "probability": 0.111
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 2719.74,
+      "end": 2720.98,
+      "text": "But the issue with pool.",
+      "words": [
+        {
+          "word": " But",
+          "start": 2719.74,
+          "end": 2719.8,
+          "probability": 0.219
+        },
+        {
+          "word": " the",
+          "start": 2719.8,
+          "end": 2720.18,
+          "probability": 0.91
+        },
+        {
+          "word": " issue",
+          "start": 2720.18,
+          "end": 2720.58,
+          "probability": 0.677
+        },
+        {
+          "word": " with",
+          "start": 2720.58,
+          "end": 2720.78,
+          "probability": 0.985
+        },
+        {
+          "word": " pool.",
+          "start": 2720.78,
+          "end": 2720.98,
+          "probability": 0.509
+        }
+      ]
+    }
+  ]
+}

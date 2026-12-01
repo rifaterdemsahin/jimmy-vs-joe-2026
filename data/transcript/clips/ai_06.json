@@ -1,0 +1,598 @@
+{
+  "id": "ai_06",
+  "clip_start_s": 7826.0,
+  "clip_end_s": 7865.0,
+  "text": "There's a weird thing with this where you go, okay this is again odd, but the difficult stuff is easy and the easy stuff is difficult. So a computer beating you at chess is easy, right? Because chess is 4,000 years old, but to fold your shirts? No, because walking and physical movement and spatial is 40 million years old. So actually the easy stuff is difficult, the difficult stuff is easy for these computers. So we're very impressed by what they can do in terms of like...",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7826.0,
+      "end": 7835.46,
+      "text": "There's a weird thing with this where you go, okay this is again odd, but the difficult",
+      "words": [
+        {
+          "word": " There's",
+          "start": 7826.0,
+          "end": 7827.06,
+          "probability": 0.471
+        },
+        {
+          "word": " a",
+          "start": 7827.06,
+          "end": 7827.08,
+          "probability": 0.966
+        },
+        {
+          "word": " weird",
+          "start": 7827.08,
+          "end": 7827.3,
+          "probability": 0.992
+        },
+        {
+          "word": " thing",
+          "start": 7827.3,
+          "end": 7827.5,
+          "probability": 0.993
+        },
+        {
+          "word": " with",
+          "start": 7827.5,
+          "end": 7827.8,
+          "probability": 0.983
+        },
+        {
+          "word": " this",
+          "start": 7827.8,
+          "end": 7828.58,
+          "probability": 0.506
+        },
+        {
+          "word": " where",
+          "start": 7828.58,
+          "end": 7828.76,
+          "probability": 0.731
+        },
+        {
+          "word": " you",
+          "start": 7828.76,
+          "end": 7828.88,
+          "probability": 0.992
+        },
+        {
+          "word": " go,",
+          "start": 7828.88,
+          "end": 7829.22,
+          "probability": 0.993
+        },
+        {
+          "word": " okay",
+          "start": 7830.46,
+          "end": 7830.74,
+          "probability": 0.513
+        },
+        {
+          "word": " this",
+          "start": 7830.74,
+          "end": 7830.96,
+          "probability": 0.461
+        },
+        {
+          "word": " is",
+          "start": 7830.96,
+          "end": 7831.62,
+          "probability": 0.965
+        },
+        {
+          "word": " again",
+          "start": 7831.62,
+          "end": 7831.82,
+          "probability": 0.92
+        },
+        {
+          "word": " odd,",
+          "start": 7831.82,
+          "end": 7832.14,
+          "probability": 0.842
+        },
+        {
+          "word": " but",
+          "start": 7832.4,
+          "end": 7832.4,
+          "probability": 0.865
+        },
+        {
+          "word": " the",
+          "start": 7832.4,
+          "end": 7833.6,
+          "probability": 0.829
+        },
+        {
+          "word": " difficult",
+          "start": 7833.6,
+          "end": 7835.46,
+          "probability": 0.909
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7835.46,
+      "end": 7839.78,
+      "text": "stuff is easy and the easy stuff is difficult.",
+      "words": [
+        {
+          "word": " stuff",
+          "start": 7835.46,
+          "end": 7835.76,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 7835.76,
+          "end": 7835.98,
+          "probability": 0.999
+        },
+        {
+          "word": " easy",
+          "start": 7835.98,
+          "end": 7836.4,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 7836.4,
+          "end": 7838.3,
+          "probability": 0.545
+        },
+        {
+          "word": " the",
+          "start": 7838.3,
+          "end": 7838.56,
+          "probability": 0.994
+        },
+        {
+          "word": " easy",
+          "start": 7838.56,
+          "end": 7838.98,
+          "probability": 0.999
+        },
+        {
+          "word": " stuff",
+          "start": 7838.98,
+          "end": 7839.22,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 7839.22,
+          "end": 7839.42,
+          "probability": 0.999
+        },
+        {
+          "word": " difficult.",
+          "start": 7839.42,
+          "end": 7839.78,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7840.24,
+      "end": 7844.0,
+      "text": "So a computer beating you at chess is easy, right?",
+      "words": [
+        {
+          "word": " So",
+          "start": 7840.24,
+          "end": 7840.34,
+          "probability": 0.355
+        },
+        {
+          "word": " a",
+          "start": 7840.34,
+          "end": 7840.88,
+          "probability": 0.914
+        },
+        {
+          "word": " computer",
+          "start": 7840.88,
+          "end": 7841.24,
+          "probability": 0.999
+        },
+        {
+          "word": " beating",
+          "start": 7841.24,
+          "end": 7841.52,
+          "probability": 0.998
+        },
+        {
+          "word": " you",
+          "start": 7841.52,
+          "end": 7841.7,
+          "probability": 0.995
+        },
+        {
+          "word": " at",
+          "start": 7841.7,
+          "end": 7841.94,
+          "probability": 0.981
+        },
+        {
+          "word": " chess",
+          "start": 7841.94,
+          "end": 7842.14,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 7842.14,
+          "end": 7842.98,
+          "probability": 0.99
+        },
+        {
+          "word": " easy,",
+          "start": 7842.98,
+          "end": 7843.64,
+          "probability": 0.999
+        },
+        {
+          "word": " right?",
+          "start": 7843.92,
+          "end": 7844.0,
+          "probability": 0.565
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7844.06,
+      "end": 7849.62,
+      "text": "Because chess is 4,000 years old, but to fold your shirts?",
+      "words": [
+        {
+          "word": " Because",
+          "start": 7844.06,
+          "end": 7844.26,
+          "probability": 0.985
+        },
+        {
+          "word": " chess",
+          "start": 7844.26,
+          "end": 7844.52,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 7844.52,
+          "end": 7844.78,
+          "probability": 0.996
+        },
+        {
+          "word": " 4",
+          "start": 7844.78,
+          "end": 7845.02,
+          "probability": 0.666
+        },
+        {
+          "word": ",000",
+          "start": 7845.02,
+          "end": 7845.38,
+          "probability": 0.999
+        },
+        {
+          "word": " years",
+          "start": 7845.38,
+          "end": 7845.54,
+          "probability": 0.993
+        },
+        {
+          "word": " old,",
+          "start": 7845.54,
+          "end": 7845.96,
+          "probability": 0.999
+        },
+        {
+          "word": " but",
+          "start": 7846.34,
+          "end": 7846.7,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 7846.7,
+          "end": 7847.56,
+          "probability": 0.996
+        },
+        {
+          "word": " fold",
+          "start": 7847.56,
+          "end": 7848.36,
+          "probability": 0.999
+        },
+        {
+          "word": " your",
+          "start": 7848.36,
+          "end": 7848.66,
+          "probability": 0.994
+        },
+        {
+          "word": " shirts?",
+          "start": 7848.66,
+          "end": 7849.62,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7850.32,
+      "end": 7856.98,
+      "text": "No, because walking and physical movement and spatial is 40 million years old.",
+      "words": [
+        {
+          "word": " No,",
+          "start": 7850.32,
+          "end": 7850.92,
+          "probability": 0.356
+        },
+        {
+          "word": " because",
+          "start": 7851.32,
+          "end": 7851.52,
+          "probability": 0.993
+        },
+        {
+          "word": " walking",
+          "start": 7851.52,
+          "end": 7852.36,
+          "probability": 0.991
+        },
+        {
+          "word": " and",
+          "start": 7852.36,
+          "end": 7852.78,
+          "probability": 0.832
+        },
+        {
+          "word": " physical",
+          "start": 7852.78,
+          "end": 7853.16,
+          "probability": 0.998
+        },
+        {
+          "word": " movement",
+          "start": 7853.16,
+          "end": 7853.64,
+          "probability": 0.976
+        },
+        {
+          "word": " and",
+          "start": 7853.64,
+          "end": 7854.06,
+          "probability": 0.972
+        },
+        {
+          "word": " spatial",
+          "start": 7854.06,
+          "end": 7854.4,
+          "probability": 0.927
+        },
+        {
+          "word": " is",
+          "start": 7854.4,
+          "end": 7855.06,
+          "probability": 0.959
+        },
+        {
+          "word": " 40",
+          "start": 7855.06,
+          "end": 7856.1,
+          "probability": 0.835
+        },
+        {
+          "word": " million",
+          "start": 7856.1,
+          "end": 7856.4,
+          "probability": 0.971
+        },
+        {
+          "word": " years",
+          "start": 7856.4,
+          "end": 7856.64,
+          "probability": 0.994
+        },
+        {
+          "word": " old.",
+          "start": 7856.64,
+          "end": 7856.98,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7857.4,
+      "end": 7862.5,
+      "text": "So actually the easy stuff is difficult, the difficult stuff is easy for these computers.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7857.4,
+          "end": 7857.44,
+          "probability": 0.949
+        },
+        {
+          "word": " actually",
+          "start": 7857.44,
+          "end": 7857.74,
+          "probability": 0.888
+        },
+        {
+          "word": " the",
+          "start": 7857.74,
+          "end": 7858.26,
+          "probability": 0.554
+        },
+        {
+          "word": " easy",
+          "start": 7858.26,
+          "end": 7858.58,
+          "probability": 0.994
+        },
+        {
+          "word": " stuff",
+          "start": 7858.58,
+          "end": 7858.96,
+          "probability": 0.999
+        },
+        {
+          "word": " is",
+          "start": 7858.96,
+          "end": 7859.4,
+          "probability": 0.997
+        },
+        {
+          "word": " difficult,",
+          "start": 7859.4,
+          "end": 7859.86,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7860.26,
+          "end": 7860.34,
+          "probability": 0.962
+        },
+        {
+          "word": " difficult",
+          "start": 7860.34,
+          "end": 7860.56,
+          "probability": 0.999
+        },
+        {
+          "word": " stuff",
+          "start": 7860.56,
+          "end": 7860.86,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 7860.86,
+          "end": 7861.08,
+          "probability": 0.998
+        },
+        {
+          "word": " easy",
+          "start": 7861.08,
+          "end": 7861.34,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 7861.34,
+          "end": 7861.92,
+          "probability": 0.803
+        },
+        {
+          "word": " these",
+          "start": 7861.92,
+          "end": 7862.12,
+          "probability": 0.992
+        },
+        {
+          "word": " computers.",
+          "start": 7862.12,
+          "end": 7862.5,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 7862.68,
+      "end": 7864.98,
+      "text": "So we're very impressed by what they can do in terms of like...",
+      "words": [
+        {
+          "word": " So",
+          "start": 7862.68,
+          "end": 7862.72,
+          "probability": 0.943
+        },
+        {
+          "word": " we're",
+          "start": 7862.72,
+          "end": 7863.06,
+          "probability": 0.896
+        },
+        {
+          "word": " very",
+          "start": 7863.06,
+          "end": 7863.22,
+          "probability": 0.996
+        },
+        {
+          "word": " impressed",
+          "start": 7863.22,
+          "end": 7863.5,
+          "probability": 0.999
+        },
+        {
+          "word": " by",
+          "start": 7863.5,
+          "end": 7863.68,
+          "probability": 0.976
+        },
+        {
+          "word": " what",
+          "start": 7863.68,
+          "end": 7863.82,
+          "probability": 0.998
+        },
+        {
+          "word": " they",
+          "start": 7863.82,
+          "end": 7863.94,
+          "probability": 0.997
+        },
+        {
+          "word": " can",
+          "start": 7863.94,
+          "end": 7864.06,
+          "probability": 0.995
+        },
+        {
+          "word": " do",
+          "start": 7864.06,
+          "end": 7864.2,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 7864.2,
+          "end": 7864.36,
+          "probability": 0.976
+        },
+        {
+          "word": " terms",
+          "start": 7864.36,
+          "end": 7864.52,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 7864.52,
+          "end": 7864.76,
+          "probability": 0.99
+        },
+        {
+          "word": " like...",
+          "start": 7864.76,
+          "end": 7864.98,
+          "probability": 0.523
+        }
+      ]
+    }
+  ]
+}

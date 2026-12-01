@@ -1,0 +1,888 @@
+{
+  "id": "addiction_03",
+  "clip_start_s": 2253.0,
+  "clip_end_s": 2289.0,
+  "text": "of like gambling is not sports gambling, not gambling or something to give you a cheap little dopamine hit whenever you need it. Like that thing of like the interval reward system. So you have gatekeep gambling? No, no, the idea of gambling on yourself. The idea of like the big gamble in life. If you take a big gamble, then you don't need those little gambles, right? We got very lucky. We got into comedy. So it's like, it's a gamble. I'm going to try this line. It's like we get the dopamine. There's good ways to get it and bad ways to get it. So encouraging the good ways. Human nature is fixed and flawed, right? Young men are going to want dopamine and risk. But how do we sort of point them towards",
+  "segments": [
+    {
+      "id": 0,
+      "start": 2253.0,
+      "end": 2258.18,
+      "text": "of like gambling is not sports gambling, not gambling or something to give you a cheap",
+      "words": [
+        {
+          "word": " of",
+          "start": 2253.0,
+          "end": 2253.18,
+          "probability": 0.071
+        },
+        {
+          "word": " like",
+          "start": 2253.18,
+          "end": 2253.36,
+          "probability": 0.649
+        },
+        {
+          "word": " gambling",
+          "start": 2253.36,
+          "end": 2253.74,
+          "probability": 0.883
+        },
+        {
+          "word": " is",
+          "start": 2253.74,
+          "end": 2254.26,
+          "probability": 0.952
+        },
+        {
+          "word": " not",
+          "start": 2254.26,
+          "end": 2254.92,
+          "probability": 0.921
+        },
+        {
+          "word": " sports",
+          "start": 2254.92,
+          "end": 2255.32,
+          "probability": 0.992
+        },
+        {
+          "word": " gambling,",
+          "start": 2255.32,
+          "end": 2255.66,
+          "probability": 0.95
+        },
+        {
+          "word": " not",
+          "start": 2255.86,
+          "end": 2255.9,
+          "probability": 0.978
+        },
+        {
+          "word": " gambling",
+          "start": 2255.9,
+          "end": 2256.42,
+          "probability": 0.996
+        },
+        {
+          "word": " or",
+          "start": 2256.42,
+          "end": 2257.16,
+          "probability": 0.428
+        },
+        {
+          "word": " something",
+          "start": 2257.16,
+          "end": 2257.48,
+          "probability": 0.909
+        },
+        {
+          "word": " to",
+          "start": 2257.48,
+          "end": 2257.62,
+          "probability": 0.988
+        },
+        {
+          "word": " give",
+          "start": 2257.62,
+          "end": 2257.74,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 2257.74,
+          "end": 2257.86,
+          "probability": 0.995
+        },
+        {
+          "word": " a",
+          "start": 2257.86,
+          "end": 2258.02,
+          "probability": 0.996
+        },
+        {
+          "word": " cheap",
+          "start": 2258.02,
+          "end": 2258.18,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2258.18,
+      "end": 2262.66,
+      "text": "little dopamine hit whenever you need it. Like that thing of like the interval reward system.",
+      "words": [
+        {
+          "word": " little",
+          "start": 2258.18,
+          "end": 2258.44,
+          "probability": 0.985
+        },
+        {
+          "word": " dopamine",
+          "start": 2258.44,
+          "end": 2258.82,
+          "probability": 0.989
+        },
+        {
+          "word": " hit",
+          "start": 2258.82,
+          "end": 2259.18,
+          "probability": 0.998
+        },
+        {
+          "word": " whenever",
+          "start": 2259.18,
+          "end": 2259.82,
+          "probability": 0.958
+        },
+        {
+          "word": " you",
+          "start": 2259.82,
+          "end": 2260.0,
+          "probability": 0.999
+        },
+        {
+          "word": " need",
+          "start": 2260.0,
+          "end": 2260.2,
+          "probability": 0.998
+        },
+        {
+          "word": " it.",
+          "start": 2260.2,
+          "end": 2260.38,
+          "probability": 0.995
+        },
+        {
+          "word": " Like",
+          "start": 2260.6,
+          "end": 2260.6,
+          "probability": 0.863
+        },
+        {
+          "word": " that",
+          "start": 2260.6,
+          "end": 2260.78,
+          "probability": 0.94
+        },
+        {
+          "word": " thing",
+          "start": 2260.78,
+          "end": 2260.96,
+          "probability": 0.995
+        },
+        {
+          "word": " of",
+          "start": 2260.96,
+          "end": 2261.1,
+          "probability": 0.985
+        },
+        {
+          "word": " like",
+          "start": 2261.1,
+          "end": 2261.3,
+          "probability": 0.857
+        },
+        {
+          "word": " the",
+          "start": 2261.3,
+          "end": 2261.5,
+          "probability": 0.95
+        },
+        {
+          "word": " interval",
+          "start": 2261.5,
+          "end": 2261.84,
+          "probability": 0.851
+        },
+        {
+          "word": " reward",
+          "start": 2261.84,
+          "end": 2262.34,
+          "probability": 0.617
+        },
+        {
+          "word": " system.",
+          "start": 2262.34,
+          "end": 2262.66,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2263.16,
+      "end": 2265.48,
+      "text": "So you have gatekeep gambling? No, no, the idea of gambling on yourself.",
+      "words": [
+        {
+          "word": " So",
+          "start": 2263.16,
+          "end": 2263.16,
+          "probability": 0.64
+        },
+        {
+          "word": " you",
+          "start": 2263.16,
+          "end": 2263.16,
+          "probability": 0.911
+        },
+        {
+          "word": " have",
+          "start": 2263.16,
+          "end": 2263.16,
+          "probability": 0.463
+        },
+        {
+          "word": " gatekeep",
+          "start": 2263.16,
+          "end": 2263.34,
+          "probability": 0.648
+        },
+        {
+          "word": " gambling?",
+          "start": 2263.34,
+          "end": 2263.84,
+          "probability": 0.821
+        },
+        {
+          "word": " No,",
+          "start": 2263.92,
+          "end": 2264.08,
+          "probability": 0.968
+        },
+        {
+          "word": " no,",
+          "start": 2264.12,
+          "end": 2264.22,
+          "probability": 0.965
+        },
+        {
+          "word": " the",
+          "start": 2264.22,
+          "end": 2264.36,
+          "probability": 0.961
+        },
+        {
+          "word": " idea",
+          "start": 2264.36,
+          "end": 2264.56,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 2264.56,
+          "end": 2264.66,
+          "probability": 0.999
+        },
+        {
+          "word": " gambling",
+          "start": 2264.66,
+          "end": 2264.98,
+          "probability": 0.999
+        },
+        {
+          "word": " on",
+          "start": 2264.98,
+          "end": 2265.14,
+          "probability": 0.997
+        },
+        {
+          "word": " yourself.",
+          "start": 2265.14,
+          "end": 2265.48,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 2265.82,
+      "end": 2269.96,
+      "text": "The idea of like the big gamble in life. If you take a big gamble, then you don't need",
+      "words": [
+        {
+          "word": " The",
+          "start": 2265.82,
+          "end": 2265.88,
+          "probability": 0.692
+        },
+        {
+          "word": " idea",
+          "start": 2265.88,
+          "end": 2266.08,
+          "probability": 0.971
+        },
+        {
+          "word": " of",
+          "start": 2266.08,
+          "end": 2266.24,
+          "probability": 0.921
+        },
+        {
+          "word": " like",
+          "start": 2266.24,
+          "end": 2266.48,
+          "probability": 0.933
+        },
+        {
+          "word": " the",
+          "start": 2266.48,
+          "end": 2266.9,
+          "probability": 0.808
+        },
+        {
+          "word": " big",
+          "start": 2266.9,
+          "end": 2267.14,
+          "probability": 0.985
+        },
+        {
+          "word": " gamble",
+          "start": 2267.14,
+          "end": 2267.5,
+          "probability": 0.99
+        },
+        {
+          "word": " in",
+          "start": 2267.5,
+          "end": 2267.7,
+          "probability": 0.998
+        },
+        {
+          "word": " life.",
+          "start": 2267.7,
+          "end": 2267.96,
+          "probability": 0.999
+        },
+        {
+          "word": " If",
+          "start": 2268.14,
+          "end": 2268.34,
+          "probability": 0.964
+        },
+        {
+          "word": " you",
+          "start": 2268.34,
+          "end": 2268.48,
+          "probability": 1.0
+        },
+        {
+          "word": " take",
+          "start": 2268.48,
+          "end": 2268.66,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 2268.66,
+          "end": 2268.82,
+          "probability": 0.999
+        },
+        {
+          "word": " big",
+          "start": 2268.82,
+          "end": 2269.0,
+          "probability": 0.999
+        },
+        {
+          "word": " gamble,",
+          "start": 2269.0,
+          "end": 2269.28,
+          "probability": 0.999
+        },
+        {
+          "word": " then",
+          "start": 2269.4,
+          "end": 2269.46,
+          "probability": 0.994
+        },
+        {
+          "word": " you",
+          "start": 2269.46,
+          "end": 2269.6,
+          "probability": 1.0
+        },
+        {
+          "word": " don't",
+          "start": 2269.6,
+          "end": 2269.78,
+          "probability": 0.999
+        },
+        {
+          "word": " need",
+          "start": 2269.78,
+          "end": 2269.96,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 2269.96,
+      "end": 2274.3,
+      "text": "those little gambles, right? We got very lucky. We got into comedy. So it's like, it's a gamble.",
+      "words": [
+        {
+          "word": " those",
+          "start": 2269.96,
+          "end": 2270.14,
+          "probability": 0.999
+        },
+        {
+          "word": " little",
+          "start": 2270.14,
+          "end": 2270.34,
+          "probability": 0.999
+        },
+        {
+          "word": " gambles,",
+          "start": 2270.34,
+          "end": 2270.66,
+          "probability": 0.99
+        },
+        {
+          "word": " right?",
+          "start": 2270.74,
+          "end": 2270.88,
+          "probability": 0.997
+        },
+        {
+          "word": " We",
+          "start": 2271.18,
+          "end": 2271.3,
+          "probability": 0.673
+        },
+        {
+          "word": " got",
+          "start": 2271.3,
+          "end": 2271.44,
+          "probability": 0.964
+        },
+        {
+          "word": " very",
+          "start": 2271.44,
+          "end": 2271.66,
+          "probability": 0.997
+        },
+        {
+          "word": " lucky.",
+          "start": 2271.66,
+          "end": 2271.88,
+          "probability": 0.999
+        },
+        {
+          "word": " We",
+          "start": 2271.96,
+          "end": 2272.0,
+          "probability": 0.996
+        },
+        {
+          "word": " got",
+          "start": 2272.0,
+          "end": 2272.1,
+          "probability": 0.958
+        },
+        {
+          "word": " into",
+          "start": 2272.1,
+          "end": 2272.28,
+          "probability": 0.993
+        },
+        {
+          "word": " comedy.",
+          "start": 2272.28,
+          "end": 2272.62,
+          "probability": 0.993
+        },
+        {
+          "word": " So",
+          "start": 2272.7,
+          "end": 2273.0,
+          "probability": 0.964
+        },
+        {
+          "word": " it's",
+          "start": 2273.0,
+          "end": 2273.14,
+          "probability": 0.992
+        },
+        {
+          "word": " like,",
+          "start": 2273.14,
+          "end": 2273.38,
+          "probability": 0.996
+        },
+        {
+          "word": " it's",
+          "start": 2273.44,
+          "end": 2273.92,
+          "probability": 0.962
+        },
+        {
+          "word": " a",
+          "start": 2273.92,
+          "end": 2274.06,
+          "probability": 0.999
+        },
+        {
+          "word": " gamble.",
+          "start": 2274.06,
+          "end": 2274.3,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 2274.4,
+      "end": 2278.5,
+      "text": "I'm going to try this line. It's like we get the dopamine. There's good ways to get it and",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 2274.4,
+          "end": 2274.5,
+          "probability": 0.992
+        },
+        {
+          "word": " going",
+          "start": 2274.5,
+          "end": 2274.52,
+          "probability": 0.869
+        },
+        {
+          "word": " to",
+          "start": 2274.52,
+          "end": 2274.64,
+          "probability": 0.999
+        },
+        {
+          "word": " try",
+          "start": 2274.64,
+          "end": 2274.82,
+          "probability": 1.0
+        },
+        {
+          "word": " this",
+          "start": 2274.82,
+          "end": 2275.02,
+          "probability": 0.999
+        },
+        {
+          "word": " line.",
+          "start": 2275.02,
+          "end": 2275.38,
+          "probability": 0.999
+        },
+        {
+          "word": " It's",
+          "start": 2275.82,
+          "end": 2275.92,
+          "probability": 0.993
+        },
+        {
+          "word": " like",
+          "start": 2275.92,
+          "end": 2276.14,
+          "probability": 0.999
+        },
+        {
+          "word": " we",
+          "start": 2276.14,
+          "end": 2276.54,
+          "probability": 0.685
+        },
+        {
+          "word": " get",
+          "start": 2276.54,
+          "end": 2276.9,
+          "probability": 0.894
+        },
+        {
+          "word": " the",
+          "start": 2276.9,
+          "end": 2277.06,
+          "probability": 0.999
+        },
+        {
+          "word": " dopamine.",
+          "start": 2277.06,
+          "end": 2277.44,
+          "probability": 0.998
+        },
+        {
+          "word": " There's",
+          "start": 2277.62,
+          "end": 2277.7,
+          "probability": 0.985
+        },
+        {
+          "word": " good",
+          "start": 2277.7,
+          "end": 2277.84,
+          "probability": 0.998
+        },
+        {
+          "word": " ways",
+          "start": 2277.84,
+          "end": 2278.04,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 2278.04,
+          "end": 2278.18,
+          "probability": 0.994
+        },
+        {
+          "word": " get",
+          "start": 2278.18,
+          "end": 2278.28,
+          "probability": 0.999
+        },
+        {
+          "word": " it",
+          "start": 2278.28,
+          "end": 2278.36,
+          "probability": 0.981
+        },
+        {
+          "word": " and",
+          "start": 2278.36,
+          "end": 2278.5,
+          "probability": 0.913
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 2278.5,
+      "end": 2283.34,
+      "text": "bad ways to get it. So encouraging the good ways. Human nature is fixed and flawed, right?",
+      "words": [
+        {
+          "word": " bad",
+          "start": 2278.5,
+          "end": 2278.72,
+          "probability": 0.355
+        },
+        {
+          "word": " ways",
+          "start": 2278.72,
+          "end": 2278.9,
+          "probability": 0.963
+        },
+        {
+          "word": " to",
+          "start": 2278.9,
+          "end": 2279.04,
+          "probability": 0.978
+        },
+        {
+          "word": " get",
+          "start": 2279.04,
+          "end": 2279.14,
+          "probability": 0.996
+        },
+        {
+          "word": " it.",
+          "start": 2279.14,
+          "end": 2279.5,
+          "probability": 0.986
+        },
+        {
+          "word": " So",
+          "start": 2280.06,
+          "end": 2280.06,
+          "probability": 0.779
+        },
+        {
+          "word": " encouraging",
+          "start": 2280.06,
+          "end": 2280.56,
+          "probability": 0.906
+        },
+        {
+          "word": " the",
+          "start": 2280.56,
+          "end": 2280.78,
+          "probability": 0.988
+        },
+        {
+          "word": " good",
+          "start": 2280.78,
+          "end": 2280.92,
+          "probability": 0.998
+        },
+        {
+          "word": " ways.",
+          "start": 2280.92,
+          "end": 2281.16,
+          "probability": 0.979
+        },
+        {
+          "word": " Human",
+          "start": 2281.62,
+          "end": 2281.78,
+          "probability": 0.941
+        },
+        {
+          "word": " nature",
+          "start": 2281.78,
+          "end": 2282.06,
+          "probability": 0.99
+        },
+        {
+          "word": " is",
+          "start": 2282.06,
+          "end": 2282.28,
+          "probability": 0.998
+        },
+        {
+          "word": " fixed",
+          "start": 2282.28,
+          "end": 2282.48,
+          "probability": 0.991
+        },
+        {
+          "word": " and",
+          "start": 2282.48,
+          "end": 2282.68,
+          "probability": 0.983
+        },
+        {
+          "word": " flawed,",
+          "start": 2282.68,
+          "end": 2283.02,
+          "probability": 0.976
+        },
+        {
+          "word": " right?",
+          "start": 2283.34,
+          "end": 2283.34,
+          "probability": 0.977
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 2283.92,
+      "end": 2288.92,
+      "text": "Young men are going to want dopamine and risk. But how do we sort of point them towards",
+      "words": [
+        {
+          "word": " Young",
+          "start": 2283.92,
+          "end": 2284.04,
+          "probability": 0.951
+        },
+        {
+          "word": " men",
+          "start": 2284.04,
+          "end": 2284.24,
+          "probability": 0.992
+        },
+        {
+          "word": " are",
+          "start": 2284.24,
+          "end": 2284.36,
+          "probability": 0.996
+        },
+        {
+          "word": " going",
+          "start": 2284.36,
+          "end": 2284.46,
+          "probability": 0.635
+        },
+        {
+          "word": " to",
+          "start": 2284.46,
+          "end": 2284.62,
+          "probability": 0.997
+        },
+        {
+          "word": " want",
+          "start": 2284.62,
+          "end": 2284.86,
+          "probability": 0.999
+        },
+        {
+          "word": " dopamine",
+          "start": 2284.86,
+          "end": 2285.32,
+          "probability": 0.991
+        },
+        {
+          "word": " and",
+          "start": 2285.32,
+          "end": 2285.6,
+          "probability": 0.995
+        },
+        {
+          "word": " risk.",
+          "start": 2285.6,
+          "end": 2285.92,
+          "probability": 0.995
+        },
+        {
+          "word": " But",
+          "start": 2286.64,
+          "end": 2286.64,
+          "probability": 0.622
+        },
+        {
+          "word": " how",
+          "start": 2286.64,
+          "end": 2286.86,
+          "probability": 0.984
+        },
+        {
+          "word": " do",
+          "start": 2286.86,
+          "end": 2287.0,
+          "probability": 0.996
+        },
+        {
+          "word": " we",
+          "start": 2287.0,
+          "end": 2287.74,
+          "probability": 0.997
+        },
+        {
+          "word": " sort",
+          "start": 2287.74,
+          "end": 2288.16,
+          "probability": 0.475
+        },
+        {
+          "word": " of",
+          "start": 2288.16,
+          "end": 2288.34,
+          "probability": 0.994
+        },
+        {
+          "word": " point",
+          "start": 2288.34,
+          "end": 2288.5,
+          "probability": 0.998
+        },
+        {
+          "word": " them",
+          "start": 2288.5,
+          "end": 2288.66,
+          "probability": 0.997
+        },
+        {
+          "word": " towards",
+          "start": 2288.66,
+          "end": 2288.92,
+          "probability": 0.978
+        }
+      ]
+    }
+  ]
+}

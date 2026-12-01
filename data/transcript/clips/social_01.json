@@ -1,0 +1,661 @@
+{
+  "id": "social_01",
+  "clip_start_s": 161.0,
+  "clip_end_s": 185.0,
+  "text": "But it's that thing where you got other people's opinions about me and none of my business. Like the people are going to write things and that that's okay. But at some stage you just have to go and I think it's like a superpower. Not giving a fuck what other people think about you is a superpower. And if you can do that, like I think I think comics are maybe better at it because we're not entertainers in the pure sense. I remember this thing like Robbie Williams said this thing to me. He said",
+  "segments": [
+    {
+      "id": 0,
+      "start": 161.0,
+      "end": 165.14,
+      "text": "But it's that thing where you got other people's opinions about me and none of my business.",
+      "words": [
+        {
+          "word": " But",
+          "start": 161.0,
+          "end": 161.26,
+          "probability": 0.635
+        },
+        {
+          "word": " it's",
+          "start": 161.26,
+          "end": 161.7,
+          "probability": 0.9
+        },
+        {
+          "word": " that",
+          "start": 161.7,
+          "end": 161.82,
+          "probability": 0.976
+        },
+        {
+          "word": " thing",
+          "start": 161.82,
+          "end": 161.96,
+          "probability": 0.966
+        },
+        {
+          "word": " where",
+          "start": 161.96,
+          "end": 162.1,
+          "probability": 0.904
+        },
+        {
+          "word": " you",
+          "start": 162.1,
+          "end": 162.14,
+          "probability": 0.833
+        },
+        {
+          "word": " got",
+          "start": 162.14,
+          "end": 162.3,
+          "probability": 0.432
+        },
+        {
+          "word": " other",
+          "start": 162.3,
+          "end": 162.56,
+          "probability": 0.968
+        },
+        {
+          "word": " people's",
+          "start": 162.56,
+          "end": 163.02,
+          "probability": 0.987
+        },
+        {
+          "word": " opinions",
+          "start": 163.02,
+          "end": 163.34,
+          "probability": 0.989
+        },
+        {
+          "word": " about",
+          "start": 163.34,
+          "end": 163.8,
+          "probability": 0.991
+        },
+        {
+          "word": " me",
+          "start": 163.8,
+          "end": 164.08,
+          "probability": 0.998
+        },
+        {
+          "word": " and",
+          "start": 164.08,
+          "end": 164.3,
+          "probability": 0.792
+        },
+        {
+          "word": " none",
+          "start": 164.3,
+          "end": 164.52,
+          "probability": 0.994
+        },
+        {
+          "word": " of",
+          "start": 164.52,
+          "end": 164.62,
+          "probability": 0.991
+        },
+        {
+          "word": " my",
+          "start": 164.62,
+          "end": 164.76,
+          "probability": 0.999
+        },
+        {
+          "word": " business.",
+          "start": 164.76,
+          "end": 165.14,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 165.86,
+      "end": 165.86,
+      "text": "",
+      "words": []
+    },
+    {
+      "id": 2,
+      "start": 166.22,
+      "end": 168.76,
+      "text": "Like the people are going to write things and that that's okay.",
+      "words": [
+        {
+          "word": " Like",
+          "start": 166.22,
+          "end": 166.26,
+          "probability": 0.924
+        },
+        {
+          "word": " the",
+          "start": 166.26,
+          "end": 166.68,
+          "probability": 0.419
+        },
+        {
+          "word": " people",
+          "start": 166.68,
+          "end": 166.9,
+          "probability": 0.998
+        },
+        {
+          "word": " are",
+          "start": 166.9,
+          "end": 167.02,
+          "probability": 0.964
+        },
+        {
+          "word": " going",
+          "start": 167.02,
+          "end": 167.1,
+          "probability": 0.664
+        },
+        {
+          "word": " to",
+          "start": 167.1,
+          "end": 167.24,
+          "probability": 0.997
+        },
+        {
+          "word": " write",
+          "start": 167.24,
+          "end": 167.38,
+          "probability": 0.988
+        },
+        {
+          "word": " things",
+          "start": 167.38,
+          "end": 167.7,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 167.7,
+          "end": 167.9,
+          "probability": 0.816
+        },
+        {
+          "word": " that",
+          "start": 167.9,
+          "end": 168.04,
+          "probability": 0.989
+        },
+        {
+          "word": " that's",
+          "start": 168.04,
+          "end": 168.38,
+          "probability": 0.738
+        },
+        {
+          "word": " okay.",
+          "start": 168.38,
+          "end": 168.76,
+          "probability": 0.721
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 169.3,
+      "end": 172.38,
+      "text": "But at some stage you just have to go and I think it's like a superpower.",
+      "words": [
+        {
+          "word": " But",
+          "start": 169.3,
+          "end": 169.52,
+          "probability": 0.328
+        },
+        {
+          "word": " at",
+          "start": 169.52,
+          "end": 169.66,
+          "probability": 0.984
+        },
+        {
+          "word": " some",
+          "start": 169.66,
+          "end": 169.84,
+          "probability": 0.999
+        },
+        {
+          "word": " stage",
+          "start": 169.84,
+          "end": 170.08,
+          "probability": 0.983
+        },
+        {
+          "word": " you",
+          "start": 170.08,
+          "end": 170.2,
+          "probability": 0.634
+        },
+        {
+          "word": " just",
+          "start": 170.2,
+          "end": 170.36,
+          "probability": 0.998
+        },
+        {
+          "word": " have",
+          "start": 170.36,
+          "end": 170.5,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 170.5,
+          "end": 170.64,
+          "probability": 0.999
+        },
+        {
+          "word": " go",
+          "start": 170.64,
+          "end": 170.9,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 170.9,
+          "end": 171.26,
+          "probability": 0.552
+        },
+        {
+          "word": " I",
+          "start": 171.26,
+          "end": 171.38,
+          "probability": 0.976
+        },
+        {
+          "word": " think",
+          "start": 171.38,
+          "end": 171.5,
+          "probability": 0.999
+        },
+        {
+          "word": " it's",
+          "start": 171.5,
+          "end": 171.66,
+          "probability": 0.998
+        },
+        {
+          "word": " like",
+          "start": 171.66,
+          "end": 171.76,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 171.76,
+          "end": 171.92,
+          "probability": 0.998
+        },
+        {
+          "word": " superpower.",
+          "start": 171.92,
+          "end": 172.38,
+          "probability": 0.898
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 172.92,
+      "end": 175.94,
+      "text": "Not giving a fuck what other people think about you is a superpower.",
+      "words": [
+        {
+          "word": " Not",
+          "start": 172.92,
+          "end": 173.16,
+          "probability": 0.978
+        },
+        {
+          "word": " giving",
+          "start": 173.16,
+          "end": 173.38,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 173.38,
+          "end": 173.56,
+          "probability": 0.994
+        },
+        {
+          "word": " fuck",
+          "start": 173.56,
+          "end": 173.72,
+          "probability": 0.918
+        },
+        {
+          "word": " what",
+          "start": 173.72,
+          "end": 173.88,
+          "probability": 0.959
+        },
+        {
+          "word": " other",
+          "start": 173.88,
+          "end": 174.02,
+          "probability": 0.996
+        },
+        {
+          "word": " people",
+          "start": 174.02,
+          "end": 174.2,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 174.2,
+          "end": 174.4,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 174.4,
+          "end": 174.6,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 174.6,
+          "end": 174.82,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 174.82,
+          "end": 175.1,
+          "probability": 0.987
+        },
+        {
+          "word": " a",
+          "start": 175.1,
+          "end": 175.44,
+          "probability": 0.998
+        },
+        {
+          "word": " superpower.",
+          "start": 175.44,
+          "end": 175.94,
+          "probability": 0.979
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 176.5,
+      "end": 179.74,
+      "text": "And if you can do that, like I think I think comics are maybe better at it because we're",
+      "words": [
+        {
+          "word": " And",
+          "start": 176.5,
+          "end": 176.6,
+          "probability": 0.995
+        },
+        {
+          "word": " if",
+          "start": 176.6,
+          "end": 176.7,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 176.7,
+          "end": 176.82,
+          "probability": 1.0
+        },
+        {
+          "word": " can",
+          "start": 176.82,
+          "end": 176.94,
+          "probability": 0.998
+        },
+        {
+          "word": " do",
+          "start": 176.94,
+          "end": 177.1,
+          "probability": 0.999
+        },
+        {
+          "word": " that,",
+          "start": 177.1,
+          "end": 177.26,
+          "probability": 0.999
+        },
+        {
+          "word": " like",
+          "start": 177.36,
+          "end": 177.42,
+          "probability": 0.92
+        },
+        {
+          "word": " I",
+          "start": 177.42,
+          "end": 177.52,
+          "probability": 0.853
+        },
+        {
+          "word": " think",
+          "start": 177.52,
+          "end": 177.74,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 177.74,
+          "end": 178.1,
+          "probability": 0.595
+        },
+        {
+          "word": " think",
+          "start": 178.1,
+          "end": 178.22,
+          "probability": 0.999
+        },
+        {
+          "word": " comics",
+          "start": 178.22,
+          "end": 178.52,
+          "probability": 0.982
+        },
+        {
+          "word": " are",
+          "start": 178.52,
+          "end": 178.64,
+          "probability": 0.685
+        },
+        {
+          "word": " maybe",
+          "start": 178.64,
+          "end": 178.84,
+          "probability": 0.843
+        },
+        {
+          "word": " better",
+          "start": 178.84,
+          "end": 179.12,
+          "probability": 0.989
+        },
+        {
+          "word": " at",
+          "start": 179.12,
+          "end": 179.28,
+          "probability": 0.993
+        },
+        {
+          "word": " it",
+          "start": 179.28,
+          "end": 179.42,
+          "probability": 0.998
+        },
+        {
+          "word": " because",
+          "start": 179.42,
+          "end": 179.54,
+          "probability": 0.917
+        },
+        {
+          "word": " we're",
+          "start": 179.54,
+          "end": 179.74,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 179.74,
+      "end": 181.26,
+      "text": "not entertainers in the pure sense.",
+      "words": [
+        {
+          "word": " not",
+          "start": 179.74,
+          "end": 179.86,
+          "probability": 0.997
+        },
+        {
+          "word": " entertainers",
+          "start": 179.86,
+          "end": 180.38,
+          "probability": 0.986
+        },
+        {
+          "word": " in",
+          "start": 180.38,
+          "end": 180.48,
+          "probability": 0.99
+        },
+        {
+          "word": " the",
+          "start": 180.48,
+          "end": 180.6,
+          "probability": 0.989
+        },
+        {
+          "word": " pure",
+          "start": 180.6,
+          "end": 180.82,
+          "probability": 0.996
+        },
+        {
+          "word": " sense.",
+          "start": 180.82,
+          "end": 181.26,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 181.9,
+      "end": 184.52,
+      "text": "I remember this thing like Robbie Williams said this thing to me.",
+      "words": [
+        {
+          "word": " I",
+          "start": 181.9,
+          "end": 181.92,
+          "probability": 0.906
+        },
+        {
+          "word": " remember",
+          "start": 181.92,
+          "end": 182.1,
+          "probability": 0.997
+        },
+        {
+          "word": " this",
+          "start": 182.1,
+          "end": 182.26,
+          "probability": 0.998
+        },
+        {
+          "word": " thing",
+          "start": 182.26,
+          "end": 182.44,
+          "probability": 0.998
+        },
+        {
+          "word": " like",
+          "start": 182.44,
+          "end": 182.6,
+          "probability": 0.68
+        },
+        {
+          "word": " Robbie",
+          "start": 182.6,
+          "end": 182.86,
+          "probability": 0.836
+        },
+        {
+          "word": " Williams",
+          "start": 182.86,
+          "end": 183.1,
+          "probability": 0.988
+        },
+        {
+          "word": " said",
+          "start": 183.1,
+          "end": 183.8,
+          "probability": 0.975
+        },
+        {
+          "word": " this",
+          "start": 183.8,
+          "end": 183.96,
+          "probability": 0.996
+        },
+        {
+          "word": " thing",
+          "start": 183.96,
+          "end": 184.12,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 184.12,
+          "end": 184.26,
+          "probability": 0.998
+        },
+        {
+          "word": " me.",
+          "start": 184.26,
+          "end": 184.52,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 184.8,
+      "end": 184.98,
+      "text": "He said",
+      "words": [
+        {
+          "word": " He",
+          "start": 184.8,
+          "end": 184.88,
+          "probability": 0.987
+        },
+        {
+          "word": " said",
+          "start": 184.88,
+          "end": 184.98,
+          "probability": 0.958
+        }
+      ]
+    }
+  ]
+}

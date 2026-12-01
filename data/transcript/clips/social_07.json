@@ -1,0 +1,674 @@
+{
+  "id": "social_07",
+  "clip_start_s": 7675.0,
+  "clip_end_s": 7701.0,
+  "text": "Explorer would go there and they try and take their photo and the the these kind of indigenous people would go Oh, no, you'll steal my soul with a photo I remember hearing that when I was a kid and thinking well, that's a bit silly a photo isn't gonna steal your soul But I think maybe a thousand a day of yourself Constantly on social media might just do your soul. I think maybe they're right. I think it depletes it Yeah, and then yeah, I don't think it steals it. I think you get it back. I don't think it's like",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7675.0,
+      "end": 7679.92,
+      "text": "Explorer would go there and they try and take their photo and the the these kind of indigenous people would go",
+      "words": [
+        {
+          "word": " Explorer",
+          "start": 7675.0,
+          "end": 7675.42,
+          "probability": 0.567
+        },
+        {
+          "word": " would",
+          "start": 7675.42,
+          "end": 7675.58,
+          "probability": 0.986
+        },
+        {
+          "word": " go",
+          "start": 7675.58,
+          "end": 7675.78,
+          "probability": 0.999
+        },
+        {
+          "word": " there",
+          "start": 7675.78,
+          "end": 7675.98,
+          "probability": 0.994
+        },
+        {
+          "word": " and",
+          "start": 7675.98,
+          "end": 7676.1,
+          "probability": 0.907
+        },
+        {
+          "word": " they",
+          "start": 7676.1,
+          "end": 7676.2,
+          "probability": 0.976
+        },
+        {
+          "word": " try",
+          "start": 7676.2,
+          "end": 7676.34,
+          "probability": 0.606
+        },
+        {
+          "word": " and",
+          "start": 7676.34,
+          "end": 7676.42,
+          "probability": 0.898
+        },
+        {
+          "word": " take",
+          "start": 7676.42,
+          "end": 7676.52,
+          "probability": 0.997
+        },
+        {
+          "word": " their",
+          "start": 7676.52,
+          "end": 7676.66,
+          "probability": 0.744
+        },
+        {
+          "word": " photo",
+          "start": 7676.66,
+          "end": 7677.0,
+          "probability": 0.995
+        },
+        {
+          "word": " and",
+          "start": 7677.0,
+          "end": 7677.64,
+          "probability": 0.93
+        },
+        {
+          "word": " the",
+          "start": 7677.64,
+          "end": 7677.92,
+          "probability": 0.821
+        },
+        {
+          "word": " the",
+          "start": 7677.92,
+          "end": 7678.12,
+          "probability": 0.522
+        },
+        {
+          "word": " these",
+          "start": 7678.12,
+          "end": 7678.48,
+          "probability": 0.971
+        },
+        {
+          "word": " kind",
+          "start": 7678.48,
+          "end": 7678.66,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 7678.66,
+          "end": 7678.82,
+          "probability": 1.0
+        },
+        {
+          "word": " indigenous",
+          "start": 7678.82,
+          "end": 7679.2,
+          "probability": 0.984
+        },
+        {
+          "word": " people",
+          "start": 7679.2,
+          "end": 7679.5,
+          "probability": 0.997
+        },
+        {
+          "word": " would",
+          "start": 7679.5,
+          "end": 7679.66,
+          "probability": 0.999
+        },
+        {
+          "word": " go",
+          "start": 7679.66,
+          "end": 7679.92,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7679.92,
+      "end": 7682.22,
+      "text": "Oh, no, you'll steal my soul with a photo",
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 7679.92,
+          "end": 7680.3,
+          "probability": 0.68
+        },
+        {
+          "word": " no,",
+          "start": 7680.34,
+          "end": 7680.44,
+          "probability": 0.999
+        },
+        {
+          "word": " you'll",
+          "start": 7680.44,
+          "end": 7680.68,
+          "probability": 0.972
+        },
+        {
+          "word": " steal",
+          "start": 7680.68,
+          "end": 7680.9,
+          "probability": 0.987
+        },
+        {
+          "word": " my",
+          "start": 7680.9,
+          "end": 7681.12,
+          "probability": 0.996
+        },
+        {
+          "word": " soul",
+          "start": 7681.12,
+          "end": 7681.42,
+          "probability": 0.995
+        },
+        {
+          "word": " with",
+          "start": 7681.42,
+          "end": 7681.58,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 7681.58,
+          "end": 7681.7,
+          "probability": 0.993
+        },
+        {
+          "word": " photo",
+          "start": 7681.7,
+          "end": 7682.22,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7682.22,
+      "end": 7686.94,
+      "text": "I remember hearing that when I was a kid and thinking well, that's a bit silly a photo isn't gonna steal your soul",
+      "words": [
+        {
+          "word": " I",
+          "start": 7682.22,
+          "end": 7682.4,
+          "probability": 0.292
+        },
+        {
+          "word": " remember",
+          "start": 7682.4,
+          "end": 7682.64,
+          "probability": 0.996
+        },
+        {
+          "word": " hearing",
+          "start": 7682.64,
+          "end": 7682.92,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 7682.92,
+          "end": 7683.08,
+          "probability": 1.0
+        },
+        {
+          "word": " when",
+          "start": 7683.08,
+          "end": 7683.16,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 7683.16,
+          "end": 7683.24,
+          "probability": 1.0
+        },
+        {
+          "word": " was",
+          "start": 7683.24,
+          "end": 7683.34,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 7683.34,
+          "end": 7683.44,
+          "probability": 0.99
+        },
+        {
+          "word": " kid",
+          "start": 7683.44,
+          "end": 7683.52,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 7683.52,
+          "end": 7683.62,
+          "probability": 0.983
+        },
+        {
+          "word": " thinking",
+          "start": 7683.62,
+          "end": 7683.82,
+          "probability": 0.998
+        },
+        {
+          "word": " well,",
+          "start": 7683.82,
+          "end": 7684.22,
+          "probability": 0.985
+        },
+        {
+          "word": " that's",
+          "start": 7684.28,
+          "end": 7684.48,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 7684.48,
+          "end": 7684.54,
+          "probability": 1.0
+        },
+        {
+          "word": " bit",
+          "start": 7684.54,
+          "end": 7684.68,
+          "probability": 0.999
+        },
+        {
+          "word": " silly",
+          "start": 7684.68,
+          "end": 7685.12,
+          "probability": 0.98
+        },
+        {
+          "word": " a",
+          "start": 7685.12,
+          "end": 7685.64,
+          "probability": 0.855
+        },
+        {
+          "word": " photo",
+          "start": 7685.64,
+          "end": 7685.92,
+          "probability": 0.996
+        },
+        {
+          "word": " isn't",
+          "start": 7685.92,
+          "end": 7686.16,
+          "probability": 0.987
+        },
+        {
+          "word": " gonna",
+          "start": 7686.16,
+          "end": 7686.3,
+          "probability": 0.553
+        },
+        {
+          "word": " steal",
+          "start": 7686.3,
+          "end": 7686.5,
+          "probability": 0.989
+        },
+        {
+          "word": " your",
+          "start": 7686.5,
+          "end": 7686.64,
+          "probability": 0.996
+        },
+        {
+          "word": " soul",
+          "start": 7686.64,
+          "end": 7686.94,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7686.94,
+      "end": 7690.54,
+      "text": "But I think maybe a thousand a day of yourself",
+      "words": [
+        {
+          "word": " But",
+          "start": 7686.94,
+          "end": 7687.7,
+          "probability": 0.921
+        },
+        {
+          "word": " I",
+          "start": 7687.7,
+          "end": 7687.82,
+          "probability": 1.0
+        },
+        {
+          "word": " think",
+          "start": 7687.82,
+          "end": 7687.96,
+          "probability": 1.0
+        },
+        {
+          "word": " maybe",
+          "start": 7687.96,
+          "end": 7688.3,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 7688.3,
+          "end": 7688.46,
+          "probability": 0.997
+        },
+        {
+          "word": " thousand",
+          "start": 7688.46,
+          "end": 7688.94,
+          "probability": 0.993
+        },
+        {
+          "word": " a",
+          "start": 7688.94,
+          "end": 7689.06,
+          "probability": 0.841
+        },
+        {
+          "word": " day",
+          "start": 7689.06,
+          "end": 7689.48,
+          "probability": 1.0
+        },
+        {
+          "word": " of",
+          "start": 7689.48,
+          "end": 7689.88,
+          "probability": 0.999
+        },
+        {
+          "word": " yourself",
+          "start": 7689.88,
+          "end": 7690.54,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7691.44,
+      "end": 7696.52,
+      "text": "Constantly on social media might just do your soul. I think maybe they're right. I think it depletes it",
+      "words": [
+        {
+          "word": " Constantly",
+          "start": 7691.44,
+          "end": 7691.84,
+          "probability": 0.993
+        },
+        {
+          "word": " on",
+          "start": 7691.84,
+          "end": 7691.98,
+          "probability": 1.0
+        },
+        {
+          "word": " social",
+          "start": 7691.98,
+          "end": 7692.24,
+          "probability": 0.999
+        },
+        {
+          "word": " media",
+          "start": 7692.24,
+          "end": 7692.52,
+          "probability": 0.998
+        },
+        {
+          "word": " might",
+          "start": 7692.52,
+          "end": 7693.04,
+          "probability": 0.998
+        },
+        {
+          "word": " just",
+          "start": 7693.04,
+          "end": 7693.26,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 7693.26,
+          "end": 7693.5,
+          "probability": 0.492
+        },
+        {
+          "word": " your",
+          "start": 7693.5,
+          "end": 7693.72,
+          "probability": 0.922
+        },
+        {
+          "word": " soul.",
+          "start": 7693.72,
+          "end": 7694.02,
+          "probability": 0.971
+        },
+        {
+          "word": " I",
+          "start": 7694.08,
+          "end": 7694.22,
+          "probability": 1.0
+        },
+        {
+          "word": " think",
+          "start": 7694.22,
+          "end": 7694.34,
+          "probability": 1.0
+        },
+        {
+          "word": " maybe",
+          "start": 7694.34,
+          "end": 7694.6,
+          "probability": 0.999
+        },
+        {
+          "word": " they're",
+          "start": 7694.6,
+          "end": 7694.84,
+          "probability": 0.997
+        },
+        {
+          "word": " right.",
+          "start": 7694.84,
+          "end": 7695.04,
+          "probability": 1.0
+        },
+        {
+          "word": " I",
+          "start": 7695.16,
+          "end": 7695.32,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 7695.32,
+          "end": 7695.54,
+          "probability": 1.0
+        },
+        {
+          "word": " it",
+          "start": 7695.54,
+          "end": 7695.7,
+          "probability": 0.999
+        },
+        {
+          "word": " depletes",
+          "start": 7695.7,
+          "end": 7696.2,
+          "probability": 0.996
+        },
+        {
+          "word": " it",
+          "start": 7696.2,
+          "end": 7696.52,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7696.52,
+      "end": 7700.98,
+      "text": "Yeah, and then yeah, I don't think it steals it. I think you get it back. I don't think it's like",
+      "words": [
+        {
+          "word": " Yeah,",
+          "start": 7696.52,
+          "end": 7697.08,
+          "probability": 0.384
+        },
+        {
+          "word": " and",
+          "start": 7697.12,
+          "end": 7697.32,
+          "probability": 0.993
+        },
+        {
+          "word": " then",
+          "start": 7697.32,
+          "end": 7697.66,
+          "probability": 1.0
+        },
+        {
+          "word": " yeah,",
+          "start": 7697.66,
+          "end": 7698.1,
+          "probability": 0.957
+        },
+        {
+          "word": " I",
+          "start": 7698.16,
+          "end": 7698.16,
+          "probability": 0.887
+        },
+        {
+          "word": " don't",
+          "start": 7698.16,
+          "end": 7698.3,
+          "probability": 0.967
+        },
+        {
+          "word": " think",
+          "start": 7698.3,
+          "end": 7698.42,
+          "probability": 0.324
+        },
+        {
+          "word": " it",
+          "start": 7698.42,
+          "end": 7698.56,
+          "probability": 0.655
+        },
+        {
+          "word": " steals",
+          "start": 7698.56,
+          "end": 7698.84,
+          "probability": 0.855
+        },
+        {
+          "word": " it.",
+          "start": 7698.84,
+          "end": 7698.96,
+          "probability": 0.622
+        },
+        {
+          "word": " I",
+          "start": 7698.98,
+          "end": 7699.04,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 7699.04,
+          "end": 7699.18,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 7699.18,
+          "end": 7699.32,
+          "probability": 0.994
+        },
+        {
+          "word": " get",
+          "start": 7699.32,
+          "end": 7699.52,
+          "probability": 0.749
+        },
+        {
+          "word": " it",
+          "start": 7699.52,
+          "end": 7699.68,
+          "probability": 0.997
+        },
+        {
+          "word": " back.",
+          "start": 7699.68,
+          "end": 7700.02,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 7700.08,
+          "end": 7700.34,
+          "probability": 1.0
+        },
+        {
+          "word": " don't",
+          "start": 7700.34,
+          "end": 7700.44,
+          "probability": 1.0
+        },
+        {
+          "word": " think",
+          "start": 7700.44,
+          "end": 7700.58,
+          "probability": 1.0
+        },
+        {
+          "word": " it's",
+          "start": 7700.58,
+          "end": 7700.8,
+          "probability": 1.0
+        },
+        {
+          "word": " like",
+          "start": 7700.8,
+          "end": 7700.98,
+          "probability": 0.999
+        }
+      ]
+    }
+  ]
+}

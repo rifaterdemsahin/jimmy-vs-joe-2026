@@ -1,0 +1,630 @@
+{
+  "id": "social_04",
+  "clip_start_s": 4850.0,
+  "clip_end_s": 4877.0,
+  "text": "four or five hours a day. And it's not giving you much back. But and you make your and if you put something out there right if you if you post something you're making a um uh an offering and then you see whether you get likes and the like is the digital amen. Yes. It's like you're waiting for it to kind of to feedback to give you something and it just doesn't it doesn't have that same in real life like you you know it's that thing of like I'm not puritanical but you know.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4850.0,
+      "end": 4854.94,
+      "text": "four or five hours a day. And it's not giving you much back. But and you make your and if you put",
+      "words": [
+        {
+          "word": " four",
+          "start": 4850.0,
+          "end": 4850.3,
+          "probability": 0.475
+        },
+        {
+          "word": " or",
+          "start": 4850.3,
+          "end": 4850.44,
+          "probability": 0.696
+        },
+        {
+          "word": " five",
+          "start": 4850.44,
+          "end": 4850.6,
+          "probability": 0.997
+        },
+        {
+          "word": " hours",
+          "start": 4850.6,
+          "end": 4850.92,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 4850.92,
+          "end": 4851.28,
+          "probability": 0.996
+        },
+        {
+          "word": " day.",
+          "start": 4851.28,
+          "end": 4851.64,
+          "probability": 0.999
+        },
+        {
+          "word": " And",
+          "start": 4851.9,
+          "end": 4851.9,
+          "probability": 0.482
+        },
+        {
+          "word": " it's",
+          "start": 4851.9,
+          "end": 4852.04,
+          "probability": 0.969
+        },
+        {
+          "word": " not",
+          "start": 4852.04,
+          "end": 4852.26,
+          "probability": 0.999
+        },
+        {
+          "word": " giving",
+          "start": 4852.26,
+          "end": 4852.58,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 4852.58,
+          "end": 4852.74,
+          "probability": 0.998
+        },
+        {
+          "word": " much",
+          "start": 4852.74,
+          "end": 4852.92,
+          "probability": 0.998
+        },
+        {
+          "word": " back.",
+          "start": 4852.92,
+          "end": 4853.28,
+          "probability": 0.989
+        },
+        {
+          "word": " But",
+          "start": 4853.44,
+          "end": 4853.46,
+          "probability": 0.477
+        },
+        {
+          "word": " and",
+          "start": 4853.46,
+          "end": 4853.68,
+          "probability": 0.314
+        },
+        {
+          "word": " you",
+          "start": 4853.68,
+          "end": 4853.86,
+          "probability": 0.926
+        },
+        {
+          "word": " make",
+          "start": 4853.86,
+          "end": 4854.1,
+          "probability": 0.984
+        },
+        {
+          "word": " your",
+          "start": 4854.1,
+          "end": 4854.32,
+          "probability": 0.937
+        },
+        {
+          "word": " and",
+          "start": 4854.32,
+          "end": 4854.46,
+          "probability": 0.602
+        },
+        {
+          "word": " if",
+          "start": 4854.46,
+          "end": 4854.56,
+          "probability": 0.997
+        },
+        {
+          "word": " you",
+          "start": 4854.56,
+          "end": 4854.7,
+          "probability": 0.999
+        },
+        {
+          "word": " put",
+          "start": 4854.7,
+          "end": 4854.94,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4854.94,
+      "end": 4860.82,
+      "text": "something out there right if you if you post something you're making a um uh an offering",
+      "words": [
+        {
+          "word": " something",
+          "start": 4854.94,
+          "end": 4855.18,
+          "probability": 0.999
+        },
+        {
+          "word": " out",
+          "start": 4855.18,
+          "end": 4855.4,
+          "probability": 0.999
+        },
+        {
+          "word": " there",
+          "start": 4855.4,
+          "end": 4855.58,
+          "probability": 0.981
+        },
+        {
+          "word": " right",
+          "start": 4855.58,
+          "end": 4855.78,
+          "probability": 0.385
+        },
+        {
+          "word": " if",
+          "start": 4855.78,
+          "end": 4856.04,
+          "probability": 0.554
+        },
+        {
+          "word": " you",
+          "start": 4856.04,
+          "end": 4856.18,
+          "probability": 0.997
+        },
+        {
+          "word": " if",
+          "start": 4856.18,
+          "end": 4856.34,
+          "probability": 0.883
+        },
+        {
+          "word": " you",
+          "start": 4856.34,
+          "end": 4856.46,
+          "probability": 0.999
+        },
+        {
+          "word": " post",
+          "start": 4856.46,
+          "end": 4856.7,
+          "probability": 0.982
+        },
+        {
+          "word": " something",
+          "start": 4856.7,
+          "end": 4857.08,
+          "probability": 0.999
+        },
+        {
+          "word": " you're",
+          "start": 4857.08,
+          "end": 4857.76,
+          "probability": 0.896
+        },
+        {
+          "word": " making",
+          "start": 4857.76,
+          "end": 4858.04,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 4858.04,
+          "end": 4858.66,
+          "probability": 0.794
+        },
+        {
+          "word": " um",
+          "start": 4858.66,
+          "end": 4859.48,
+          "probability": 0.232
+        },
+        {
+          "word": " uh",
+          "start": 4859.48,
+          "end": 4860.0,
+          "probability": 0.414
+        },
+        {
+          "word": " an",
+          "start": 4860.0,
+          "end": 4860.46,
+          "probability": 0.97
+        },
+        {
+          "word": " offering",
+          "start": 4860.46,
+          "end": 4860.82,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4860.82,
+      "end": 4866.32,
+      "text": "and then you see whether you get likes and the like is the digital amen. Yes. It's like you're",
+      "words": [
+        {
+          "word": " and",
+          "start": 4860.82,
+          "end": 4861.52,
+          "probability": 0.958
+        },
+        {
+          "word": " then",
+          "start": 4861.52,
+          "end": 4861.62,
+          "probability": 1.0
+        },
+        {
+          "word": " you",
+          "start": 4861.62,
+          "end": 4861.74,
+          "probability": 1.0
+        },
+        {
+          "word": " see",
+          "start": 4861.74,
+          "end": 4861.94,
+          "probability": 1.0
+        },
+        {
+          "word": " whether",
+          "start": 4861.94,
+          "end": 4862.12,
+          "probability": 0.995
+        },
+        {
+          "word": " you",
+          "start": 4862.12,
+          "end": 4862.24,
+          "probability": 1.0
+        },
+        {
+          "word": " get",
+          "start": 4862.24,
+          "end": 4862.42,
+          "probability": 1.0
+        },
+        {
+          "word": " likes",
+          "start": 4862.42,
+          "end": 4862.76,
+          "probability": 0.974
+        },
+        {
+          "word": " and",
+          "start": 4862.76,
+          "end": 4863.36,
+          "probability": 0.795
+        },
+        {
+          "word": " the",
+          "start": 4863.36,
+          "end": 4863.48,
+          "probability": 0.999
+        },
+        {
+          "word": " like",
+          "start": 4863.48,
+          "end": 4863.64,
+          "probability": 0.955
+        },
+        {
+          "word": " is",
+          "start": 4863.64,
+          "end": 4863.82,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 4863.82,
+          "end": 4864.02,
+          "probability": 0.995
+        },
+        {
+          "word": " digital",
+          "start": 4864.02,
+          "end": 4864.4,
+          "probability": 0.928
+        },
+        {
+          "word": " amen.",
+          "start": 4864.4,
+          "end": 4864.8,
+          "probability": 0.711
+        },
+        {
+          "word": " Yes.",
+          "start": 4865.4,
+          "end": 4865.56,
+          "probability": 0.952
+        },
+        {
+          "word": " It's",
+          "start": 4865.7,
+          "end": 4865.86,
+          "probability": 0.987
+        },
+        {
+          "word": " like",
+          "start": 4865.86,
+          "end": 4865.96,
+          "probability": 1.0
+        },
+        {
+          "word": " you're",
+          "start": 4865.96,
+          "end": 4866.32,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4866.32,
+      "end": 4871.1,
+      "text": "waiting for it to kind of to feedback to give you something and it just doesn't it doesn't have that",
+      "words": [
+        {
+          "word": " waiting",
+          "start": 4866.32,
+          "end": 4866.6,
+          "probability": 0.715
+        },
+        {
+          "word": " for",
+          "start": 4866.6,
+          "end": 4866.84,
+          "probability": 1.0
+        },
+        {
+          "word": " it",
+          "start": 4866.84,
+          "end": 4866.92,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 4866.92,
+          "end": 4867.04,
+          "probability": 0.999
+        },
+        {
+          "word": " kind",
+          "start": 4867.04,
+          "end": 4867.16,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 4867.16,
+          "end": 4867.56,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 4867.56,
+          "end": 4867.92,
+          "probability": 0.814
+        },
+        {
+          "word": " feedback",
+          "start": 4867.92,
+          "end": 4868.18,
+          "probability": 0.862
+        },
+        {
+          "word": " to",
+          "start": 4868.18,
+          "end": 4868.38,
+          "probability": 0.97
+        },
+        {
+          "word": " give",
+          "start": 4868.38,
+          "end": 4868.52,
+          "probability": 1.0
+        },
+        {
+          "word": " you",
+          "start": 4868.52,
+          "end": 4868.64,
+          "probability": 1.0
+        },
+        {
+          "word": " something",
+          "start": 4868.64,
+          "end": 4868.98,
+          "probability": 1.0
+        },
+        {
+          "word": " and",
+          "start": 4868.98,
+          "end": 4869.48,
+          "probability": 0.859
+        },
+        {
+          "word": " it",
+          "start": 4869.48,
+          "end": 4869.64,
+          "probability": 0.999
+        },
+        {
+          "word": " just",
+          "start": 4869.64,
+          "end": 4870.08,
+          "probability": 0.624
+        },
+        {
+          "word": " doesn't",
+          "start": 4870.08,
+          "end": 4870.42,
+          "probability": 0.994
+        },
+        {
+          "word": " it",
+          "start": 4870.42,
+          "end": 4870.52,
+          "probability": 0.866
+        },
+        {
+          "word": " doesn't",
+          "start": 4870.52,
+          "end": 4870.72,
+          "probability": 0.995
+        },
+        {
+          "word": " have",
+          "start": 4870.72,
+          "end": 4870.9,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 4870.9,
+          "end": 4871.1,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4871.1,
+      "end": 4876.98,
+      "text": "same in real life like you you know it's that thing of like I'm not puritanical but you know.",
+      "words": [
+        {
+          "word": " same",
+          "start": 4871.1,
+          "end": 4871.56,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 4871.56,
+          "end": 4872.48,
+          "probability": 0.979
+        },
+        {
+          "word": " real",
+          "start": 4872.48,
+          "end": 4872.68,
+          "probability": 0.999
+        },
+        {
+          "word": " life",
+          "start": 4872.68,
+          "end": 4872.86,
+          "probability": 0.999
+        },
+        {
+          "word": " like",
+          "start": 4872.86,
+          "end": 4873.06,
+          "probability": 0.829
+        },
+        {
+          "word": " you",
+          "start": 4873.06,
+          "end": 4873.22,
+          "probability": 0.993
+        },
+        {
+          "word": " you",
+          "start": 4873.22,
+          "end": 4873.52,
+          "probability": 0.937
+        },
+        {
+          "word": " know",
+          "start": 4873.52,
+          "end": 4873.84,
+          "probability": 0.781
+        },
+        {
+          "word": " it's",
+          "start": 4873.84,
+          "end": 4874.16,
+          "probability": 0.963
+        },
+        {
+          "word": " that",
+          "start": 4874.16,
+          "end": 4874.28,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 4874.28,
+          "end": 4874.4,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 4874.4,
+          "end": 4874.52,
+          "probability": 0.995
+        },
+        {
+          "word": " like",
+          "start": 4874.52,
+          "end": 4874.64,
+          "probability": 0.97
+        },
+        {
+          "word": " I'm",
+          "start": 4874.64,
+          "end": 4874.8,
+          "probability": 0.828
+        },
+        {
+          "word": " not",
+          "start": 4874.8,
+          "end": 4875.06,
+          "probability": 1.0
+        },
+        {
+          "word": " puritanical",
+          "start": 4875.06,
+          "end": 4875.88,
+          "probability": 0.987
+        },
+        {
+          "word": " but",
+          "start": 4875.88,
+          "end": 4876.14,
+          "probability": 0.961
+        },
+        {
+          "word": " you",
+          "start": 4876.14,
+          "end": 4876.98,
+          "probability": 0.939
+        },
+        {
+          "word": " know.",
+          "start": 4876.98,
+          "end": 4876.98,
+          "probability": 0.891
+        }
+      ]
+    }
+  ]
+}

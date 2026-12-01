@@ -1,0 +1,480 @@
+{
+  "id": "social_05",
+  "clip_start_s": 4870.0,
+  "clip_end_s": 4897.0,
+  "text": "doesn't it doesn't have that same in real life like you you know it's that thing of like I'm not puritanical but you know porn as a substitute for sex like being having friends online being being famous on Instagram is like being rich in monopoly right you want the real thing that the IRL yeah for sure for sure I think you're doing a great thing by encouraging people to participate",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4870.0,
+      "end": 4874.28,
+      "text": "doesn't it doesn't have that same in real life like you you know it's that",
+      "words": [
+        {
+          "word": " doesn't",
+          "start": 4870.0,
+          "end": 4870.4,
+          "probability": 0.626
+        },
+        {
+          "word": " it",
+          "start": 4870.4,
+          "end": 4870.5,
+          "probability": 0.785
+        },
+        {
+          "word": " doesn't",
+          "start": 4870.5,
+          "end": 4870.72,
+          "probability": 0.731
+        },
+        {
+          "word": " have",
+          "start": 4870.72,
+          "end": 4870.88,
+          "probability": 0.996
+        },
+        {
+          "word": " that",
+          "start": 4870.88,
+          "end": 4871.1,
+          "probability": 0.998
+        },
+        {
+          "word": " same",
+          "start": 4871.1,
+          "end": 4871.56,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 4871.56,
+          "end": 4872.48,
+          "probability": 0.954
+        },
+        {
+          "word": " real",
+          "start": 4872.48,
+          "end": 4872.68,
+          "probability": 0.996
+        },
+        {
+          "word": " life",
+          "start": 4872.68,
+          "end": 4872.86,
+          "probability": 0.994
+        },
+        {
+          "word": " like",
+          "start": 4872.86,
+          "end": 4873.06,
+          "probability": 0.882
+        },
+        {
+          "word": " you",
+          "start": 4873.06,
+          "end": 4873.22,
+          "probability": 0.983
+        },
+        {
+          "word": " you",
+          "start": 4873.22,
+          "end": 4873.6,
+          "probability": 0.852
+        },
+        {
+          "word": " know",
+          "start": 4873.6,
+          "end": 4873.86,
+          "probability": 0.799
+        },
+        {
+          "word": " it's",
+          "start": 4873.86,
+          "end": 4874.18,
+          "probability": 0.917
+        },
+        {
+          "word": " that",
+          "start": 4874.18,
+          "end": 4874.28,
+          "probability": 0.984
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4874.28,
+      "end": 4879.18,
+      "text": "thing of like I'm not puritanical but you know porn as a substitute for sex",
+      "words": [
+        {
+          "word": " thing",
+          "start": 4874.28,
+          "end": 4874.4,
+          "probability": 0.995
+        },
+        {
+          "word": " of",
+          "start": 4874.4,
+          "end": 4874.52,
+          "probability": 0.985
+        },
+        {
+          "word": " like",
+          "start": 4874.52,
+          "end": 4874.64,
+          "probability": 0.812
+        },
+        {
+          "word": " I'm",
+          "start": 4874.64,
+          "end": 4874.8,
+          "probability": 0.919
+        },
+        {
+          "word": " not",
+          "start": 4874.8,
+          "end": 4875.04,
+          "probability": 0.999
+        },
+        {
+          "word": " puritanical",
+          "start": 4875.04,
+          "end": 4875.86,
+          "probability": 0.95
+        },
+        {
+          "word": " but",
+          "start": 4875.86,
+          "end": 4876.16,
+          "probability": 0.974
+        },
+        {
+          "word": " you",
+          "start": 4876.16,
+          "end": 4877.0,
+          "probability": 0.975
+        },
+        {
+          "word": " know",
+          "start": 4877.0,
+          "end": 4877.48,
+          "probability": 0.999
+        },
+        {
+          "word": " porn",
+          "start": 4877.48,
+          "end": 4877.86,
+          "probability": 0.955
+        },
+        {
+          "word": " as",
+          "start": 4877.86,
+          "end": 4878.04,
+          "probability": 0.703
+        },
+        {
+          "word": " a",
+          "start": 4878.04,
+          "end": 4878.22,
+          "probability": 0.998
+        },
+        {
+          "word": " substitute",
+          "start": 4878.22,
+          "end": 4878.56,
+          "probability": 1.0
+        },
+        {
+          "word": " for",
+          "start": 4878.56,
+          "end": 4878.82,
+          "probability": 0.998
+        },
+        {
+          "word": " sex",
+          "start": 4878.82,
+          "end": 4879.18,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4879.18,
+      "end": 4885.56,
+      "text": "like being having friends online being being famous on Instagram is like being",
+      "words": [
+        {
+          "word": " like",
+          "start": 4879.18,
+          "end": 4879.66,
+          "probability": 0.969
+        },
+        {
+          "word": " being",
+          "start": 4879.66,
+          "end": 4880.22,
+          "probability": 0.931
+        },
+        {
+          "word": " having",
+          "start": 4880.22,
+          "end": 4880.78,
+          "probability": 0.985
+        },
+        {
+          "word": " friends",
+          "start": 4880.78,
+          "end": 4881.38,
+          "probability": 0.998
+        },
+        {
+          "word": " online",
+          "start": 4881.38,
+          "end": 4882.44,
+          "probability": 0.989
+        },
+        {
+          "word": " being",
+          "start": 4882.44,
+          "end": 4883.46,
+          "probability": 0.865
+        },
+        {
+          "word": " being",
+          "start": 4883.46,
+          "end": 4883.8,
+          "probability": 0.865
+        },
+        {
+          "word": " famous",
+          "start": 4883.8,
+          "end": 4884.18,
+          "probability": 1.0
+        },
+        {
+          "word": " on",
+          "start": 4884.18,
+          "end": 4884.54,
+          "probability": 0.999
+        },
+        {
+          "word": " Instagram",
+          "start": 4884.54,
+          "end": 4884.88,
+          "probability": 0.927
+        },
+        {
+          "word": " is",
+          "start": 4884.88,
+          "end": 4885.06,
+          "probability": 0.994
+        },
+        {
+          "word": " like",
+          "start": 4885.06,
+          "end": 4885.22,
+          "probability": 0.999
+        },
+        {
+          "word": " being",
+          "start": 4885.22,
+          "end": 4885.56,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4885.56,
+      "end": 4893.04,
+      "text": "rich in monopoly right you want the real thing that the IRL yeah for sure for",
+      "words": [
+        {
+          "word": " rich",
+          "start": 4885.56,
+          "end": 4885.98,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 4885.98,
+          "end": 4886.12,
+          "probability": 0.974
+        },
+        {
+          "word": " monopoly",
+          "start": 4886.12,
+          "end": 4886.52,
+          "probability": 0.765
+        },
+        {
+          "word": " right",
+          "start": 4886.52,
+          "end": 4887.16,
+          "probability": 0.91
+        },
+        {
+          "word": " you",
+          "start": 4887.16,
+          "end": 4887.38,
+          "probability": 0.935
+        },
+        {
+          "word": " want",
+          "start": 4887.38,
+          "end": 4887.56,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 4887.56,
+          "end": 4887.8,
+          "probability": 0.999
+        },
+        {
+          "word": " real",
+          "start": 4887.8,
+          "end": 4888.08,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 4888.08,
+          "end": 4888.74,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 4888.74,
+          "end": 4889.1,
+          "probability": 0.359
+        },
+        {
+          "word": " the",
+          "start": 4889.1,
+          "end": 4889.32,
+          "probability": 0.826
+        },
+        {
+          "word": " IRL",
+          "start": 4889.32,
+          "end": 4889.76,
+          "probability": 0.965
+        },
+        {
+          "word": " yeah",
+          "start": 4889.76,
+          "end": 4890.34,
+          "probability": 0.914
+        },
+        {
+          "word": " for",
+          "start": 4890.34,
+          "end": 4890.86,
+          "probability": 0.982
+        },
+        {
+          "word": " sure",
+          "start": 4890.86,
+          "end": 4891.36,
+          "probability": 0.901
+        },
+        {
+          "word": " for",
+          "start": 4891.36,
+          "end": 4893.04,
+          "probability": 0.722
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4893.04,
+      "end": 4896.98,
+      "text": "sure I think you're doing a great thing by encouraging people to participate",
+      "words": [
+        {
+          "word": " sure",
+          "start": 4893.04,
+          "end": 4893.4,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 4893.4,
+          "end": 4894.32,
+          "probability": 0.957
+        },
+        {
+          "word": " think",
+          "start": 4894.32,
+          "end": 4894.52,
+          "probability": 1.0
+        },
+        {
+          "word": " you're",
+          "start": 4894.52,
+          "end": 4894.7,
+          "probability": 1.0
+        },
+        {
+          "word": " doing",
+          "start": 4894.7,
+          "end": 4894.84,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 4894.84,
+          "end": 4895.0,
+          "probability": 0.999
+        },
+        {
+          "word": " great",
+          "start": 4895.0,
+          "end": 4895.18,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 4895.18,
+          "end": 4895.4,
+          "probability": 0.995
+        },
+        {
+          "word": " by",
+          "start": 4895.4,
+          "end": 4895.62,
+          "probability": 0.998
+        },
+        {
+          "word": " encouraging",
+          "start": 4895.62,
+          "end": 4895.98,
+          "probability": 0.999
+        },
+        {
+          "word": " people",
+          "start": 4895.98,
+          "end": 4896.32,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 4896.32,
+          "end": 4896.62,
+          "probability": 0.999
+        },
+        {
+          "word": " participate",
+          "start": 4896.62,
+          "end": 4896.98,
+          "probability": 0.984
+        }
+      ]
+    }
+  ]
+}

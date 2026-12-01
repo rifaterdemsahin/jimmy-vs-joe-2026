@@ -1,0 +1,544 @@
+{
+  "id": "addiction_01",
+  "clip_start_s": 407.0,
+  "clip_end_s": 439.0,
+  "text": "27 these incredible musicians Janis Joplin and Jimi Hendrix and Amy Winehouse these like Incredible artists, and I think it's because they are more sensitive than We are that they've got like everything is They're feeling everything that and to be that good So then they're numbing themselves the drugs are the medication to just I just and I need to not feel this Well there's certainly a lot of that going on no one would deny that you know",
+  "segments": [
+    {
+      "id": 0,
+      "start": 407.0,
+      "end": 413.22,
+      "text": "27 these incredible musicians Janis Joplin and Jimi Hendrix and Amy Winehouse these like",
+      "words": [
+        {
+          "word": " 27",
+          "start": 407.0,
+          "end": 407.5,
+          "probability": 0.594
+        },
+        {
+          "word": " these",
+          "start": 407.5,
+          "end": 408.0,
+          "probability": 0.816
+        },
+        {
+          "word": " incredible",
+          "start": 408.0,
+          "end": 408.52,
+          "probability": 0.995
+        },
+        {
+          "word": " musicians",
+          "start": 408.52,
+          "end": 409.1,
+          "probability": 0.995
+        },
+        {
+          "word": " Janis",
+          "start": 409.1,
+          "end": 409.46,
+          "probability": 0.845
+        },
+        {
+          "word": " Joplin",
+          "start": 409.46,
+          "end": 409.78,
+          "probability": 0.989
+        },
+        {
+          "word": " and",
+          "start": 409.78,
+          "end": 410.38,
+          "probability": 0.98
+        },
+        {
+          "word": " Jimi",
+          "start": 410.38,
+          "end": 410.62,
+          "probability": 0.886
+        },
+        {
+          "word": " Hendrix",
+          "start": 410.62,
+          "end": 410.96,
+          "probability": 0.994
+        },
+        {
+          "word": " and",
+          "start": 410.96,
+          "end": 411.54,
+          "probability": 0.984
+        },
+        {
+          "word": " Amy",
+          "start": 411.54,
+          "end": 412.0,
+          "probability": 0.95
+        },
+        {
+          "word": " Winehouse",
+          "start": 412.0,
+          "end": 412.4,
+          "probability": 0.978
+        },
+        {
+          "word": " these",
+          "start": 412.4,
+          "end": 412.6,
+          "probability": 0.862
+        },
+        {
+          "word": " like",
+          "start": 412.6,
+          "end": 413.22,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 413.22,
+      "end": 417.02,
+      "text": "Incredible artists, and I think it's because they are",
+      "words": [
+        {
+          "word": " Incredible",
+          "start": 413.22,
+          "end": 414.12,
+          "probability": 0.56
+        },
+        {
+          "word": " artists,",
+          "start": 414.12,
+          "end": 414.84,
+          "probability": 0.991
+        },
+        {
+          "word": " and",
+          "start": 414.84,
+          "end": 415.3,
+          "probability": 0.766
+        },
+        {
+          "word": " I",
+          "start": 415.3,
+          "end": 415.4,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 415.4,
+          "end": 415.58,
+          "probability": 1.0
+        },
+        {
+          "word": " it's",
+          "start": 415.58,
+          "end": 415.76,
+          "probability": 1.0
+        },
+        {
+          "word": " because",
+          "start": 415.76,
+          "end": 416.18,
+          "probability": 1.0
+        },
+        {
+          "word": " they",
+          "start": 416.18,
+          "end": 416.86,
+          "probability": 0.999
+        },
+        {
+          "word": " are",
+          "start": 416.86,
+          "end": 417.24,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 417.82,
+      "end": 420.1,
+      "text": "more sensitive than",
+      "words": [
+        {
+          "word": " more",
+          "start": 417.82,
+          "end": 418.38,
+          "probability": 0.508
+        },
+        {
+          "word": " sensitive",
+          "start": 418.38,
+          "end": 419.06,
+          "probability": 0.985
+        },
+        {
+          "word": " than",
+          "start": 419.06,
+          "end": 420.1,
+          "probability": 0.747
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 420.1,
+      "end": 423.18,
+      "text": "We are that they've got like everything is",
+      "words": [
+        {
+          "word": " We",
+          "start": 420.1,
+          "end": 420.92,
+          "probability": 0.636
+        },
+        {
+          "word": " are",
+          "start": 420.92,
+          "end": 421.36,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 421.36,
+          "end": 421.74,
+          "probability": 0.824
+        },
+        {
+          "word": " they've",
+          "start": 421.74,
+          "end": 422.0,
+          "probability": 0.979
+        },
+        {
+          "word": " got",
+          "start": 422.0,
+          "end": 422.14,
+          "probability": 1.0
+        },
+        {
+          "word": " like",
+          "start": 422.14,
+          "end": 422.34,
+          "probability": 0.999
+        },
+        {
+          "word": " everything",
+          "start": 422.34,
+          "end": 422.98,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 422.98,
+          "end": 423.36,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 424.16,
+      "end": 427.44,
+      "text": "They're feeling everything that and to be that good",
+      "words": [
+        {
+          "word": " They're",
+          "start": 424.16,
+          "end": 424.8,
+          "probability": 0.913
+        },
+        {
+          "word": " feeling",
+          "start": 424.8,
+          "end": 425.02,
+          "probability": 0.999
+        },
+        {
+          "word": " everything",
+          "start": 425.02,
+          "end": 425.92,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 425.92,
+          "end": 426.12,
+          "probability": 0.516
+        },
+        {
+          "word": " and",
+          "start": 426.12,
+          "end": 426.42,
+          "probability": 0.99
+        },
+        {
+          "word": " to",
+          "start": 426.42,
+          "end": 426.58,
+          "probability": 0.919
+        },
+        {
+          "word": " be",
+          "start": 426.58,
+          "end": 426.82,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 426.82,
+          "end": 427.06,
+          "probability": 0.999
+        },
+        {
+          "word": " good",
+          "start": 427.06,
+          "end": 427.44,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 427.44,
+      "end": 433.86,
+      "text": "So then they're numbing themselves the drugs are the medication to just I just and I need to not feel this",
+      "words": [
+        {
+          "word": " So",
+          "start": 427.44,
+          "end": 427.88,
+          "probability": 0.372
+        },
+        {
+          "word": " then",
+          "start": 427.88,
+          "end": 428.08,
+          "probability": 0.998
+        },
+        {
+          "word": " they're",
+          "start": 428.08,
+          "end": 428.36,
+          "probability": 0.986
+        },
+        {
+          "word": " numbing",
+          "start": 428.36,
+          "end": 428.64,
+          "probability": 0.996
+        },
+        {
+          "word": " themselves",
+          "start": 428.64,
+          "end": 429.26,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 429.26,
+          "end": 429.66,
+          "probability": 0.829
+        },
+        {
+          "word": " drugs",
+          "start": 429.66,
+          "end": 429.96,
+          "probability": 0.999
+        },
+        {
+          "word": " are",
+          "start": 429.96,
+          "end": 430.14,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 430.14,
+          "end": 430.28,
+          "probability": 0.999
+        },
+        {
+          "word": " medication",
+          "start": 430.28,
+          "end": 430.9,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 430.9,
+          "end": 431.46,
+          "probability": 0.906
+        },
+        {
+          "word": " just",
+          "start": 431.46,
+          "end": 431.64,
+          "probability": 0.995
+        },
+        {
+          "word": " I",
+          "start": 431.64,
+          "end": 431.82,
+          "probability": 0.432
+        },
+        {
+          "word": " just",
+          "start": 431.82,
+          "end": 431.96,
+          "probability": 0.768
+        },
+        {
+          "word": " and",
+          "start": 431.96,
+          "end": 432.2,
+          "probability": 0.505
+        },
+        {
+          "word": " I",
+          "start": 432.2,
+          "end": 432.44,
+          "probability": 0.99
+        },
+        {
+          "word": " need",
+          "start": 432.44,
+          "end": 432.56,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 432.56,
+          "end": 432.7,
+          "probability": 0.999
+        },
+        {
+          "word": " not",
+          "start": 432.7,
+          "end": 432.9,
+          "probability": 0.999
+        },
+        {
+          "word": " feel",
+          "start": 432.9,
+          "end": 433.28,
+          "probability": 0.999
+        },
+        {
+          "word": " this",
+          "start": 433.28,
+          "end": 433.86,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 433.86,
+      "end": 438.9,
+      "text": "Well there's certainly a lot of that going on no one would deny that you know",
+      "words": [
+        {
+          "word": " Well",
+          "start": 433.86,
+          "end": 434.56,
+          "probability": 0.785
+        },
+        {
+          "word": " there's",
+          "start": 434.56,
+          "end": 434.76,
+          "probability": 0.645
+        },
+        {
+          "word": " certainly",
+          "start": 434.76,
+          "end": 435.0,
+          "probability": 0.995
+        },
+        {
+          "word": " a",
+          "start": 435.0,
+          "end": 435.18,
+          "probability": 0.98
+        },
+        {
+          "word": " lot",
+          "start": 435.18,
+          "end": 435.32,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 435.32,
+          "end": 435.42,
+          "probability": 0.99
+        },
+        {
+          "word": " that",
+          "start": 435.42,
+          "end": 435.58,
+          "probability": 0.996
+        },
+        {
+          "word": " going",
+          "start": 435.58,
+          "end": 435.8,
+          "probability": 0.988
+        },
+        {
+          "word": " on",
+          "start": 435.8,
+          "end": 436.32,
+          "probability": 0.991
+        },
+        {
+          "word": " no",
+          "start": 436.32,
+          "end": 436.7,
+          "probability": 0.082
+        },
+        {
+          "word": " one",
+          "start": 436.7,
+          "end": 436.82,
+          "probability": 0.976
+        },
+        {
+          "word": " would",
+          "start": 436.82,
+          "end": 436.98,
+          "probability": 0.997
+        },
+        {
+          "word": " deny",
+          "start": 436.98,
+          "end": 437.26,
+          "probability": 0.997
+        },
+        {
+          "word": " that",
+          "start": 437.26,
+          "end": 437.76,
+          "probability": 0.996
+        },
+        {
+          "word": " you",
+          "start": 437.76,
+          "end": 438.62,
+          "probability": 0.421
+        },
+        {
+          "word": " know",
+          "start": 438.62,
+          "end": 438.9,
+          "probability": 0.992
+        }
+      ]
+    }
+  ]
+}

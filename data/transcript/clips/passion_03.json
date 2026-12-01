@@ -1,0 +1,612 @@
+{
+  "id": "passion_03",
+  "clip_start_s": 2703.0,
+  "clip_end_s": 2729.0,
+  "text": "Then there's motivation. I want to do this thing. I want to do it and then there's obsession I can't not do this thing. Mmm, and we're very lucky in life that we found obsessions things that it doesn't you know We're just like I would do if there's no money in it doesn't matter. I'm just I'm into it. Yes But the issue with pool your story about pool there is that it was all about money It wasn't about the joy of the game the beauty of that game like a play",
+  "segments": [
+    {
+      "id": 0,
+      "start": 2703.0,
+      "end": 2707.36,
+      "text": "Then there's motivation. I want to do this thing. I want to do it and then there's obsession",
+      "words": [
+        {
+          "word": " Then",
+          "start": 2703.0,
+          "end": 2703.5,
+          "probability": 0.678
+        },
+        {
+          "word": " there's",
+          "start": 2703.5,
+          "end": 2703.7,
+          "probability": 0.924
+        },
+        {
+          "word": " motivation.",
+          "start": 2703.7,
+          "end": 2704.12,
+          "probability": 0.991
+        },
+        {
+          "word": " I",
+          "start": 2704.12,
+          "end": 2704.34,
+          "probability": 0.983
+        },
+        {
+          "word": " want",
+          "start": 2704.34,
+          "end": 2704.56,
+          "probability": 0.988
+        },
+        {
+          "word": " to",
+          "start": 2704.56,
+          "end": 2704.68,
+          "probability": 1.0
+        },
+        {
+          "word": " do",
+          "start": 2704.68,
+          "end": 2704.8,
+          "probability": 1.0
+        },
+        {
+          "word": " this",
+          "start": 2704.8,
+          "end": 2705.0,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 2705.0,
+          "end": 2705.46,
+          "probability": 0.998
+        },
+        {
+          "word": " I",
+          "start": 2705.46,
+          "end": 2705.8,
+          "probability": 0.996
+        },
+        {
+          "word": " want",
+          "start": 2705.8,
+          "end": 2705.92,
+          "probability": 0.952
+        },
+        {
+          "word": " to",
+          "start": 2705.92,
+          "end": 2706.0,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 2706.0,
+          "end": 2706.1,
+          "probability": 0.999
+        },
+        {
+          "word": " it",
+          "start": 2706.1,
+          "end": 2706.3,
+          "probability": 0.915
+        },
+        {
+          "word": " and",
+          "start": 2706.3,
+          "end": 2706.58,
+          "probability": 0.903
+        },
+        {
+          "word": " then",
+          "start": 2706.58,
+          "end": 2706.72,
+          "probability": 0.999
+        },
+        {
+          "word": " there's",
+          "start": 2706.72,
+          "end": 2707.04,
+          "probability": 0.843
+        },
+        {
+          "word": " obsession",
+          "start": 2707.04,
+          "end": 2707.36,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2707.36,
+      "end": 2714.68,
+      "text": "I can't not do this thing. Mmm, and we're very lucky in life that we found obsessions things that it doesn't you know",
+      "words": [
+        {
+          "word": " I",
+          "start": 2707.36,
+          "end": 2707.86,
+          "probability": 0.75
+        },
+        {
+          "word": " can't",
+          "start": 2707.86,
+          "end": 2708.38,
+          "probability": 0.984
+        },
+        {
+          "word": " not",
+          "start": 2708.38,
+          "end": 2708.6,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 2708.6,
+          "end": 2708.9,
+          "probability": 0.999
+        },
+        {
+          "word": " this",
+          "start": 2708.9,
+          "end": 2709.16,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 2709.16,
+          "end": 2709.54,
+          "probability": 0.999
+        },
+        {
+          "word": " Mmm,",
+          "start": 2709.78,
+          "end": 2710.22,
+          "probability": 0.766
+        },
+        {
+          "word": " and",
+          "start": 2710.3,
+          "end": 2710.44,
+          "probability": 0.999
+        },
+        {
+          "word": " we're",
+          "start": 2710.44,
+          "end": 2710.62,
+          "probability": 0.999
+        },
+        {
+          "word": " very",
+          "start": 2710.62,
+          "end": 2710.82,
+          "probability": 1.0
+        },
+        {
+          "word": " lucky",
+          "start": 2710.82,
+          "end": 2711.08,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 2711.08,
+          "end": 2711.26,
+          "probability": 1.0
+        },
+        {
+          "word": " life",
+          "start": 2711.26,
+          "end": 2711.42,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 2711.42,
+          "end": 2711.56,
+          "probability": 0.997
+        },
+        {
+          "word": " we",
+          "start": 2711.56,
+          "end": 2711.72,
+          "probability": 0.999
+        },
+        {
+          "word": " found",
+          "start": 2711.72,
+          "end": 2712.14,
+          "probability": 0.997
+        },
+        {
+          "word": " obsessions",
+          "start": 2712.14,
+          "end": 2713.24,
+          "probability": 0.969
+        },
+        {
+          "word": " things",
+          "start": 2713.24,
+          "end": 2713.54,
+          "probability": 0.841
+        },
+        {
+          "word": " that",
+          "start": 2713.54,
+          "end": 2713.72,
+          "probability": 0.264
+        },
+        {
+          "word": " it",
+          "start": 2713.72,
+          "end": 2713.88,
+          "probability": 0.967
+        },
+        {
+          "word": " doesn't",
+          "start": 2713.88,
+          "end": 2714.18,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 2714.18,
+          "end": 2714.5,
+          "probability": 0.669
+        },
+        {
+          "word": " know",
+          "start": 2714.5,
+          "end": 2714.68,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2714.68,
+      "end": 2719.36,
+      "text": "We're just like I would do if there's no money in it doesn't matter. I'm just I'm into it. Yes",
+      "words": [
+        {
+          "word": " We're",
+          "start": 2714.68,
+          "end": 2714.96,
+          "probability": 0.915
+        },
+        {
+          "word": " just",
+          "start": 2714.96,
+          "end": 2715.06,
+          "probability": 1.0
+        },
+        {
+          "word": " like",
+          "start": 2715.06,
+          "end": 2715.46,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 2715.46,
+          "end": 2715.76,
+          "probability": 0.943
+        },
+        {
+          "word": " would",
+          "start": 2715.76,
+          "end": 2715.86,
+          "probability": 0.601
+        },
+        {
+          "word": " do",
+          "start": 2715.86,
+          "end": 2715.96,
+          "probability": 0.999
+        },
+        {
+          "word": " if",
+          "start": 2715.96,
+          "end": 2716.18,
+          "probability": 0.498
+        },
+        {
+          "word": " there's",
+          "start": 2716.18,
+          "end": 2716.38,
+          "probability": 1.0
+        },
+        {
+          "word": " no",
+          "start": 2716.38,
+          "end": 2716.5,
+          "probability": 0.999
+        },
+        {
+          "word": " money",
+          "start": 2716.5,
+          "end": 2716.7,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 2716.7,
+          "end": 2716.8,
+          "probability": 0.506
+        },
+        {
+          "word": " it",
+          "start": 2716.8,
+          "end": 2716.92,
+          "probability": 0.993
+        },
+        {
+          "word": " doesn't",
+          "start": 2716.92,
+          "end": 2717.16,
+          "probability": 0.932
+        },
+        {
+          "word": " matter.",
+          "start": 2717.16,
+          "end": 2717.28,
+          "probability": 0.998
+        },
+        {
+          "word": " I'm",
+          "start": 2717.28,
+          "end": 2717.48,
+          "probability": 0.999
+        },
+        {
+          "word": " just",
+          "start": 2717.48,
+          "end": 2717.64,
+          "probability": 1.0
+        },
+        {
+          "word": " I'm",
+          "start": 2717.64,
+          "end": 2717.92,
+          "probability": 0.998
+        },
+        {
+          "word": " into",
+          "start": 2717.92,
+          "end": 2718.1,
+          "probability": 0.999
+        },
+        {
+          "word": " it.",
+          "start": 2718.1,
+          "end": 2718.46,
+          "probability": 1.0
+        },
+        {
+          "word": " Yes",
+          "start": 2718.92,
+          "end": 2719.36,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 2719.36,
+      "end": 2724.72,
+      "text": "But the issue with pool your story about pool there is that it was all about money",
+      "words": [
+        {
+          "word": " But",
+          "start": 2719.36,
+          "end": 2719.8,
+          "probability": 0.57
+        },
+        {
+          "word": " the",
+          "start": 2719.8,
+          "end": 2720.18,
+          "probability": 0.914
+        },
+        {
+          "word": " issue",
+          "start": 2720.18,
+          "end": 2720.58,
+          "probability": 0.622
+        },
+        {
+          "word": " with",
+          "start": 2720.58,
+          "end": 2720.8,
+          "probability": 0.99
+        },
+        {
+          "word": " pool",
+          "start": 2720.8,
+          "end": 2721.12,
+          "probability": 0.928
+        },
+        {
+          "word": " your",
+          "start": 2721.12,
+          "end": 2721.62,
+          "probability": 0.803
+        },
+        {
+          "word": " story",
+          "start": 2721.62,
+          "end": 2721.86,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 2721.86,
+          "end": 2722.04,
+          "probability": 0.994
+        },
+        {
+          "word": " pool",
+          "start": 2722.04,
+          "end": 2722.24,
+          "probability": 0.851
+        },
+        {
+          "word": " there",
+          "start": 2722.24,
+          "end": 2722.5,
+          "probability": 0.951
+        },
+        {
+          "word": " is",
+          "start": 2722.5,
+          "end": 2723.0,
+          "probability": 0.966
+        },
+        {
+          "word": " that",
+          "start": 2723.0,
+          "end": 2723.12,
+          "probability": 1.0
+        },
+        {
+          "word": " it",
+          "start": 2723.12,
+          "end": 2723.2,
+          "probability": 1.0
+        },
+        {
+          "word": " was",
+          "start": 2723.2,
+          "end": 2723.3,
+          "probability": 1.0
+        },
+        {
+          "word": " all",
+          "start": 2723.3,
+          "end": 2723.64,
+          "probability": 1.0
+        },
+        {
+          "word": " about",
+          "start": 2723.64,
+          "end": 2724.1,
+          "probability": 1.0
+        },
+        {
+          "word": " money",
+          "start": 2724.1,
+          "end": 2724.72,
+          "probability": 0.868
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 2724.72,
+      "end": 2728.82,
+      "text": "It wasn't about the joy of the game the beauty of that game like a play",
+      "words": [
+        {
+          "word": " It",
+          "start": 2724.72,
+          "end": 2724.86,
+          "probability": 0.807
+        },
+        {
+          "word": " wasn't",
+          "start": 2724.86,
+          "end": 2725.04,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 2725.04,
+          "end": 2725.24,
+          "probability": 1.0
+        },
+        {
+          "word": " the",
+          "start": 2725.24,
+          "end": 2725.48,
+          "probability": 1.0
+        },
+        {
+          "word": " joy",
+          "start": 2725.48,
+          "end": 2725.82,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 2725.82,
+          "end": 2726.7,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 2726.7,
+          "end": 2726.86,
+          "probability": 0.998
+        },
+        {
+          "word": " game",
+          "start": 2726.86,
+          "end": 2727.16,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 2727.16,
+          "end": 2727.36,
+          "probability": 0.984
+        },
+        {
+          "word": " beauty",
+          "start": 2727.36,
+          "end": 2727.78,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 2727.78,
+          "end": 2727.96,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 2727.96,
+          "end": 2728.12,
+          "probability": 0.999
+        },
+        {
+          "word": " game",
+          "start": 2728.12,
+          "end": 2728.36,
+          "probability": 0.997
+        },
+        {
+          "word": " like",
+          "start": 2728.36,
+          "end": 2728.58,
+          "probability": 0.704
+        },
+        {
+          "word": " a",
+          "start": 2728.58,
+          "end": 2728.74,
+          "probability": 0.612
+        },
+        {
+          "word": " play",
+          "start": 2728.74,
+          "end": 2728.82,
+          "probability": 0.491
+        }
+      ]
+    }
+  ]
+}

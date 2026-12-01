@@ -1,0 +1,680 @@
+{
+  "id": "social_08",
+  "clip_start_s": 7740.0,
+  "clip_end_s": 7779.0,
+  "text": "Just the headline, right? And so obviously that applies to now. So his thing was, George Orwell wasn't right. Audis Huxley was right. So it wasn't about like 1984 and this authoritarian regime taking control from above. It was about Audis Huxley. We will give away our power in order to have convenience and pleasure. And he was even right about the fact that it's tablets. He thought it was going to be a tablet called Soma. And it is a tablet, but it's made by Apple. AI training jobs for domain experts. What's this, Jamie?",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7740.0,
+      "end": 7741.4,
+      "text": "Just the headline, right?",
+      "words": [
+        {
+          "word": " Just",
+          "start": 7740.0,
+          "end": 7740.58,
+          "probability": 0.399
+        },
+        {
+          "word": " the",
+          "start": 7740.58,
+          "end": 7740.72,
+          "probability": 0.745
+        },
+        {
+          "word": " headline,",
+          "start": 7740.72,
+          "end": 7741.0,
+          "probability": 0.993
+        },
+        {
+          "word": " right?",
+          "start": 7741.26,
+          "end": 7741.4,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7741.9,
+      "end": 7743.34,
+      "text": "And so obviously that applies to now.",
+      "words": [
+        {
+          "word": " And",
+          "start": 7741.9,
+          "end": 7741.98,
+          "probability": 0.434
+        },
+        {
+          "word": " so",
+          "start": 7741.98,
+          "end": 7742.18,
+          "probability": 0.98
+        },
+        {
+          "word": " obviously",
+          "start": 7742.18,
+          "end": 7742.42,
+          "probability": 0.845
+        },
+        {
+          "word": " that",
+          "start": 7742.42,
+          "end": 7742.6,
+          "probability": 0.888
+        },
+        {
+          "word": " applies",
+          "start": 7742.6,
+          "end": 7743.02,
+          "probability": 0.997
+        },
+        {
+          "word": " to",
+          "start": 7743.02,
+          "end": 7743.2,
+          "probability": 0.988
+        },
+        {
+          "word": " now.",
+          "start": 7743.2,
+          "end": 7743.34,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7743.48,
+      "end": 7747.02,
+      "text": "So his thing was, George Orwell wasn't right.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7743.48,
+          "end": 7743.5,
+          "probability": 0.965
+        },
+        {
+          "word": " his",
+          "start": 7743.5,
+          "end": 7743.74,
+          "probability": 0.933
+        },
+        {
+          "word": " thing",
+          "start": 7743.74,
+          "end": 7744.02,
+          "probability": 0.996
+        },
+        {
+          "word": " was,",
+          "start": 7744.02,
+          "end": 7744.58,
+          "probability": 0.999
+        },
+        {
+          "word": " George",
+          "start": 7745.68,
+          "end": 7745.92,
+          "probability": 0.981
+        },
+        {
+          "word": " Orwell",
+          "start": 7745.92,
+          "end": 7746.18,
+          "probability": 0.994
+        },
+        {
+          "word": " wasn't",
+          "start": 7746.18,
+          "end": 7746.62,
+          "probability": 0.995
+        },
+        {
+          "word": " right.",
+          "start": 7746.62,
+          "end": 7747.02,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7747.78,
+      "end": 7748.64,
+      "text": "Audis Huxley was right.",
+      "words": [
+        {
+          "word": " Audis",
+          "start": 7747.78,
+          "end": 7747.92,
+          "probability": 0.643
+        },
+        {
+          "word": " Huxley",
+          "start": 7747.92,
+          "end": 7748.18,
+          "probability": 0.972
+        },
+        {
+          "word": " was",
+          "start": 7748.18,
+          "end": 7748.38,
+          "probability": 0.997
+        },
+        {
+          "word": " right.",
+          "start": 7748.38,
+          "end": 7748.64,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7749.26,
+      "end": 7756.06,
+      "text": "So it wasn't about like 1984 and this authoritarian regime taking control from above.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7749.26,
+          "end": 7749.34,
+          "probability": 0.98
+        },
+        {
+          "word": " it",
+          "start": 7749.34,
+          "end": 7749.74,
+          "probability": 0.853
+        },
+        {
+          "word": " wasn't",
+          "start": 7749.74,
+          "end": 7750.08,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 7750.08,
+          "end": 7750.6,
+          "probability": 0.998
+        },
+        {
+          "word": " like",
+          "start": 7750.6,
+          "end": 7751.16,
+          "probability": 0.694
+        },
+        {
+          "word": " 1984",
+          "start": 7751.16,
+          "end": 7752.26,
+          "probability": 0.543
+        },
+        {
+          "word": " and",
+          "start": 7752.26,
+          "end": 7752.8,
+          "probability": 0.871
+        },
+        {
+          "word": " this",
+          "start": 7752.8,
+          "end": 7752.96,
+          "probability": 0.995
+        },
+        {
+          "word": " authoritarian",
+          "start": 7752.96,
+          "end": 7753.7,
+          "probability": 0.997
+        },
+        {
+          "word": " regime",
+          "start": 7753.7,
+          "end": 7754.3,
+          "probability": 0.999
+        },
+        {
+          "word": " taking",
+          "start": 7754.3,
+          "end": 7755.04,
+          "probability": 0.958
+        },
+        {
+          "word": " control",
+          "start": 7755.04,
+          "end": 7755.44,
+          "probability": 1.0
+        },
+        {
+          "word": " from",
+          "start": 7755.44,
+          "end": 7755.7,
+          "probability": 0.999
+        },
+        {
+          "word": " above.",
+          "start": 7755.7,
+          "end": 7756.06,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7756.44,
+      "end": 7758.42,
+      "text": "It was about Audis Huxley.",
+      "words": [
+        {
+          "word": " It",
+          "start": 7756.44,
+          "end": 7756.68,
+          "probability": 0.997
+        },
+        {
+          "word": " was",
+          "start": 7756.68,
+          "end": 7756.94,
+          "probability": 1.0
+        },
+        {
+          "word": " about",
+          "start": 7756.94,
+          "end": 7757.56,
+          "probability": 0.999
+        },
+        {
+          "word": " Audis",
+          "start": 7757.56,
+          "end": 7758.06,
+          "probability": 0.978
+        },
+        {
+          "word": " Huxley.",
+          "start": 7758.06,
+          "end": 7758.42,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 7758.66,
+      "end": 7763.76,
+      "text": "We will give away our power in order to have convenience and pleasure.",
+      "words": [
+        {
+          "word": " We",
+          "start": 7758.66,
+          "end": 7758.8,
+          "probability": 0.853
+        },
+        {
+          "word": " will",
+          "start": 7758.8,
+          "end": 7758.98,
+          "probability": 0.997
+        },
+        {
+          "word": " give",
+          "start": 7758.98,
+          "end": 7759.28,
+          "probability": 0.997
+        },
+        {
+          "word": " away",
+          "start": 7759.28,
+          "end": 7759.68,
+          "probability": 0.998
+        },
+        {
+          "word": " our",
+          "start": 7759.68,
+          "end": 7760.42,
+          "probability": 0.989
+        },
+        {
+          "word": " power",
+          "start": 7760.42,
+          "end": 7760.84,
+          "probability": 1.0
+        },
+        {
+          "word": " in",
+          "start": 7760.84,
+          "end": 7761.54,
+          "probability": 0.97
+        },
+        {
+          "word": " order",
+          "start": 7761.54,
+          "end": 7761.78,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 7761.78,
+          "end": 7761.98,
+          "probability": 1.0
+        },
+        {
+          "word": " have",
+          "start": 7761.98,
+          "end": 7762.34,
+          "probability": 1.0
+        },
+        {
+          "word": " convenience",
+          "start": 7762.34,
+          "end": 7763.04,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 7763.04,
+          "end": 7763.42,
+          "probability": 0.998
+        },
+        {
+          "word": " pleasure.",
+          "start": 7763.42,
+          "end": 7763.76,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 7763.9,
+      "end": 7767.08,
+      "text": "And he was even right about the fact that it's tablets.",
+      "words": [
+        {
+          "word": " And",
+          "start": 7763.9,
+          "end": 7764.1,
+          "probability": 0.99
+        },
+        {
+          "word": " he",
+          "start": 7764.1,
+          "end": 7764.2,
+          "probability": 0.999
+        },
+        {
+          "word": " was",
+          "start": 7764.2,
+          "end": 7764.32,
+          "probability": 0.998
+        },
+        {
+          "word": " even",
+          "start": 7764.32,
+          "end": 7764.68,
+          "probability": 0.999
+        },
+        {
+          "word": " right",
+          "start": 7764.68,
+          "end": 7764.98,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 7764.98,
+          "end": 7765.28,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 7765.28,
+          "end": 7765.48,
+          "probability": 0.999
+        },
+        {
+          "word": " fact",
+          "start": 7765.48,
+          "end": 7765.8,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 7765.8,
+          "end": 7766.48,
+          "probability": 0.994
+        },
+        {
+          "word": " it's",
+          "start": 7766.48,
+          "end": 7766.8,
+          "probability": 0.919
+        },
+        {
+          "word": " tablets.",
+          "start": 7766.8,
+          "end": 7767.08,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 7767.44,
+      "end": 7769.12,
+      "text": "He thought it was going to be a tablet called Soma.",
+      "words": [
+        {
+          "word": " He",
+          "start": 7767.44,
+          "end": 7767.56,
+          "probability": 0.998
+        },
+        {
+          "word": " thought",
+          "start": 7767.56,
+          "end": 7767.68,
+          "probability": 0.999
+        },
+        {
+          "word": " it",
+          "start": 7767.68,
+          "end": 7767.78,
+          "probability": 0.998
+        },
+        {
+          "word": " was",
+          "start": 7767.78,
+          "end": 7767.88,
+          "probability": 0.999
+        },
+        {
+          "word": " going",
+          "start": 7767.88,
+          "end": 7767.98,
+          "probability": 0.788
+        },
+        {
+          "word": " to",
+          "start": 7767.98,
+          "end": 7768.04,
+          "probability": 0.999
+        },
+        {
+          "word": " be",
+          "start": 7768.04,
+          "end": 7768.1,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 7768.1,
+          "end": 7768.26,
+          "probability": 0.998
+        },
+        {
+          "word": " tablet",
+          "start": 7768.26,
+          "end": 7768.46,
+          "probability": 0.999
+        },
+        {
+          "word": " called",
+          "start": 7768.46,
+          "end": 7768.76,
+          "probability": 0.997
+        },
+        {
+          "word": " Soma.",
+          "start": 7768.76,
+          "end": 7769.12,
+          "probability": 0.694
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 7769.12,
+      "end": 7771.84,
+      "text": "And it is a tablet, but it's made by Apple.",
+      "words": [
+        {
+          "word": " And",
+          "start": 7769.12,
+          "end": 7769.88,
+          "probability": 0.492
+        },
+        {
+          "word": " it",
+          "start": 7769.88,
+          "end": 7769.98,
+          "probability": 0.977
+        },
+        {
+          "word": " is",
+          "start": 7769.98,
+          "end": 7770.12,
+          "probability": 0.941
+        },
+        {
+          "word": " a",
+          "start": 7770.12,
+          "end": 7770.28,
+          "probability": 0.993
+        },
+        {
+          "word": " tablet,",
+          "start": 7770.28,
+          "end": 7770.58,
+          "probability": 0.985
+        },
+        {
+          "word": " but",
+          "start": 7770.76,
+          "end": 7770.88,
+          "probability": 0.995
+        },
+        {
+          "word": " it's",
+          "start": 7770.88,
+          "end": 7771.08,
+          "probability": 0.987
+        },
+        {
+          "word": " made",
+          "start": 7771.08,
+          "end": 7771.26,
+          "probability": 0.998
+        },
+        {
+          "word": " by",
+          "start": 7771.26,
+          "end": 7771.5,
+          "probability": 0.994
+        },
+        {
+          "word": " Apple.",
+          "start": 7771.5,
+          "end": 7771.84,
+          "probability": 0.937
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 7775.56,
+      "end": 7777.6,
+      "text": "AI training jobs for domain experts.",
+      "words": [
+        {
+          "word": " AI",
+          "start": 7775.56,
+          "end": 7775.94,
+          "probability": 0.476
+        },
+        {
+          "word": " training",
+          "start": 7775.94,
+          "end": 7776.32,
+          "probability": 0.813
+        },
+        {
+          "word": " jobs",
+          "start": 7776.32,
+          "end": 7776.68,
+          "probability": 0.987
+        },
+        {
+          "word": " for",
+          "start": 7776.68,
+          "end": 7776.86,
+          "probability": 0.991
+        },
+        {
+          "word": " domain",
+          "start": 7776.86,
+          "end": 7777.22,
+          "probability": 0.959
+        },
+        {
+          "word": " experts.",
+          "start": 7777.22,
+          "end": 7777.6,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 7777.76,
+      "end": 7778.26,
+      "text": "What's this, Jamie?",
+      "words": [
+        {
+          "word": " What's",
+          "start": 7777.76,
+          "end": 7777.86,
+          "probability": 0.976
+        },
+        {
+          "word": " this,",
+          "start": 7777.86,
+          "end": 7778.02,
+          "probability": 0.995
+        },
+        {
+          "word": " Jamie?",
+          "start": 7778.2,
+          "end": 7778.26,
+          "probability": 0.947
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "id": "ai_03",
+  "clip_start_s": 3617.0,
+  "clip_end_s": 3645.0,
+  "text": "of going more people should be in this. The thing about Kill Tony as well, it's a minute. A minute's not that long. I know a lot of people that have got, and there's no, that could put together a minute, but there's no greatest in comedy. There's no such thing as the greatest of all time in comedy, because it's about being yourself, being authentic. It's the opposite of what artificial intelligence is, right? It's a right brain thing. It's like people are very impressed by AI, because we've got so used to other people.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3617.0,
+      "end": 3618.76,
+      "text": "of going more people should be in this.",
+      "words": [
+        {
+          "word": " of",
+          "start": 3617.0,
+          "end": 3617.18,
+          "probability": 0.141
+        },
+        {
+          "word": " going",
+          "start": 3617.18,
+          "end": 3617.38,
+          "probability": 0.943
+        },
+        {
+          "word": " more",
+          "start": 3617.38,
+          "end": 3617.6,
+          "probability": 0.582
+        },
+        {
+          "word": " people",
+          "start": 3617.6,
+          "end": 3617.86,
+          "probability": 0.998
+        },
+        {
+          "word": " should",
+          "start": 3617.86,
+          "end": 3618.06,
+          "probability": 0.997
+        },
+        {
+          "word": " be",
+          "start": 3618.06,
+          "end": 3618.2,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 3618.2,
+          "end": 3618.42,
+          "probability": 0.997
+        },
+        {
+          "word": " this.",
+          "start": 3618.42,
+          "end": 3618.76,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3619.26,
+      "end": 3620.58,
+      "text": "The thing about Kill Tony as well, it's a minute.",
+      "words": [
+        {
+          "word": " The",
+          "start": 3619.26,
+          "end": 3619.32,
+          "probability": 0.648
+        },
+        {
+          "word": " thing",
+          "start": 3619.32,
+          "end": 3619.46,
+          "probability": 0.99
+        },
+        {
+          "word": " about",
+          "start": 3619.46,
+          "end": 3619.66,
+          "probability": 0.998
+        },
+        {
+          "word": " Kill",
+          "start": 3619.66,
+          "end": 3619.78,
+          "probability": 0.831
+        },
+        {
+          "word": " Tony",
+          "start": 3619.78,
+          "end": 3619.98,
+          "probability": 0.802
+        },
+        {
+          "word": " as",
+          "start": 3619.98,
+          "end": 3620.1,
+          "probability": 0.69
+        },
+        {
+          "word": " well,",
+          "start": 3620.1,
+          "end": 3620.18,
+          "probability": 0.99
+        },
+        {
+          "word": " it's",
+          "start": 3620.26,
+          "end": 3620.3,
+          "probability": 0.974
+        },
+        {
+          "word": " a",
+          "start": 3620.3,
+          "end": 3620.42,
+          "probability": 0.993
+        },
+        {
+          "word": " minute.",
+          "start": 3620.42,
+          "end": 3620.58,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3621.06,
+      "end": 3621.94,
+      "text": "A minute's not that long.",
+      "words": [
+        {
+          "word": " A",
+          "start": 3621.06,
+          "end": 3621.1,
+          "probability": 0.949
+        },
+        {
+          "word": " minute's",
+          "start": 3621.1,
+          "end": 3621.34,
+          "probability": 0.847
+        },
+        {
+          "word": " not",
+          "start": 3621.34,
+          "end": 3621.5,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 3621.5,
+          "end": 3621.66,
+          "probability": 0.998
+        },
+        {
+          "word": " long.",
+          "start": 3621.66,
+          "end": 3621.94,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 3622.44,
+      "end": 3623.76,
+      "text": "I know a lot of people that have got,",
+      "words": [
+        {
+          "word": " I",
+          "start": 3622.44,
+          "end": 3622.48,
+          "probability": 0.875
+        },
+        {
+          "word": " know",
+          "start": 3622.48,
+          "end": 3622.58,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 3622.58,
+          "end": 3622.7,
+          "probability": 0.996
+        },
+        {
+          "word": " lot",
+          "start": 3622.7,
+          "end": 3622.86,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 3622.86,
+          "end": 3622.98,
+          "probability": 0.99
+        },
+        {
+          "word": " people",
+          "start": 3622.98,
+          "end": 3623.16,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 3623.16,
+          "end": 3623.34,
+          "probability": 0.935
+        },
+        {
+          "word": " have",
+          "start": 3623.34,
+          "end": 3623.44,
+          "probability": 0.44
+        },
+        {
+          "word": " got,",
+          "start": 3623.44,
+          "end": 3623.76,
+          "probability": 0.979
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 3624.14,
+      "end": 3626.1,
+      "text": "and there's no, that could put together a minute,",
+      "words": [
+        {
+          "word": " and",
+          "start": 3624.14,
+          "end": 3624.24,
+          "probability": 0.963
+        },
+        {
+          "word": " there's",
+          "start": 3624.24,
+          "end": 3624.38,
+          "probability": 0.967
+        },
+        {
+          "word": " no,",
+          "start": 3624.38,
+          "end": 3624.68,
+          "probability": 0.991
+        },
+        {
+          "word": " that",
+          "start": 3625.3,
+          "end": 3625.38,
+          "probability": 0.527
+        },
+        {
+          "word": " could",
+          "start": 3625.38,
+          "end": 3625.46,
+          "probability": 0.844
+        },
+        {
+          "word": " put",
+          "start": 3625.46,
+          "end": 3625.58,
+          "probability": 0.996
+        },
+        {
+          "word": " together",
+          "start": 3625.58,
+          "end": 3625.84,
+          "probability": 0.995
+        },
+        {
+          "word": " a",
+          "start": 3625.84,
+          "end": 3626.0,
+          "probability": 0.997
+        },
+        {
+          "word": " minute,",
+          "start": 3626.0,
+          "end": 3626.1,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 3626.24,
+      "end": 3627.76,
+      "text": "but there's no greatest in comedy.",
+      "words": [
+        {
+          "word": " but",
+          "start": 3626.24,
+          "end": 3626.36,
+          "probability": 0.987
+        },
+        {
+          "word": " there's",
+          "start": 3626.36,
+          "end": 3627.06,
+          "probability": 0.962
+        },
+        {
+          "word": " no",
+          "start": 3627.06,
+          "end": 3627.16,
+          "probability": 0.996
+        },
+        {
+          "word": " greatest",
+          "start": 3627.16,
+          "end": 3627.4,
+          "probability": 0.896
+        },
+        {
+          "word": " in",
+          "start": 3627.4,
+          "end": 3627.58,
+          "probability": 0.961
+        },
+        {
+          "word": " comedy.",
+          "start": 3627.58,
+          "end": 3627.76,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 3627.98,
+      "end": 3629.08,
+      "text": "There's no such thing as the greatest",
+      "words": [
+        {
+          "word": " There's",
+          "start": 3627.98,
+          "end": 3628.16,
+          "probability": 0.997
+        },
+        {
+          "word": " no",
+          "start": 3628.16,
+          "end": 3628.28,
+          "probability": 0.997
+        },
+        {
+          "word": " such",
+          "start": 3628.28,
+          "end": 3628.52,
+          "probability": 0.999
+        },
+        {
+          "word": " thing",
+          "start": 3628.52,
+          "end": 3628.7,
+          "probability": 0.997
+        },
+        {
+          "word": " as",
+          "start": 3628.7,
+          "end": 3628.82,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 3628.82,
+          "end": 3628.9,
+          "probability": 0.994
+        },
+        {
+          "word": " greatest",
+          "start": 3628.9,
+          "end": 3629.08,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 3629.08,
+      "end": 3632.24,
+      "text": "of all time in comedy, because it's about being yourself,",
+      "words": [
+        {
+          "word": " of",
+          "start": 3629.08,
+          "end": 3629.2,
+          "probability": 0.992
+        },
+        {
+          "word": " all",
+          "start": 3629.2,
+          "end": 3629.3,
+          "probability": 0.998
+        },
+        {
+          "word": " time",
+          "start": 3629.3,
+          "end": 3629.46,
+          "probability": 0.966
+        },
+        {
+          "word": " in",
+          "start": 3629.46,
+          "end": 3629.6,
+          "probability": 0.992
+        },
+        {
+          "word": " comedy,",
+          "start": 3629.6,
+          "end": 3629.84,
+          "probability": 0.999
+        },
+        {
+          "word": " because",
+          "start": 3629.84,
+          "end": 3630.54,
+          "probability": 0.998
+        },
+        {
+          "word": " it's",
+          "start": 3630.54,
+          "end": 3631.18,
+          "probability": 0.997
+        },
+        {
+          "word": " about",
+          "start": 3631.18,
+          "end": 3631.46,
+          "probability": 1.0
+        },
+        {
+          "word": " being",
+          "start": 3631.46,
+          "end": 3631.82,
+          "probability": 0.999
+        },
+        {
+          "word": " yourself,",
+          "start": 3631.82,
+          "end": 3632.24,
+          "probability": 0.996
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 3632.36,
+      "end": 3632.98,
+      "text": "being authentic.",
+      "words": [
+        {
+          "word": " being",
+          "start": 3632.36,
+          "end": 3632.46,
+          "probability": 0.999
+        },
+        {
+          "word": " authentic.",
+          "start": 3632.46,
+          "end": 3632.98,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 3633.34,
+      "end": 3637.08,
+      "text": "It's the opposite of what artificial intelligence is, right?",
+      "words": [
+        {
+          "word": " It's",
+          "start": 3633.34,
+          "end": 3633.66,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 3633.66,
+          "end": 3633.84,
+          "probability": 1.0
+        },
+        {
+          "word": " opposite",
+          "start": 3633.84,
+          "end": 3634.28,
+          "probability": 1.0
+        },
+        {
+          "word": " of",
+          "start": 3634.28,
+          "end": 3634.7,
+          "probability": 0.999
+        },
+        {
+          "word": " what",
+          "start": 3634.7,
+          "end": 3635.14,
+          "probability": 0.999
+        },
+        {
+          "word": " artificial",
+          "start": 3635.14,
+          "end": 3635.9,
+          "probability": 0.986
+        },
+        {
+          "word": " intelligence",
+          "start": 3635.9,
+          "end": 3636.36,
+          "probability": 0.999
+        },
+        {
+          "word": " is,",
+          "start": 3636.36,
+          "end": 3636.74,
+          "probability": 0.999
+        },
+        {
+          "word": " right?",
+          "start": 3636.88,
+          "end": 3637.08,
+          "probability": 0.984
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 3637.76,
+      "end": 3639.54,
+      "text": "It's a right brain thing.",
+      "words": [
+        {
+          "word": " It's",
+          "start": 3637.76,
+          "end": 3638.16,
+          "probability": 0.97
+        },
+        {
+          "word": " a",
+          "start": 3638.16,
+          "end": 3638.56,
+          "probability": 0.881
+        },
+        {
+          "word": " right",
+          "start": 3638.56,
+          "end": 3638.86,
+          "probability": 0.969
+        },
+        {
+          "word": " brain",
+          "start": 3638.86,
+          "end": 3639.1,
+          "probability": 0.786
+        },
+        {
+          "word": " thing.",
+          "start": 3639.1,
+          "end": 3639.54,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 3640.08,
+      "end": 3641.7,
+      "text": "It's like people are very impressed by AI,",
+      "words": [
+        {
+          "word": " It's",
+          "start": 3640.08,
+          "end": 3640.12,
+          "probability": 0.814
+        },
+        {
+          "word": " like",
+          "start": 3640.12,
+          "end": 3640.2,
+          "probability": 0.962
+        },
+        {
+          "word": " people",
+          "start": 3640.2,
+          "end": 3640.4,
+          "probability": 0.781
+        },
+        {
+          "word": " are",
+          "start": 3640.4,
+          "end": 3640.52,
+          "probability": 0.997
+        },
+        {
+          "word": " very",
+          "start": 3640.52,
+          "end": 3640.68,
+          "probability": 0.998
+        },
+        {
+          "word": " impressed",
+          "start": 3640.68,
+          "end": 3641.0,
+          "probability": 1.0
+        },
+        {
+          "word": " by",
+          "start": 3641.0,
+          "end": 3641.22,
+          "probability": 0.999
+        },
+        {
+          "word": " AI,",
+          "start": 3641.22,
+          "end": 3641.7,
+          "probability": 0.948
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 3642.12,
+      "end": 3644.38,
+      "text": "because we've got so used to other people.",
+      "words": [
+        {
+          "word": " because",
+          "start": 3642.12,
+          "end": 3642.52,
+          "probability": 0.938
+        },
+        {
+          "word": " we've",
+          "start": 3642.52,
+          "end": 3642.84,
+          "probability": 0.936
+        },
+        {
+          "word": " got",
+          "start": 3642.84,
+          "end": 3642.96,
+          "probability": 0.982
+        },
+        {
+          "word": " so",
+          "start": 3642.96,
+          "end": 3643.38,
+          "probability": 0.995
+        },
+        {
+          "word": " used",
+          "start": 3643.38,
+          "end": 3643.7,
+          "probability": 0.988
+        },
+        {
+          "word": " to",
+          "start": 3643.7,
+          "end": 3643.84,
+          "probability": 0.999
+        },
+        {
+          "word": " other",
+          "start": 3643.84,
+          "end": 3644.02,
+          "probability": 0.998
+        },
+        {
+          "word": " people.",
+          "start": 3644.02,
+          "end": 3644.38,
+          "probability": 1.0
+        }
+      ]
+    }
+  ]
+}

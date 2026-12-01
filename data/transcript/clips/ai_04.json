@@ -1,0 +1,716 @@
+{
+  "id": "ai_04",
+  "clip_start_s": 7321.0,
+  "clip_end_s": 7355.0,
+  "text": "for why they're doing it. Could you go back to that page? Because they had a little bit of something. I had a theory on this, which is like, AI is basically a covers band, right? So AI is, it can take scrape stuff that's already been created by humans, and it can give you back a kind of a version of it, right? So that's like a covers band, like the Beatles aren't worried about the bootleg Beatles. So it's to speak to that thing of going AI is incredible at left brain stuff. You know this Ian McGilchrist guy, you probably had him on.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 7321.0,
+      "end": 7321.94,
+      "text": "for why they're doing it.",
+      "words": [
+        {
+          "word": " for",
+          "start": 7321.0,
+          "end": 7321.2,
+          "probability": 0.378
+        },
+        {
+          "word": " why",
+          "start": 7321.2,
+          "end": 7321.36,
+          "probability": 0.774
+        },
+        {
+          "word": " they're",
+          "start": 7321.36,
+          "end": 7321.56,
+          "probability": 0.953
+        },
+        {
+          "word": " doing",
+          "start": 7321.56,
+          "end": 7321.78,
+          "probability": 0.997
+        },
+        {
+          "word": " it.",
+          "start": 7321.78,
+          "end": 7321.94,
+          "probability": 0.986
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7323.22,
+      "end": 7324.64,
+      "text": "Could you go back to that page?",
+      "words": [
+        {
+          "word": " Could",
+          "start": 7323.22,
+          "end": 7323.34,
+          "probability": 0.629
+        },
+        {
+          "word": " you",
+          "start": 7323.34,
+          "end": 7323.8,
+          "probability": 0.998
+        },
+        {
+          "word": " go",
+          "start": 7323.8,
+          "end": 7323.94,
+          "probability": 0.996
+        },
+        {
+          "word": " back",
+          "start": 7323.94,
+          "end": 7324.08,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 7324.08,
+          "end": 7324.22,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 7324.22,
+          "end": 7324.38,
+          "probability": 0.993
+        },
+        {
+          "word": " page?",
+          "start": 7324.38,
+          "end": 7324.64,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7324.88,
+      "end": 7326.48,
+      "text": "Because they had a little bit of something.",
+      "words": [
+        {
+          "word": " Because",
+          "start": 7324.88,
+          "end": 7324.96,
+          "probability": 0.525
+        },
+        {
+          "word": " they",
+          "start": 7324.96,
+          "end": 7325.16,
+          "probability": 0.965
+        },
+        {
+          "word": " had",
+          "start": 7325.16,
+          "end": 7325.48,
+          "probability": 0.927
+        },
+        {
+          "word": " a",
+          "start": 7325.48,
+          "end": 7325.76,
+          "probability": 0.772
+        },
+        {
+          "word": " little",
+          "start": 7325.76,
+          "end": 7325.88,
+          "probability": 0.984
+        },
+        {
+          "word": " bit",
+          "start": 7325.88,
+          "end": 7326.04,
+          "probability": 0.925
+        },
+        {
+          "word": " of",
+          "start": 7326.04,
+          "end": 7326.1,
+          "probability": 0.981
+        },
+        {
+          "word": " something.",
+          "start": 7326.1,
+          "end": 7326.48,
+          "probability": 0.966
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7326.98,
+      "end": 7334.44,
+      "text": "I had a theory on this, which is like, AI is basically a covers band, right?",
+      "words": [
+        {
+          "word": " I",
+          "start": 7326.98,
+          "end": 7327.26,
+          "probability": 0.486
+        },
+        {
+          "word": " had",
+          "start": 7327.26,
+          "end": 7327.86,
+          "probability": 0.962
+        },
+        {
+          "word": " a",
+          "start": 7327.86,
+          "end": 7328.88,
+          "probability": 0.983
+        },
+        {
+          "word": " theory",
+          "start": 7328.88,
+          "end": 7330.66,
+          "probability": 0.863
+        },
+        {
+          "word": " on",
+          "start": 7330.66,
+          "end": 7330.82,
+          "probability": 0.991
+        },
+        {
+          "word": " this,",
+          "start": 7330.82,
+          "end": 7330.98,
+          "probability": 0.996
+        },
+        {
+          "word": " which",
+          "start": 7331.12,
+          "end": 7331.14,
+          "probability": 0.981
+        },
+        {
+          "word": " is",
+          "start": 7331.14,
+          "end": 7331.58,
+          "probability": 0.99
+        },
+        {
+          "word": " like,",
+          "start": 7331.58,
+          "end": 7331.88,
+          "probability": 0.609
+        },
+        {
+          "word": " AI",
+          "start": 7332.4,
+          "end": 7332.62,
+          "probability": 0.907
+        },
+        {
+          "word": " is",
+          "start": 7332.62,
+          "end": 7332.92,
+          "probability": 0.995
+        },
+        {
+          "word": " basically",
+          "start": 7332.92,
+          "end": 7333.3,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 7333.3,
+          "end": 7333.48,
+          "probability": 0.985
+        },
+        {
+          "word": " covers",
+          "start": 7333.48,
+          "end": 7333.62,
+          "probability": 0.818
+        },
+        {
+          "word": " band,",
+          "start": 7333.62,
+          "end": 7333.88,
+          "probability": 0.927
+        },
+        {
+          "word": " right?",
+          "start": 7334.34,
+          "end": 7334.44,
+          "probability": 0.979
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7335.04,
+      "end": 7340.52,
+      "text": "So AI is, it can take scrape stuff that's already been created by humans, and it can",
+      "words": [
+        {
+          "word": " So",
+          "start": 7335.04,
+          "end": 7335.1,
+          "probability": 0.588
+        },
+        {
+          "word": " AI",
+          "start": 7335.1,
+          "end": 7335.68,
+          "probability": 0.812
+        },
+        {
+          "word": " is,",
+          "start": 7335.68,
+          "end": 7336.54,
+          "probability": 0.468
+        },
+        {
+          "word": " it",
+          "start": 7336.96,
+          "end": 7337.0,
+          "probability": 0.872
+        },
+        {
+          "word": " can",
+          "start": 7337.0,
+          "end": 7337.16,
+          "probability": 0.994
+        },
+        {
+          "word": " take",
+          "start": 7337.16,
+          "end": 7337.3,
+          "probability": 0.587
+        },
+        {
+          "word": " scrape",
+          "start": 7337.3,
+          "end": 7337.72,
+          "probability": 0.394
+        },
+        {
+          "word": " stuff",
+          "start": 7337.72,
+          "end": 7338.12,
+          "probability": 0.995
+        },
+        {
+          "word": " that's",
+          "start": 7338.12,
+          "end": 7338.34,
+          "probability": 0.977
+        },
+        {
+          "word": " already",
+          "start": 7338.34,
+          "end": 7338.52,
+          "probability": 0.998
+        },
+        {
+          "word": " been",
+          "start": 7338.52,
+          "end": 7338.7,
+          "probability": 0.978
+        },
+        {
+          "word": " created",
+          "start": 7338.7,
+          "end": 7339.0,
+          "probability": 1.0
+        },
+        {
+          "word": " by",
+          "start": 7339.0,
+          "end": 7339.22,
+          "probability": 1.0
+        },
+        {
+          "word": " humans,",
+          "start": 7339.22,
+          "end": 7339.58,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 7339.62,
+          "end": 7340.2,
+          "probability": 0.997
+        },
+        {
+          "word": " it",
+          "start": 7340.2,
+          "end": 7340.3,
+          "probability": 0.999
+        },
+        {
+          "word": " can",
+          "start": 7340.3,
+          "end": 7340.52,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7340.52,
+      "end": 7343.16,
+      "text": "give you back a kind of a version of it, right?",
+      "words": [
+        {
+          "word": " give",
+          "start": 7340.52,
+          "end": 7340.78,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 7340.78,
+          "end": 7340.96,
+          "probability": 1.0
+        },
+        {
+          "word": " back",
+          "start": 7340.96,
+          "end": 7341.28,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 7341.28,
+          "end": 7341.8,
+          "probability": 0.989
+        },
+        {
+          "word": " kind",
+          "start": 7341.8,
+          "end": 7341.96,
+          "probability": 0.884
+        },
+        {
+          "word": " of",
+          "start": 7341.96,
+          "end": 7342.2,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 7342.2,
+          "end": 7342.48,
+          "probability": 0.769
+        },
+        {
+          "word": " version",
+          "start": 7342.48,
+          "end": 7342.76,
+          "probability": 0.993
+        },
+        {
+          "word": " of",
+          "start": 7342.76,
+          "end": 7342.9,
+          "probability": 0.999
+        },
+        {
+          "word": " it,",
+          "start": 7342.9,
+          "end": 7343.02,
+          "probability": 0.999
+        },
+        {
+          "word": " right?",
+          "start": 7343.06,
+          "end": 7343.16,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 7343.2,
+      "end": 7347.22,
+      "text": "So that's like a covers band, like the Beatles aren't worried about the bootleg Beatles.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7343.2,
+          "end": 7343.28,
+          "probability": 0.99
+        },
+        {
+          "word": " that's",
+          "start": 7343.28,
+          "end": 7343.74,
+          "probability": 0.941
+        },
+        {
+          "word": " like",
+          "start": 7343.74,
+          "end": 7343.88,
+          "probability": 0.965
+        },
+        {
+          "word": " a",
+          "start": 7343.88,
+          "end": 7344.02,
+          "probability": 0.995
+        },
+        {
+          "word": " covers",
+          "start": 7344.02,
+          "end": 7344.2,
+          "probability": 0.936
+        },
+        {
+          "word": " band,",
+          "start": 7344.2,
+          "end": 7344.4,
+          "probability": 0.967
+        },
+        {
+          "word": " like",
+          "start": 7344.54,
+          "end": 7344.62,
+          "probability": 0.902
+        },
+        {
+          "word": " the",
+          "start": 7344.62,
+          "end": 7344.98,
+          "probability": 0.812
+        },
+        {
+          "word": " Beatles",
+          "start": 7344.98,
+          "end": 7345.16,
+          "probability": 0.968
+        },
+        {
+          "word": " aren't",
+          "start": 7345.16,
+          "end": 7345.44,
+          "probability": 0.994
+        },
+        {
+          "word": " worried",
+          "start": 7345.44,
+          "end": 7345.66,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 7345.66,
+          "end": 7346.24,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 7346.24,
+          "end": 7346.56,
+          "probability": 0.987
+        },
+        {
+          "word": " bootleg",
+          "start": 7346.56,
+          "end": 7346.88,
+          "probability": 0.978
+        },
+        {
+          "word": " Beatles.",
+          "start": 7346.88,
+          "end": 7347.22,
+          "probability": 0.975
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 7347.78,
+      "end": 7352.04,
+      "text": "So it's to speak to that thing of going AI is incredible at left brain stuff.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7347.67,
+          "end": 7347.86,
+          "probability": 0.739
+        },
+        {
+          "word": " it's",
+          "start": 7347.86,
+          "end": 7348.56,
+          "probability": 0.775
+        },
+        {
+          "word": " to",
+          "start": 7348.56,
+          "end": 7348.66,
+          "probability": 0.991
+        },
+        {
+          "word": " speak",
+          "start": 7348.66,
+          "end": 7348.86,
+          "probability": 0.997
+        },
+        {
+          "word": " to",
+          "start": 7348.86,
+          "end": 7349.04,
+          "probability": 0.982
+        },
+        {
+          "word": " that",
+          "start": 7349.04,
+          "end": 7349.18,
+          "probability": 0.993
+        },
+        {
+          "word": " thing",
+          "start": 7349.18,
+          "end": 7349.34,
+          "probability": 0.992
+        },
+        {
+          "word": " of",
+          "start": 7349.34,
+          "end": 7349.48,
+          "probability": 0.987
+        },
+        {
+          "word": " going",
+          "start": 7349.48,
+          "end": 7349.7,
+          "probability": 0.993
+        },
+        {
+          "word": " AI",
+          "start": 7349.7,
+          "end": 7350.04,
+          "probability": 0.462
+        },
+        {
+          "word": " is",
+          "start": 7350.04,
+          "end": 7350.24,
+          "probability": 0.693
+        },
+        {
+          "word": " incredible",
+          "start": 7350.24,
+          "end": 7350.76,
+          "probability": 0.99
+        },
+        {
+          "word": " at",
+          "start": 7350.76,
+          "end": 7351.18,
+          "probability": 0.958
+        },
+        {
+          "word": " left",
+          "start": 7351.18,
+          "end": 7351.34,
+          "probability": 0.981
+        },
+        {
+          "word": " brain",
+          "start": 7351.34,
+          "end": 7351.64,
+          "probability": 0.484
+        },
+        {
+          "word": " stuff.",
+          "start": 7351.64,
+          "end": 7352.04,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 7352.34,
+      "end": 7354.26,
+      "text": "You know this Ian McGilchrist guy, you probably had him on.",
+      "words": [
+        {
+          "word": " You",
+          "start": 7352.34,
+          "end": 7352.36,
+          "probability": 0.976
+        },
+        {
+          "word": " know",
+          "start": 7352.36,
+          "end": 7352.46,
+          "probability": 0.996
+        },
+        {
+          "word": " this",
+          "start": 7352.46,
+          "end": 7352.6,
+          "probability": 0.841
+        },
+        {
+          "word": " Ian",
+          "start": 7352.6,
+          "end": 7352.84,
+          "probability": 0.959
+        },
+        {
+          "word": " McGilchrist",
+          "start": 7352.84,
+          "end": 7353.36,
+          "probability": 0.81
+        },
+        {
+          "word": " guy,",
+          "start": 7353.36,
+          "end": 7353.54,
+          "probability": 0.969
+        },
+        {
+          "word": " you",
+          "start": 7353.6,
+          "end": 7353.64,
+          "probability": 0.98
+        },
+        {
+          "word": " probably",
+          "start": 7353.64,
+          "end": 7353.84,
+          "probability": 0.875
+        },
+        {
+          "word": " had",
+          "start": 7353.84,
+          "end": 7353.98,
+          "probability": 0.973
+        },
+        {
+          "word": " him",
+          "start": 7353.98,
+          "end": 7354.1,
+          "probability": 0.994
+        },
+        {
+          "word": " on.",
+          "start": 7354.1,
+          "end": 7354.26,
+          "probability": 0.997
+        }
+      ]
+    }
+  ]
+}

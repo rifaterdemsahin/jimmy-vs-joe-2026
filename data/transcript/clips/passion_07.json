@@ -1,0 +1,504 @@
+{
+  "id": "passion_07",
+  "clip_start_s": 4595.0,
+  "clip_end_s": 4619.0,
+  "text": "is do something good now for a better life in the future. So in a sense, work is the same thing. You work now for a better future. Everyone wants what you got. No one is jealous of what you had to do to get it, the work that you had to do. And it's often that thing of like the reason people get sort of imposter syndrome is because they think",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4595.0,
+      "end": 4599.02,
+      "text": "is do something good now for a better life in the future.",
+      "words": [
+        {
+          "word": " is",
+          "start": 4595.0,
+          "end": 4595.38,
+          "probability": 0.47
+        },
+        {
+          "word": " do",
+          "start": 4595.38,
+          "end": 4596.76,
+          "probability": 0.82
+        },
+        {
+          "word": " something",
+          "start": 4596.76,
+          "end": 4597.28,
+          "probability": 0.909
+        },
+        {
+          "word": " good",
+          "start": 4597.28,
+          "end": 4597.52,
+          "probability": 0.997
+        },
+        {
+          "word": " now",
+          "start": 4597.52,
+          "end": 4597.8,
+          "probability": 0.995
+        },
+        {
+          "word": " for",
+          "start": 4597.8,
+          "end": 4598.02,
+          "probability": 0.967
+        },
+        {
+          "word": " a",
+          "start": 4598.02,
+          "end": 4598.12,
+          "probability": 0.996
+        },
+        {
+          "word": " better",
+          "start": 4598.12,
+          "end": 4598.28,
+          "probability": 1.0
+        },
+        {
+          "word": " life",
+          "start": 4598.28,
+          "end": 4598.46,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 4598.46,
+          "end": 4598.62,
+          "probability": 0.996
+        },
+        {
+          "word": " the",
+          "start": 4598.62,
+          "end": 4598.72,
+          "probability": 0.999
+        },
+        {
+          "word": " future.",
+          "start": 4598.72,
+          "end": 4599.02,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4599.86,
+      "end": 4601.48,
+      "text": "So in a sense, work is the same thing.",
+      "words": [
+        {
+          "word": " So",
+          "start": 4599.86,
+          "end": 4599.92,
+          "probability": 0.948
+        },
+        {
+          "word": " in",
+          "start": 4599.92,
+          "end": 4600.02,
+          "probability": 0.859
+        },
+        {
+          "word": " a",
+          "start": 4600.02,
+          "end": 4600.14,
+          "probability": 0.995
+        },
+        {
+          "word": " sense,",
+          "start": 4600.14,
+          "end": 4600.38,
+          "probability": 0.999
+        },
+        {
+          "word": " work",
+          "start": 4600.6,
+          "end": 4600.78,
+          "probability": 0.996
+        },
+        {
+          "word": " is",
+          "start": 4600.78,
+          "end": 4600.98,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 4600.98,
+          "end": 4601.14,
+          "probability": 0.999
+        },
+        {
+          "word": " same",
+          "start": 4601.14,
+          "end": 4601.3,
+          "probability": 0.999
+        },
+        {
+          "word": " thing.",
+          "start": 4601.3,
+          "end": 4601.48,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4601.58,
+      "end": 4603.7,
+      "text": "You work now for a better future.",
+      "words": [
+        {
+          "word": " You",
+          "start": 4601.58,
+          "end": 4601.62,
+          "probability": 0.994
+        },
+        {
+          "word": " work",
+          "start": 4601.62,
+          "end": 4601.98,
+          "probability": 0.998
+        },
+        {
+          "word": " now",
+          "start": 4601.98,
+          "end": 4602.36,
+          "probability": 0.999
+        },
+        {
+          "word": " for",
+          "start": 4602.36,
+          "end": 4602.92,
+          "probability": 0.971
+        },
+        {
+          "word": " a",
+          "start": 4602.92,
+          "end": 4603.14,
+          "probability": 0.999
+        },
+        {
+          "word": " better",
+          "start": 4603.14,
+          "end": 4603.28,
+          "probability": 1.0
+        },
+        {
+          "word": " future.",
+          "start": 4603.28,
+          "end": 4603.7,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4604.48,
+      "end": 4605.86,
+      "text": "Everyone wants what you got.",
+      "words": [
+        {
+          "word": " Everyone",
+          "start": 4604.48,
+          "end": 4604.86,
+          "probability": 0.95
+        },
+        {
+          "word": " wants",
+          "start": 4604.86,
+          "end": 4605.24,
+          "probability": 0.996
+        },
+        {
+          "word": " what",
+          "start": 4605.24,
+          "end": 4605.42,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 4605.42,
+          "end": 4605.56,
+          "probability": 1.0
+        },
+        {
+          "word": " got.",
+          "start": 4605.56,
+          "end": 4605.86,
+          "probability": 0.659
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4606.48,
+      "end": 4609.02,
+      "text": "No one is jealous of what you had to do to get it,",
+      "words": [
+        {
+          "word": " No",
+          "start": 4606.48,
+          "end": 4606.64,
+          "probability": 0.998
+        },
+        {
+          "word": " one",
+          "start": 4606.64,
+          "end": 4606.86,
+          "probability": 0.991
+        },
+        {
+          "word": " is",
+          "start": 4606.86,
+          "end": 4607.02,
+          "probability": 0.998
+        },
+        {
+          "word": " jealous",
+          "start": 4607.02,
+          "end": 4607.28,
+          "probability": 0.999
+        },
+        {
+          "word": " of",
+          "start": 4607.28,
+          "end": 4607.46,
+          "probability": 0.998
+        },
+        {
+          "word": " what",
+          "start": 4607.46,
+          "end": 4607.58,
+          "probability": 0.999
+        },
+        {
+          "word": " you",
+          "start": 4607.58,
+          "end": 4607.7,
+          "probability": 0.999
+        },
+        {
+          "word": " had",
+          "start": 4607.7,
+          "end": 4607.86,
+          "probability": 0.97
+        },
+        {
+          "word": " to",
+          "start": 4607.86,
+          "end": 4608.04,
+          "probability": 0.999
+        },
+        {
+          "word": " do",
+          "start": 4608.04,
+          "end": 4608.18,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 4608.18,
+          "end": 4608.4,
+          "probability": 0.995
+        },
+        {
+          "word": " get",
+          "start": 4608.4,
+          "end": 4608.54,
+          "probability": 0.999
+        },
+        {
+          "word": " it,",
+          "start": 4608.54,
+          "end": 4609.02,
+          "probability": 0.975
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4609.56,
+      "end": 4610.5,
+      "text": "the work that you had to do.",
+      "words": [
+        {
+          "word": " the",
+          "start": 4609.56,
+          "end": 4609.66,
+          "probability": 0.998
+        },
+        {
+          "word": " work",
+          "start": 4609.66,
+          "end": 4609.88,
+          "probability": 1.0
+        },
+        {
+          "word": " that",
+          "start": 4609.88,
+          "end": 4610.02,
+          "probability": 0.987
+        },
+        {
+          "word": " you",
+          "start": 4610.02,
+          "end": 4610.1,
+          "probability": 0.999
+        },
+        {
+          "word": " had",
+          "start": 4610.1,
+          "end": 4610.22,
+          "probability": 0.992
+        },
+        {
+          "word": " to",
+          "start": 4610.22,
+          "end": 4610.36,
+          "probability": 0.999
+        },
+        {
+          "word": " do.",
+          "start": 4610.36,
+          "end": 4610.5,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 4610.64,
+      "end": 4612.68,
+      "text": "And it's often that thing of like the reason people get",
+      "words": [
+        {
+          "word": " And",
+          "start": 4610.64,
+          "end": 4610.64,
+          "probability": 0.86
+        },
+        {
+          "word": " it's",
+          "start": 4610.64,
+          "end": 4611.02,
+          "probability": 0.997
+        },
+        {
+          "word": " often",
+          "start": 4611.02,
+          "end": 4611.22,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 4611.22,
+          "end": 4611.36,
+          "probability": 0.985
+        },
+        {
+          "word": " thing",
+          "start": 4611.36,
+          "end": 4611.52,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 4611.52,
+          "end": 4611.62,
+          "probability": 0.97
+        },
+        {
+          "word": " like",
+          "start": 4611.62,
+          "end": 4611.76,
+          "probability": 0.595
+        },
+        {
+          "word": " the",
+          "start": 4611.76,
+          "end": 4611.88,
+          "probability": 0.679
+        },
+        {
+          "word": " reason",
+          "start": 4611.88,
+          "end": 4612.02,
+          "probability": 0.999
+        },
+        {
+          "word": " people",
+          "start": 4612.02,
+          "end": 4612.28,
+          "probability": 0.996
+        },
+        {
+          "word": " get",
+          "start": 4612.28,
+          "end": 4612.68,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 4614.98,
+      "end": 4618.64,
+      "text": "sort of imposter syndrome is because they think",
+      "words": [
+        {
+          "word": " sort",
+          "start": 4614.98,
+          "end": 4615.36,
+          "probability": 0.782
+        },
+        {
+          "word": " of",
+          "start": 4615.36,
+          "end": 4615.74,
+          "probability": 0.999
+        },
+        {
+          "word": " imposter",
+          "start": 4615.74,
+          "end": 4616.76,
+          "probability": 0.912
+        },
+        {
+          "word": " syndrome",
+          "start": 4616.76,
+          "end": 4617.24,
+          "probability": 0.997
+        },
+        {
+          "word": " is",
+          "start": 4617.24,
+          "end": 4617.94,
+          "probability": 0.924
+        },
+        {
+          "word": " because",
+          "start": 4617.94,
+          "end": 4618.2,
+          "probability": 0.999
+        },
+        {
+          "word": " they",
+          "start": 4618.2,
+          "end": 4618.4,
+          "probability": 0.999
+        },
+        {
+          "word": " think",
+          "start": 4618.4,
+          "end": 4618.64,
+          "probability": 0.999
+        }
+      ]
+    }
+  ]
+}

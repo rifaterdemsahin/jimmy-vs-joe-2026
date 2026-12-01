@@ -1,0 +1,608 @@
+{
+  "id": "addiction_05",
+  "clip_start_s": 4527.0,
+  "clip_end_s": 4551.0,
+  "text": "I certainly didn't think I have a problem, but when I found comedy in my mid-twenties, I'm all in. I don't want this, I don't want to have... Something that derails you. You know that thing of like, alcohol is borrowing happiness from tomorrow? So you can have a drink, but if you have like five drinks, tomorrow's going to be slightly fucked up. So that thing of like, what could I do today that I would be super happy I did tomorrow? Like giving a gift...",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4527.0,
+      "end": 4530.5,
+      "text": "I certainly didn't think I have a problem, but when I found comedy in my mid-twenties,",
+      "words": [
+        {
+          "word": " I",
+          "start": 4527.0,
+          "end": 4527.34,
+          "probability": 0.227
+        },
+        {
+          "word": " certainly",
+          "start": 4527.34,
+          "end": 4527.42,
+          "probability": 0.752
+        },
+        {
+          "word": " didn't",
+          "start": 4527.42,
+          "end": 4527.66,
+          "probability": 0.985
+        },
+        {
+          "word": " think",
+          "start": 4527.66,
+          "end": 4527.8,
+          "probability": 0.98
+        },
+        {
+          "word": " I",
+          "start": 4527.8,
+          "end": 4527.9,
+          "probability": 0.954
+        },
+        {
+          "word": " have",
+          "start": 4527.9,
+          "end": 4528.0,
+          "probability": 0.786
+        },
+        {
+          "word": " a",
+          "start": 4528.0,
+          "end": 4528.08,
+          "probability": 0.989
+        },
+        {
+          "word": " problem,",
+          "start": 4528.08,
+          "end": 4528.28,
+          "probability": 0.999
+        },
+        {
+          "word": " but",
+          "start": 4528.38,
+          "end": 4528.44,
+          "probability": 0.987
+        },
+        {
+          "word": " when",
+          "start": 4528.44,
+          "end": 4528.6,
+          "probability": 0.972
+        },
+        {
+          "word": " I",
+          "start": 4528.6,
+          "end": 4528.72,
+          "probability": 0.978
+        },
+        {
+          "word": " found",
+          "start": 4528.72,
+          "end": 4529.38,
+          "probability": 0.562
+        },
+        {
+          "word": " comedy",
+          "start": 4529.38,
+          "end": 4529.76,
+          "probability": 0.989
+        },
+        {
+          "word": " in",
+          "start": 4529.76,
+          "end": 4529.88,
+          "probability": 0.968
+        },
+        {
+          "word": " my",
+          "start": 4529.88,
+          "end": 4529.98,
+          "probability": 0.997
+        },
+        {
+          "word": " mid",
+          "start": 4529.98,
+          "end": 4530.16,
+          "probability": 0.997
+        },
+        {
+          "word": "-twenties,",
+          "start": 4530.16,
+          "end": 4530.5,
+          "probability": 0.841
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4530.78,
+      "end": 4531.82,
+      "text": "I'm all in.",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 4530.78,
+          "end": 4530.96,
+          "probability": 0.567
+        },
+        {
+          "word": " all",
+          "start": 4530.96,
+          "end": 4531.54,
+          "probability": 0.917
+        },
+        {
+          "word": " in.",
+          "start": 4531.54,
+          "end": 4531.82,
+          "probability": 0.812
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4532.38,
+      "end": 4534.3,
+      "text": "I don't want this, I don't want to have...",
+      "words": [
+        {
+          "word": " I",
+          "start": 4532.38,
+          "end": 4532.38,
+          "probability": 0.871
+        },
+        {
+          "word": " don't",
+          "start": 4532.38,
+          "end": 4532.56,
+          "probability": 0.989
+        },
+        {
+          "word": " want",
+          "start": 4532.56,
+          "end": 4532.7,
+          "probability": 0.933
+        },
+        {
+          "word": " this,",
+          "start": 4532.7,
+          "end": 4532.9,
+          "probability": 0.759
+        },
+        {
+          "word": " I",
+          "start": 4533.08,
+          "end": 4533.12,
+          "probability": 0.977
+        },
+        {
+          "word": " don't",
+          "start": 4533.12,
+          "end": 4533.26,
+          "probability": 0.997
+        },
+        {
+          "word": " want",
+          "start": 4533.26,
+          "end": 4533.36,
+          "probability": 0.692
+        },
+        {
+          "word": " to",
+          "start": 4533.36,
+          "end": 4533.42,
+          "probability": 0.983
+        },
+        {
+          "word": " have...",
+          "start": 4533.42,
+          "end": 4534.3,
+          "probability": 0.638
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4534.3,
+      "end": 4535.12,
+      "text": "Something that derails you.",
+      "words": [
+        {
+          "word": " Something",
+          "start": 4534.3,
+          "end": 4534.3,
+          "probability": 0.21
+        },
+        {
+          "word": " that",
+          "start": 4534.3,
+          "end": 4534.48,
+          "probability": 0.866
+        },
+        {
+          "word": " derails",
+          "start": 4534.48,
+          "end": 4534.92,
+          "probability": 0.981
+        },
+        {
+          "word": " you.",
+          "start": 4534.92,
+          "end": 4535.12,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 4535.2,
+      "end": 4540.08,
+      "text": "You know that thing of like, alcohol is borrowing happiness from tomorrow?",
+      "words": [
+        {
+          "word": " You",
+          "start": 4535.2,
+          "end": 4535.2,
+          "probability": 0.938
+        },
+        {
+          "word": " know",
+          "start": 4535.2,
+          "end": 4535.3,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 4535.3,
+          "end": 4535.44,
+          "probability": 0.95
+        },
+        {
+          "word": " thing",
+          "start": 4535.44,
+          "end": 4535.56,
+          "probability": 0.994
+        },
+        {
+          "word": " of",
+          "start": 4535.56,
+          "end": 4535.72,
+          "probability": 0.962
+        },
+        {
+          "word": " like,",
+          "start": 4535.72,
+          "end": 4536.26,
+          "probability": 0.546
+        },
+        {
+          "word": " alcohol",
+          "start": 4536.92,
+          "end": 4537.26,
+          "probability": 0.988
+        },
+        {
+          "word": " is",
+          "start": 4537.26,
+          "end": 4537.44,
+          "probability": 0.994
+        },
+        {
+          "word": " borrowing",
+          "start": 4537.44,
+          "end": 4537.8,
+          "probability": 0.995
+        },
+        {
+          "word": " happiness",
+          "start": 4537.8,
+          "end": 4538.28,
+          "probability": 0.998
+        },
+        {
+          "word": " from",
+          "start": 4538.28,
+          "end": 4538.8,
+          "probability": 0.998
+        },
+        {
+          "word": " tomorrow?",
+          "start": 4538.8,
+          "end": 4540.08,
+          "probability": 0.959
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 4540.52,
+      "end": 4544.56,
+      "text": "So you can have a drink, but if you have like five drinks, tomorrow's going to be slightly",
+      "words": [
+        {
+          "word": " So",
+          "start": 4540.52,
+          "end": 4540.86,
+          "probability": 0.243
+        },
+        {
+          "word": " you",
+          "start": 4540.86,
+          "end": 4540.96,
+          "probability": 0.933
+        },
+        {
+          "word": " can",
+          "start": 4540.96,
+          "end": 4541.06,
+          "probability": 0.701
+        },
+        {
+          "word": " have",
+          "start": 4541.06,
+          "end": 4541.2,
+          "probability": 0.986
+        },
+        {
+          "word": " a",
+          "start": 4541.2,
+          "end": 4541.68,
+          "probability": 0.933
+        },
+        {
+          "word": " drink,",
+          "start": 4541.68,
+          "end": 4541.84,
+          "probability": 0.94
+        },
+        {
+          "word": " but",
+          "start": 4541.92,
+          "end": 4541.98,
+          "probability": 0.996
+        },
+        {
+          "word": " if",
+          "start": 4541.98,
+          "end": 4542.08,
+          "probability": 0.993
+        },
+        {
+          "word": " you",
+          "start": 4542.08,
+          "end": 4542.16,
+          "probability": 0.998
+        },
+        {
+          "word": " have",
+          "start": 4542.16,
+          "end": 4542.34,
+          "probability": 0.991
+        },
+        {
+          "word": " like",
+          "start": 4542.34,
+          "end": 4542.46,
+          "probability": 0.729
+        },
+        {
+          "word": " five",
+          "start": 4542.46,
+          "end": 4542.66,
+          "probability": 0.825
+        },
+        {
+          "word": " drinks,",
+          "start": 4542.66,
+          "end": 4542.96,
+          "probability": 0.999
+        },
+        {
+          "word": " tomorrow's",
+          "start": 4543.4,
+          "end": 4543.74,
+          "probability": 0.579
+        },
+        {
+          "word": " going",
+          "start": 4543.74,
+          "end": 4543.86,
+          "probability": 0.514
+        },
+        {
+          "word": " to",
+          "start": 4543.86,
+          "end": 4543.92,
+          "probability": 0.998
+        },
+        {
+          "word": " be",
+          "start": 4543.92,
+          "end": 4544.04,
+          "probability": 0.999
+        },
+        {
+          "word": " slightly",
+          "start": 4544.04,
+          "end": 4544.56,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 4544.56,
+      "end": 4545.16,
+      "text": "fucked up.",
+      "words": [
+        {
+          "word": " fucked",
+          "start": 4544.56,
+          "end": 4544.76,
+          "probability": 0.927
+        },
+        {
+          "word": " up.",
+          "start": 4544.76,
+          "end": 4545.16,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 4545.4,
+      "end": 4549.74,
+      "text": "So that thing of like, what could I do today that I would be super happy I did tomorrow?",
+      "words": [
+        {
+          "word": " So",
+          "start": 4545.4,
+          "end": 4545.54,
+          "probability": 0.916
+        },
+        {
+          "word": " that",
+          "start": 4545.54,
+          "end": 4545.82,
+          "probability": 0.838
+        },
+        {
+          "word": " thing",
+          "start": 4545.82,
+          "end": 4545.96,
+          "probability": 0.993
+        },
+        {
+          "word": " of",
+          "start": 4545.96,
+          "end": 4546.06,
+          "probability": 0.935
+        },
+        {
+          "word": " like,",
+          "start": 4546.06,
+          "end": 4546.18,
+          "probability": 0.789
+        },
+        {
+          "word": " what",
+          "start": 4546.28,
+          "end": 4546.38,
+          "probability": 0.829
+        },
+        {
+          "word": " could",
+          "start": 4546.38,
+          "end": 4546.52,
+          "probability": 0.895
+        },
+        {
+          "word": " I",
+          "start": 4546.52,
+          "end": 4546.62,
+          "probability": 0.998
+        },
+        {
+          "word": " do",
+          "start": 4546.62,
+          "end": 4546.8,
+          "probability": 0.999
+        },
+        {
+          "word": " today",
+          "start": 4546.8,
+          "end": 4547.28,
+          "probability": 0.998
+        },
+        {
+          "word": " that",
+          "start": 4547.28,
+          "end": 4548.1,
+          "probability": 0.734
+        },
+        {
+          "word": " I",
+          "start": 4548.1,
+          "end": 4548.24,
+          "probability": 0.998
+        },
+        {
+          "word": " would",
+          "start": 4548.24,
+          "end": 4548.36,
+          "probability": 0.949
+        },
+        {
+          "word": " be",
+          "start": 4548.36,
+          "end": 4548.5,
+          "probability": 0.999
+        },
+        {
+          "word": " super",
+          "start": 4548.5,
+          "end": 4548.68,
+          "probability": 0.998
+        },
+        {
+          "word": " happy",
+          "start": 4548.68,
+          "end": 4548.98,
+          "probability": 0.975
+        },
+        {
+          "word": " I",
+          "start": 4548.98,
+          "end": 4549.16,
+          "probability": 0.967
+        },
+        {
+          "word": " did",
+          "start": 4549.16,
+          "end": 4549.3,
+          "probability": 0.998
+        },
+        {
+          "word": " tomorrow?",
+          "start": 4549.3,
+          "end": 4549.74,
+          "probability": 0.997
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 4550.24,
+      "end": 4550.98,
+      "text": "Like giving a gift...",
+      "words": [
+        {
+          "word": " Like",
+          "start": 4550.24,
+          "end": 4550.28,
+          "probability": 0.926
+        },
+        {
+          "word": " giving",
+          "start": 4550.28,
+          "end": 4550.56,
+          "probability": 0.906
+        },
+        {
+          "word": " a",
+          "start": 4550.56,
+          "end": 4550.76,
+          "probability": 0.996
+        },
+        {
+          "word": " gift...",
+          "start": 4550.76,
+          "end": 4550.98,
+          "probability": 0.638
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "id": "social_09",
+  "clip_start_s": 9481.0,
+  "clip_end_s": 9515.0,
+  "text": "That's what everybody wants, but it's not available to everybody. Here's the analogy I would draw, right? It's the... Okay, road rage. Remember that road rage thing? Okay, so that time, right? So you're in a car, someone cuts you off, and you're like, fuck you, fuck you. And there's a pane of glass between you and them, okay? Imagine that times a billion online. Yes. If you bump into someone in the street or at a party, oh, sorry man. Like, there's something about being with other people, the unspoken.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 9481.0,
+      "end": 9484.68,
+      "text": "That's what everybody wants, but it's not available to everybody.",
+      "words": [
+        {
+          "word": " That's",
+          "start": 9481.0,
+          "end": 9481.62,
+          "probability": 0.887
+        },
+        {
+          "word": " what",
+          "start": 9481.62,
+          "end": 9481.8,
+          "probability": 0.998
+        },
+        {
+          "word": " everybody",
+          "start": 9481.8,
+          "end": 9482.36,
+          "probability": 0.992
+        },
+        {
+          "word": " wants,",
+          "start": 9482.36,
+          "end": 9482.88,
+          "probability": 0.995
+        },
+        {
+          "word": " but",
+          "start": 9483.02,
+          "end": 9483.22,
+          "probability": 0.995
+        },
+        {
+          "word": " it's",
+          "start": 9483.22,
+          "end": 9483.38,
+          "probability": 0.996
+        },
+        {
+          "word": " not",
+          "start": 9483.38,
+          "end": 9483.52,
+          "probability": 0.998
+        },
+        {
+          "word": " available",
+          "start": 9483.52,
+          "end": 9484.02,
+          "probability": 0.997
+        },
+        {
+          "word": " to",
+          "start": 9484.02,
+          "end": 9484.3,
+          "probability": 0.996
+        },
+        {
+          "word": " everybody.",
+          "start": 9484.3,
+          "end": 9484.68,
+          "probability": 0.995
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 9484.86,
+      "end": 9486.44,
+      "text": "Here's the analogy I would draw, right?",
+      "words": [
+        {
+          "word": " Here's",
+          "start": 9484.86,
+          "end": 9484.92,
+          "probability": 0.783
+        },
+        {
+          "word": " the",
+          "start": 9484.92,
+          "end": 9485.14,
+          "probability": 0.996
+        },
+        {
+          "word": " analogy",
+          "start": 9485.14,
+          "end": 9485.74,
+          "probability": 0.998
+        },
+        {
+          "word": " I",
+          "start": 9485.74,
+          "end": 9485.92,
+          "probability": 0.835
+        },
+        {
+          "word": " would",
+          "start": 9485.92,
+          "end": 9486.0,
+          "probability": 0.804
+        },
+        {
+          "word": " draw,",
+          "start": 9486.0,
+          "end": 9486.16,
+          "probability": 0.998
+        },
+        {
+          "word": " right?",
+          "start": 9486.44,
+          "end": 9486.44,
+          "probability": 0.926
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9486.66,
+      "end": 9489.16,
+      "text": "It's the... Okay, road rage.",
+      "words": [
+        {
+          "word": " It's",
+          "start": 9486.66,
+          "end": 9486.9,
+          "probability": 0.79
+        },
+        {
+          "word": " the...",
+          "start": 9486.9,
+          "end": 9487.7,
+          "probability": 0.649
+        },
+        {
+          "word": " Okay,",
+          "start": 9487.7,
+          "end": 9487.7,
+          "probability": 0.404
+        },
+        {
+          "word": " road",
+          "start": 9488.58,
+          "end": 9488.88,
+          "probability": 0.636
+        },
+        {
+          "word": " rage.",
+          "start": 9488.88,
+          "end": 9489.16,
+          "probability": 0.994
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9489.44,
+      "end": 9490.48,
+      "text": "Remember that road rage thing?",
+      "words": [
+        {
+          "word": " Remember",
+          "start": 9489.44,
+          "end": 9489.5,
+          "probability": 0.962
+        },
+        {
+          "word": " that",
+          "start": 9489.5,
+          "end": 9489.66,
+          "probability": 0.987
+        },
+        {
+          "word": " road",
+          "start": 9489.66,
+          "end": 9489.9,
+          "probability": 0.806
+        },
+        {
+          "word": " rage",
+          "start": 9489.9,
+          "end": 9490.14,
+          "probability": 0.984
+        },
+        {
+          "word": " thing?",
+          "start": 9490.14,
+          "end": 9490.48,
+          "probability": 0.692
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9490.66,
+      "end": 9490.66,
+      "text": "",
+      "words": []
+    },
+    {
+      "id": 5,
+      "start": 9490.76,
+      "end": 9491.46,
+      "text": "Okay, so that time, right?",
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 9490.76,
+          "end": 9490.86,
+          "probability": 0.859
+        },
+        {
+          "word": " so",
+          "start": 9490.92,
+          "end": 9491.02,
+          "probability": 0.973
+        },
+        {
+          "word": " that",
+          "start": 9491.02,
+          "end": 9491.14,
+          "probability": 0.956
+        },
+        {
+          "word": " time,",
+          "start": 9491.14,
+          "end": 9491.3,
+          "probability": 0.961
+        },
+        {
+          "word": " right?",
+          "start": 9491.46,
+          "end": 9491.46,
+          "probability": 0.967
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 9491.66,
+      "end": 9493.74,
+      "text": "So you're in a car, someone cuts you off, and you're like,",
+      "words": [
+        {
+          "word": " So",
+          "start": 9491.66,
+          "end": 9491.78,
+          "probability": 0.947
+        },
+        {
+          "word": " you're",
+          "start": 9491.78,
+          "end": 9492.04,
+          "probability": 0.826
+        },
+        {
+          "word": " in",
+          "start": 9492.04,
+          "end": 9492.08,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 9492.08,
+          "end": 9492.2,
+          "probability": 0.993
+        },
+        {
+          "word": " car,",
+          "start": 9492.2,
+          "end": 9492.4,
+          "probability": 0.999
+        },
+        {
+          "word": " someone",
+          "start": 9492.6,
+          "end": 9492.74,
+          "probability": 0.987
+        },
+        {
+          "word": " cuts",
+          "start": 9492.74,
+          "end": 9492.92,
+          "probability": 0.997
+        },
+        {
+          "word": " you",
+          "start": 9492.92,
+          "end": 9493.06,
+          "probability": 0.999
+        },
+        {
+          "word": " off,",
+          "start": 9493.06,
+          "end": 9493.28,
+          "probability": 0.998
+        },
+        {
+          "word": " and",
+          "start": 9493.38,
+          "end": 9493.42,
+          "probability": 0.757
+        },
+        {
+          "word": " you're",
+          "start": 9493.42,
+          "end": 9493.6,
+          "probability": 0.625
+        },
+        {
+          "word": " like,",
+          "start": 9493.6,
+          "end": 9493.74,
+          "probability": 0.691
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 9493.78,
+      "end": 9494.9,
+      "text": "fuck you, fuck you.",
+      "words": [
+        {
+          "word": " fuck",
+          "start": 9493.78,
+          "end": 9493.9,
+          "probability": 0.103
+        },
+        {
+          "word": " you,",
+          "start": 9493.9,
+          "end": 9494.14,
+          "probability": 0.998
+        },
+        {
+          "word": " fuck",
+          "start": 9494.32,
+          "end": 9494.56,
+          "probability": 0.933
+        },
+        {
+          "word": " you.",
+          "start": 9494.56,
+          "end": 9494.9,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 9495.2,
+      "end": 9499.28,
+      "text": "And there's a pane of glass between you and them, okay?",
+      "words": [
+        {
+          "word": " And",
+          "start": 9495.2,
+          "end": 9495.3,
+          "probability": 0.945
+        },
+        {
+          "word": " there's",
+          "start": 9495.3,
+          "end": 9497.22,
+          "probability": 0.795
+        },
+        {
+          "word": " a",
+          "start": 9497.22,
+          "end": 9497.32,
+          "probability": 0.984
+        },
+        {
+          "word": " pane",
+          "start": 9497.32,
+          "end": 9497.5,
+          "probability": 0.975
+        },
+        {
+          "word": " of",
+          "start": 9497.5,
+          "end": 9497.58,
+          "probability": 0.989
+        },
+        {
+          "word": " glass",
+          "start": 9497.58,
+          "end": 9497.82,
+          "probability": 1.0
+        },
+        {
+          "word": " between",
+          "start": 9497.82,
+          "end": 9498.16,
+          "probability": 0.998
+        },
+        {
+          "word": " you",
+          "start": 9498.16,
+          "end": 9498.38,
+          "probability": 0.998
+        },
+        {
+          "word": " and",
+          "start": 9498.38,
+          "end": 9498.6,
+          "probability": 0.999
+        },
+        {
+          "word": " them,",
+          "start": 9498.6,
+          "end": 9498.8,
+          "probability": 0.998
+        },
+        {
+          "word": " okay?",
+          "start": 9499.16,
+          "end": 9499.28,
+          "probability": 0.978
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 9500.18,
+      "end": 9500.18,
+      "text": "",
+      "words": []
+    },
+    {
+      "id": 10,
+      "start": 9500.28,
+      "end": 9503.18,
+      "text": "Imagine that times a billion online.",
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 9500.28,
+          "end": 9500.6,
+          "probability": 0.965
+        },
+        {
+          "word": " that",
+          "start": 9500.6,
+          "end": 9501.04,
+          "probability": 0.999
+        },
+        {
+          "word": " times",
+          "start": 9501.04,
+          "end": 9501.58,
+          "probability": 0.908
+        },
+        {
+          "word": " a",
+          "start": 9501.58,
+          "end": 9501.88,
+          "probability": 0.992
+        },
+        {
+          "word": " billion",
+          "start": 9501.88,
+          "end": 9502.14,
+          "probability": 0.998
+        },
+        {
+          "word": " online.",
+          "start": 9502.14,
+          "end": 9503.18,
+          "probability": 0.937
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 9503.5,
+      "end": 9503.9,
+      "text": "Yes.",
+      "words": [
+        {
+          "word": " Yes.",
+          "start": 9503.5,
+          "end": 9503.9,
+          "probability": 0.621
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 9504.2,
+      "end": 9505.82,
+      "text": "If you bump into someone in the street or at a party,",
+      "words": [
+        {
+          "word": " If",
+          "start": 9504.2,
+          "end": 9504.2,
+          "probability": 0.922
+        },
+        {
+          "word": " you",
+          "start": 9504.2,
+          "end": 9504.2,
+          "probability": 0.999
+        },
+        {
+          "word": " bump",
+          "start": 9504.2,
+          "end": 9504.36,
+          "probability": 0.992
+        },
+        {
+          "word": " into",
+          "start": 9504.36,
+          "end": 9504.6,
+          "probability": 0.996
+        },
+        {
+          "word": " someone",
+          "start": 9504.6,
+          "end": 9504.8,
+          "probability": 0.994
+        },
+        {
+          "word": " in",
+          "start": 9504.8,
+          "end": 9504.92,
+          "probability": 0.974
+        },
+        {
+          "word": " the",
+          "start": 9504.92,
+          "end": 9505.02,
+          "probability": 0.995
+        },
+        {
+          "word": " street",
+          "start": 9505.02,
+          "end": 9505.18,
+          "probability": 0.997
+        },
+        {
+          "word": " or",
+          "start": 9505.18,
+          "end": 9505.3,
+          "probability": 0.755
+        },
+        {
+          "word": " at",
+          "start": 9505.3,
+          "end": 9505.42,
+          "probability": 0.981
+        },
+        {
+          "word": " a",
+          "start": 9505.42,
+          "end": 9505.54,
+          "probability": 0.995
+        },
+        {
+          "word": " party,",
+          "start": 9505.54,
+          "end": 9505.82,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 9506.24,
+      "end": 9507.36,
+      "text": "oh, sorry man.",
+      "words": [
+        {
+          "word": " oh,",
+          "start": 9506.24,
+          "end": 9506.64,
+          "probability": 0.226
+        },
+        {
+          "word": " sorry",
+          "start": 9506.88,
+          "end": 9507.16,
+          "probability": 0.963
+        },
+        {
+          "word": " man.",
+          "start": 9507.16,
+          "end": 9507.36,
+          "probability": 0.376
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 9507.7,
+      "end": 9510.04,
+      "text": "Like, there's something about being with other people,",
+      "words": [
+        {
+          "word": " Like,",
+          "start": 9507.7,
+          "end": 9507.88,
+          "probability": 0.247
+        },
+        {
+          "word": " there's",
+          "start": 9508.08,
+          "end": 9508.34,
+          "probability": 0.998
+        },
+        {
+          "word": " something",
+          "start": 9508.34,
+          "end": 9508.56,
+          "probability": 0.999
+        },
+        {
+          "word": " about",
+          "start": 9508.56,
+          "end": 9508.98,
+          "probability": 0.999
+        },
+        {
+          "word": " being",
+          "start": 9508.98,
+          "end": 9509.36,
+          "probability": 0.998
+        },
+        {
+          "word": " with",
+          "start": 9509.36,
+          "end": 9509.54,
+          "probability": 0.999
+        },
+        {
+          "word": " other",
+          "start": 9509.54,
+          "end": 9509.72,
+          "probability": 0.999
+        },
+        {
+          "word": " people,",
+          "start": 9509.72,
+          "end": 9510.04,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 9510.04,
+      "end": 9514.84,
+      "text": "the unspoken.",
+      "words": [
+        {
+          "word": " the",
+          "start": 9510.04,
+          "end": 9510.4,
+          "probability": 0.501
+        },
+        {
+          "word": " unspoken.",
+          "start": 9510.4,
+          "end": 9514.84,
+          "probability": 0.766
+        }
+      ]
+    }
+  ]
+}
