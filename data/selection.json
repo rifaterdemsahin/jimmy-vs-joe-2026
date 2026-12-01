@@ -1,0 +1,49 @@
+{
+  "selected_quote_ids": [
+    "ai_04",
+    "ai_08",
+    "social_03",
+    "social_05",
+    "addiction_05",
+    "addiction_07",
+    "passion_04",
+    "passion_06"
+  ],
+  "scenes": [
+    {
+      "scene": "S1",
+      "topic": "hook",
+      "quote_ids": []
+    },
+    {
+      "scene": "S2",
+      "topic": "ai",
+      "accent": "#2A92A8",
+      "quote_ids": ["ai_04", "ai_08"]
+    },
+    {
+      "scene": "S3",
+      "topic": "social_media",
+      "accent": "#E04848",
+      "quote_ids": ["social_03", "social_05"]
+    },
+    {
+      "scene": "S4",
+      "topic": "addiction",
+      "accent": "#E67E22",
+      "quote_ids": ["addiction_05", "addiction_07"]
+    },
+    {
+      "scene": "S5",
+      "topic": "passion",
+      "accent": "#27A563",
+      "quote_ids": ["passion_04", "passion_06"]
+    },
+    {
+      "scene": "S6",
+      "topic": "decoded",
+      "quote_ids": [],
+      "thesis": "DON'T OUTSOURCE YOUR ATTENTION. STOP SCROLLING AND START PLAYING."
+    }
+  ]
+}
