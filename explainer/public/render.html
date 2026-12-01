@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Render &amp; Video Showcase — Viral Explainer Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-kicker">Page 02 • Deterministic 30fps Render &amp; Visual QA</div>
+      <h1>Rendered Explainer Video, Live SVG Stage &amp; Preflight Stills</h1>
+      <p class="lead">
+        Watch the finished <strong>1920x1080 • 30.00 fps</strong> YouTube-ready explainer video rendered with
+        <code>viral-explainer-skill</code>, scrub the live code-driven SVG puppet engine frame-by-frame,
+        and inspect every preflight QA still.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-yellow" href="/skill/out/final-explainer.mp4" download="costco-explainer-1080p30.mp4">Download MP4 (1080p30)</a>
+        <a class="btn btn-green" href="/template">Reuse This Style in Template &rarr;</a>
+        <button class="btn" id="copy-video-url">Copy Direct Video URL</button>
+      </div>
+    </section>
+
+    <!-- Primary Video Player -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Final Mastered Video — Costco's $1.50 Hot Dog Engine</h2>
+          <p>BT.709 H.264 (CRF 17) • 48 kHz 192k AAC • Two-Pass Linear Loudnorm (-14.0 LUFS, -1.5 dBTP)</p>
+        </div>
+        <span class="chip chip-green" id="video-meta-badge">Loading metadata…</span>
+      </div>
+
+      <div class="media-bezel">
+        <video id="main-video" controls playsinline preload="metadata" poster="/skill/preflight/01a_s1_foodcourt_hook_t04.60s.png">
+          <source src="/skill/out/final-explainer.mp4" type="video/mp4" />
+          Your browser does not support HTML5 MP4 video.
+        </video>
+      </div>
+
+      <div class="chapter-grid" id="video-chapters"></div>
+    </section>
+
+    <!-- Live Interactive 30fps SVG Stage -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Interactive Live 30fps SVG Stage Scrubber</h2>
+          <p>Directly drives <code>window.renderFrame(t)</code> inside <code>viral-explainer-skill/src/index.html</code> — zero video compression, pure live vector DOM.</p>
+        </div>
+        <span class="chip chip-yellow" id="stage-readout">t = 4.60s • Frame 138</span>
+      </div>
+
+      <div class="media-bezel">
+        <div class="stage-viewport" id="stage-viewport">
+          <iframe id="stage-iframe" src="/skill/src/index.html" title="Live 30fps SVG Explainer Stage"></iframe>
+        </div>
+        <div class="scrubber-bar">
+          <button class="btn btn-sm btn-yellow" id="stage-play-btn">Play Live SVG</button>
+          <button class="btn btn-sm" id="stage-prev-frame">-1f</button>
+          <button class="btn btn-sm" id="stage-next-frame">+1f</button>
+          <input type="range" id="stage-slider" min="0" max="59.2" step="0.0333" value="4.60" aria-label="Timeline Scrubber" />
+          <span class="chip chip-dark" id="stage-scene-pill">Scene 1 • Food Court Hook</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preflight Visual QA Gallery -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Mandatory Preflight Visual QA Gallery (12 Key Stills)</h2>
+          <p>Exported via <code>render.py --preflight</code> in seconds before committing to the full 1080p30 encode. Click any still to inspect full resolution.</p>
+        </div>
+        <span class="chip chip-teal" id="preflight-count-badge">Loading stills…</span>
+      </div>
+
+      <div class="gallery-grid" id="preflight-gallery">
+        <div class="card"><p style="margin:0;">Loading preflight verification stills…</p></div>
+      </div>
+    </section>
+
+    <!-- Reproducible Render Pipeline Commands -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Reproducible 4-Step Render Pipeline</h2>
+          <p>Run these exact commands locally whenever you update <code>example/script.txt</code> or <code>src/scenes.js</code>.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="chip chip-teal">Step 1 • Voiceover &amp; Lip-Sync</span>
+          <h3 style="margin: 10px 0 6px;">Generate $0 Neural VO + 30fps Envelope</h3>
+          <p style="margin: 0 0 8px; font-size: 0.9rem; color: #3A3D40;">Reads <code>example/script.txt</code>, synthesizes 48 kHz WAV via <code>edge-tts</code>, and computes normalized 30fps RMS mouth-open values.</p>
+          <div class="code-wrap">
+            <pre class="code-block" id="r-cmd-1">.venv/bin/python viral-explainer-skill/src/tts_free.py</pre>
+            <button class="copy-btn" data-copy-target="r-cmd-1" data-copy-label="Step 1 TTS command">Copy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="chip chip-yellow">Step 2 • 2-Second Visual Preflight</span>
+          <h3 style="margin: 10px 0 6px;">Export 12 Key Stills for QA</h3>
+          <p style="margin: 0 0 8px; font-size: 0.9rem; color: #3A3D40;">Inspect every PNG in <code>preflight/</code> to catch arm overlaps, clipped props, inland map label placement, or counter desync.</p>
+          <div class="code-wrap">
+            <pre class="code-block" id="r-cmd-2">.venv/bin/python viral-explainer-skill/src/render.py --preflight</pre>
+            <button class="copy-btn" data-copy-target="r-cmd-2" data-copy-label="Step 2 Preflight command">Copy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="chip chip-orange">Step 3 • Full 1080p30 Capture</span>
+          <h3 style="margin: 10px 0 6px;">Pipe Chromium Frames to FFmpeg H.264</h3>
+          <p style="margin: 0 0 8px; font-size: 0.9rem; color: #3A3D40;">Renders every frame deterministically at 1920x1080 30.00 fps into BT.709 H.264 CRF 17 (<code>out/video_silent.mp4</code>).</p>
+          <div class="code-wrap">
+            <pre class="code-block" id="r-cmd-3">.venv/bin/python viral-explainer-skill/src/render.py --full --duration 59.2</pre>
+            <button class="copy-btn" data-copy-target="r-cmd-3" data-copy-label="Step 3 Full Render command">Copy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="chip chip-green">Step 4 • Audio Master &amp; Mux</span>
+          <h3 style="margin: 10px 0 6px;">Mix Bed + UI SFX + Linear Loudnorm</h3>
+          <p style="margin: 0 0 8px; font-size: 0.9rem; color: #3A3D40;">Synthesizes ambient documentary chords &amp; cue-locked UI SFX, masters linearly to <code>-14.0 LUFS</code>, and muxes <code>out/final-explainer.mp4</code>.</p>
+          <div class="code-wrap">
+            <pre class="code-block" id="r-cmd-4">.venv/bin/python viral-explainer-skill/src/mix_audio.py</pre>
+            <button class="copy-btn" data-copy-target="r-cmd-4" data-copy-label="Step 4 Audio Mix command">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Preflight still preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="Preflight still" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lightbox-title" style="font-family: Montserrat, sans-serif;"></strong>
+          <span id="lightbox-time" class="chip chip-yellow" style="margin-left: 8px;"></span>
+        </div>
+        <button class="btn btn-sm btn-dark" id="lightbox-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="/nav.js"></script>
+  <script>
+    window.StudioUI.renderHeader('render');
+    window.StudioUI.renderFooter();
+    window.StudioUI.wireCopyButtons();
+
+    const CHAPTERS = [
+      { t: 0.0, previewT: 4.60, label: 'Scene 1: Food Court Hook', time: '0:00' },
+      { t: 10.45, previewT: 13.40, label: 'Scene 2: Executive Office', time: '0:10' },
+      { t: 19.60, previewT: 25.80, label: 'Scene 3: Annual Report', time: '0:19' },
+      { t: 26.35, previewT: 35.60, label: 'Scene 4: Profit Split', time: '0:26' },
+      { t: 36.55, previewT: 42.60, label: 'Scene 5: 100¢ Waffle Grid', time: '0:36' },
+      { t: 43.10, previewT: 50.45, label: 'Scene 6: Supply Chain Map', time: '0:43' },
+      { t: 50.90, previewT: 55.20, label: 'Scene 7: DECODED Thesis', time: '0:50' },
+    ];
+
+    const videoEl = document.getElementById('main-video');
+    const chaptersWrap = document.getElementById('video-chapters');
+    const stageViewport = document.getElementById('stage-viewport');
+    const stageIframe = document.getElementById('stage-iframe');
+    const stageSlider = document.getElementById('stage-slider');
+    const stageReadout = document.getElementById('stage-readout');
+    const stageScenePill = document.getElementById('stage-scene-pill');
+    const stagePlayBtn = document.getElementById('stage-play-btn');
+
+    let currentT = 4.60;
+    let isPlayingStage = false;
+    let rafId = null;
+    let lastTs = 0;
+
+    function sceneNameFor(t) {
+      for (let i = CHAPTERS.length - 1; i >= 0; i--) {
+        if (t >= CHAPTERS[i].t) return CHAPTERS[i].label;
+      }
+      return CHAPTERS[0].label;
+    }
+
+    function scaleStageIframe() {
+      const w = stageViewport.clientWidth;
+      const scale = w / 1920;
+      stageIframe.style.transform = `scale(${scale})`;
+    }
+    window.addEventListener('resize', scaleStageIframe);
+    scaleStageIframe();
+
+    function renderStageAt(t) {
+      currentT = Math.max(0, Math.min(59.2, t));
+      stageSlider.value = currentT.toFixed(4);
+      const frame = Math.round(currentT * 30);
+      stageReadout.textContent = `t = ${currentT.toFixed(2)}s • Frame ${frame}`;
+      stageScenePill.textContent = sceneNameFor(currentT);
+      try {
+        if (stageIframe.contentWindow && typeof stageIframe.contentWindow.renderFrame === 'function') {
+          stageIframe.contentWindow.renderFrame(currentT);
+        }
+      } catch {
+        // iframe loading
+      }
+    }
+
+    stageIframe.addEventListener('load', () => {
+      scaleStageIframe();
+      fetch('/skill/audio/vo_envelope.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((env) => {
+          if (env && stageIframe.contentWindow) {
+            stageIframe.contentWindow.VO_ENVELOPE = env;
+          }
+          renderStageAt(currentT);
+        })
+        .catch(() => renderStageAt(currentT));
+    });
+
+    function tickStage(now) {
+      if (!isPlayingStage) return;
+      if (!lastTs) lastTs = now;
+      const dt = (now - lastTs) / 1000;
+      lastTs = now;
+      let next = currentT + dt;
+      if (next > 59.2) next = 0;
+      renderStageAt(next);
+      rafId = requestAnimationFrame(tickStage);
+    }
+
+    stagePlayBtn.addEventListener('click', () => {
+      isPlayingStage = !isPlayingStage;
+      stagePlayBtn.textContent = isPlayingStage ? 'Pause Live SVG' : 'Play Live SVG';
+      if (isPlayingStage) {
+        lastTs = 0;
+        rafId = requestAnimationFrame(tickStage);
+      } else if (rafId) {
+        cancelAnimationFrame(rafId);
+      }
+    });
+
+    stageSlider.addEventListener('input', (e) => {
+      renderStageAt(parseFloat(e.target.value));
+    });
+
+    document.getElementById('stage-prev-frame').addEventListener('click', () => {
+      renderStageAt(currentT - 1 / 30);
+    });
+
+    document.getElementById('stage-next-frame').addEventListener('click', () => {
+      renderStageAt(currentT + 1 / 30);
+    });
+
+    // Render chapters
+    chaptersWrap.innerHTML = CHAPTERS.map(
+      (c, idx) => `
+      <button class="chapter-btn" data-idx="${idx}">
+        <span class="chapter-time">${c.time}</span>
+        <span class="chapter-name">${c.label}</span>
+      </button>`
+    ).join('');
+
+    chaptersWrap.querySelectorAll('.chapter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ch = CHAPTERS[parseInt(btn.getAttribute('data-idx'), 10)];
+        videoEl.currentTime = ch.t;
+        videoEl.play().catch(() => {});
+        renderStageAt(ch.previewT);
+      });
+    });
+
+    document.getElementById('copy-video-url').addEventListener('click', () => {
+      const fullUrl = `${window.location.origin}/skill/out/final-explainer.mp4`;
+      window.StudioUI.copyText(fullUrl, 'Direct MP4 URL');
+    });
+
+    // Lightbox controls
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxTime = document.getElementById('lightbox-time');
+    document.getElementById('lightbox-close').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') lightbox.classList.remove('open');
+    });
+
+    // Load status & preflight stills
+    fetch('/api/status')
+      .then((r) => r.json())
+      .then((data) => {
+        const badge = document.getElementById('video-meta-badge');
+        if (data.artifacts.video.exists) {
+          badge.textContent = `MP4 READY • ${data.artifacts.video.sizeMB} MB • ${data.artifacts.envelope.duration.toFixed(1)}s VO`;
+          badge.className = 'chip chip-green';
+        } else {
+          badge.textContent = 'RENDER IN PROGRESS';
+          badge.className = 'chip chip-orange';
+        }
+
+        const stills = data.artifacts.preflight || [];
+        document.getElementById('preflight-count-badge').textContent = `${stills.length} / 12 Stills Verified`;
+        const gal = document.getElementById('preflight-gallery');
+        if (!stills.length) {
+          gal.innerHTML = '<div class="card"><p style="margin:0;">Run <code>render.py --preflight</code> to export QA stills.</p></div>';
+          return;
+        }
+        gal.innerHTML = stills
+          .map(
+            (s) => `
+          <article class="still-card" data-url="${s.url}" data-title="${s.label}" data-ts="${s.timestamp.toFixed(2)}s">
+            <img src="${s.url}" alt="${s.label}" loading="lazy" />
+            <div class="still-meta">
+              <span class="still-title">${s.label}</span>
+              <span class="chip chip-yellow">${s.timestamp.toFixed(2)}s</span>
+            </div>
+          </article>`
+          )
+          .join('');
+
+        gal.querySelectorAll('.still-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            lightboxImg.src = card.getAttribute('data-url');
+            lightboxTitle.textContent = card.getAttribute('data-title').toUpperCase();
+            lightboxTime.textContent = `t = ${card.getAttribute('data-ts')}`;
+            lightbox.classList.add('open');
+          });
+        });
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Costco Business Model — 30fps SVG Explainer Engine</title>
+<style>
+  @font-face {
+    font-family: "Montserrat";
+    src: url("../assets/fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter-var-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #15171A;
+  }
+  svg#root {
+    display: block;
+    width: 1920px;
+    height: 1080px;
+    shape-rendering: geometricPrecision;
+    text-rendering: geometricPrecision;
+  }
+</style>
+</head>
+<body>
+<svg id="root" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <!-- Pure white circular puppet head with subtle lower-edge #E5E7EB crescent shading  -->
+    <radialGradient id="puppetHeadGrad" cx="38%" cy="30%" r="72%" fx="38%" fy="28%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#FAFAFC"/>
+      <stop offset="88%" stop-color="#E8ECF2"/>
+      <stop offset="100%" stop-color="#D7DDE6"/>
+    </radialGradient>
+
+    <!-- Warm cream data-card radial vignette  -->
+    <radialGradient id="creamVignette" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#F7F3EA"/>
+      <stop offset="64%" stop-color="#F3EDE0"/>
+      <stop offset="100%" stop-color="#DFD6C2"/>
+    </radialGradient>
+
+    <!-- Dark thesis card vignette  -->
+    <radialGradient id="darkVignette" cx="50%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#262930"/>
+      <stop offset="55%" stop-color="#1B1E23"/>
+      <stop offset="100%" stop-color="#111316"/>
+    </radialGradient>
+
+    <!-- Soft sky-blue map ocean radial vignette  -->
+    <radialGradient id="oceanVignette" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#CBE6F4"/>
+      <stop offset="68%" stop-color="#B1D9EE"/>
+      <stop offset="100%" stop-color="#96C8E3"/>
+    </radialGradient>
+
+    <!-- Subtle warm studio light overlay -->
+    <radialGradient id="warmOverlay" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#FFF7DC" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+    </radialGradient>
+
+    <!-- Crisp hook title outer drop shadow -->
+    <filter id="titleDropShadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g id="stage"></g>
+</svg>
+
+<script src="puppet.js"></script>
+<script src="mapdata.js"></script>
+<script src="scenes.js"></script>
+<script>
+  // Initial safe render on load
+  window.VO_ENVELOPE = window.VO_ENVELOPE || { fps: 30, rms: [] };
+  window.renderFrame(0);
+</script>
+</body>
+</html>

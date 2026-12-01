@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+node_modules
+.DS_Store
+__pycache__
+*.pyc
+
+# Exclude large intermediate audio/video stems; keep final-explainer.mp4, vo_envelope.json & preflight PNGs
+viral-explainer-skill/audio/vo.wav
+viral-explainer-skill/audio/vo_raw.*
+viral-explainer-skill/audio/stem_*.wav
+viral-explainer-skill/audio/raw_mix.wav
+viral-explainer-skill/audio/master_mix.wav
+viral-explainer-skill/audio/_tmp_*.wav
+viral-explainer-skill/out/video_silent.mp4

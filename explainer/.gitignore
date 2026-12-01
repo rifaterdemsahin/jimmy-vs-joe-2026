@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Intermediate large render stems (keep final-explainer.mp4, vo_envelope.json & preflight stills!)
+viral-explainer-skill/audio/vo.wav
+viral-explainer-skill/audio/stem_*.wav
+viral-explainer-skill/audio/raw_mix.wav
+viral-explainer-skill/audio/master_mix.wav
+viral-explainer-skill/audio/_tmp_*.wav
+viral-explainer-skill/audio/vo_raw.*
+viral-explainer-skill/out/video_silent.mp4

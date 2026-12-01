@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prerequisites — Viral Explainer Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-kicker">Page 01 • Prerequisites &amp; System Verification</div>
+      <h1>Everything Needed to Render $0 30fps Cartoon Explainers</h1>
+      <p class="lead">
+        Verify your local toolchain, install Python Playwright + Chromium, <code>edge-tts</code>, and <code>ffmpeg</code>,
+        and configure your coding agent (Claude Code, Antigravity, or 100% free OpenCode + DeepSeek V4.1 Flash).
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-yellow" href="/render">Go to Render &amp; Video &rarr;</a>
+        <a class="btn btn-green" href="/template">Go to Prompt Template &rarr;</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Live Runtime &amp; Artifact Check</h2>
+          <p>Queried directly from <code>/api/status</code> on the running server.</p>
+        </div>
+        <span class="chip chip-dark" id="env-badge">Checking environment…</span>
+      </div>
+
+      <div class="grid-4" id="status-grid">
+        <div class="card"><p style="margin:0;">Checking system tools…</p></div>
+      </div>
+      <p id="fly-note" style="display:none; margin-top: 14px; font-size: 0.9rem; color: #3A3D40;">
+        <strong>Note (Fly.io Cloud Container):</strong> The Fly.io deployment runs a slim Node.js web server to stream the finished 1080p30 video, interactive SVG stage, and prompt builder with minimal RAM. Heavy Chromium/FFmpeg rendering is performed locally using the commands below.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Interactive 6-Step Setup Checklist</h2>
+          <p>Check off each step as you prepare your workstation (saved locally in your browser).</p>
+        </div>
+        <span class="chip chip-yellow" id="checklist-count">0 / 6 Completed</span>
+      </div>
+
+      <div class="card card-cream">
+        <div class="progress-track">
+          <div class="progress-fill" id="checklist-progress"></div>
+        </div>
+        <ul class="checklist" id="prereq-checklist"></ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Copy-Paste Installation Commands</h2>
+          <p>Switch tabs for macOS, Ubuntu/Debian Linux, or Coding Agent setup.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="tab-mac">macOS (Homebrew)</button>
+          <button class="tab-btn" data-tab="tab-linux">Ubuntu / Debian Linux</button>
+          <button class="tab-btn" data-tab="tab-agent">Coding Agents ($0 Free &amp; Paid)</button>
+          <button class="tab-btn" data-tab="tab-fly">Fly.io CLI Setup</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-mac">
+          <p><strong>1. Install FFmpeg &amp; Python 3.12+</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-mac-1">brew install ffmpeg python@3.12</pre>
+            <button class="copy-btn" data-copy-target="cmd-mac-1" data-copy-label="macOS Homebrew install">Copy</button>
+          </div>
+          <p><strong>2. Create a local virtual environment &amp; install Playwright + edge-tts</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-mac-2">python3.12 -m venv .venv
+source .venv/bin/activate
+pip install playwright edge-tts
+playwright install chromium</pre>
+            <button class="copy-btn" data-copy-target="cmd-mac-2" data-copy-label="Python venv & Playwright setup">Copy</button>
+          </div>
+          <p><strong>3. Verify installation</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-mac-3">.venv/bin/python -c "import playwright, edge_tts; print('ALL PYTHON DEPS OK')"
+ffmpeg -version | head -n 1</pre>
+            <button class="copy-btn" data-copy-target="cmd-mac-3" data-copy-label="Verification commands">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-linux">
+          <p><strong>1. Install FFmpeg, Python venv, and Chromium system dependencies</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-linux-1">sudo apt update && sudo apt install -y ffmpeg python3 python3-venv python3-pip
+python3 -m venv .venv
+source .venv/bin/activate
+pip install playwright edge-tts
+playwright install --with-deps chromium</pre>
+            <button class="copy-btn" data-copy-target="cmd-linux-1" data-copy-label="Ubuntu/Debian setup">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-agent">
+          <p><strong>Option A — 100% $0 Free Path (OpenCode + built-in DeepSeek V4.1 Flash, zero API key)</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-agent-free">brew install opencode
+cd viral-explainer-skill
+opencode -m opencode/deepseek-v4.1-flash-free</pre>
+            <button class="copy-btn" data-copy-target="cmd-agent-free" data-copy-label="OpenCode $0 Free Path">Copy</button>
+          </div>
+          <p><strong>Option B — Claude Code / Antigravity Skill Path</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-agent-claude">cp -r viral-explainer-skill ~/.claude/skills/viral-explainer-skill</pre>
+            <button class="copy-btn" data-copy-target="cmd-agent-claude" data-copy-label="Claude Code skill install">Copy</button>
+          </div>
+          <p><strong>Optional — Studio ElevenLabs Voiceover (instead of $0 edge-tts)</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-agent-el">export ELEVENLABS_API_KEY="sk_your_key_here"
+.venv/bin/python viral-explainer-skill/src/tts_elevenlabs.py</pre>
+            <button class="copy-btn" data-copy-target="cmd-agent-el" data-copy-label="ElevenLabs optional TTS">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-fly">
+          <p><strong>Install &amp; authenticate Fly.io CLI to deploy this studio web app</strong></p>
+          <div class="code-wrap">
+            <pre class="code-block" id="cmd-fly-1">brew install flyctl
+fly auth login
+fly auth whoami</pre>
+            <button class="copy-btn" data-copy-target="cmd-fly-1" data-copy-label="Fly.io CLI setup">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>Toolchain &amp; Cost Matrix</h2>
+          <p>Every layer is designed to run for $0 with optional drop-in upgrades.</p>
+        </div>
+      </div>
+
+      <table class="editorial-table">
+        <thead>
+          <tr>
+            <th>Pipeline Stage</th>
+            <th>Default ($0 Free)</th>
+            <th>Optional Upgrade</th>
+            <th>Output Artifact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Coding &amp; Scene Wiring</strong></td>
+            <td>OpenCode + DeepSeek V4.1 Flash</td>
+            <td>Claude Code / Antigravity</td>
+            <td><code>example/script.txt</code>, <code>src/scenes.js</code></td>
+          </tr>
+          <tr>
+            <td><strong>3 Room Backgrounds</strong></td>
+            <td>Any free 16:9 image gen + <code>prompts/backgrounds.md</code></td>
+            <td>Custom art or included <code>example/bg/*.png</code></td>
+            <td>3 character-free comic-ink PNGs</td>
+          </tr>
+          <tr>
+            <td><strong>Voiceover + Lip-Sync</strong></td>
+            <td><code>edge-tts</code> (<code>en-US-AndrewNeural</code>)</td>
+            <td><code>src/tts_elevenlabs.py</code></td>
+            <td><code>audio/vo.wav</code> + <code>audio/vo_envelope.json</code></td>
+          </tr>
+          <tr>
+            <td><strong>Vector Maps</strong></td>
+            <td>Public Natural Earth 50m GeoJSON</td>
+            <td>Custom lat/lon via <code>src/build_mapdata.py</code></td>
+            <td><code>src/mapdata.js</code></td>
+          </tr>
+          <tr>
+            <td><strong>30fps Render &amp; Audio Master</strong></td>
+            <td>Playwright Chromium + FFmpeg H.264 / Linear Loudnorm</td>
+            <td>Custom ambient bed in <code>assets/audio/bed.wav</code></td>
+            <td><code>out/final-explainer.mp4</code> (-14.0 LUFS)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/nav.js"></script>
+  <script>
+    window.StudioUI.renderHeader('prerequisites');
+    window.StudioUI.renderFooter();
+    window.StudioUI.wireCopyButtons();
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.getAttribute('data-tab')).classList.add('active');
+      });
+    });
+
+    // Interactive checklist persisted in localStorage
+    const STEPS = [
+      { id: 'py', title: 'Python 3.10+ & .venv created', desc: 'Needed to run tts_free.py, render.py, mix_audio.py, and build_mapdata.py.' },
+      { id: 'pw', title: 'Playwright + Chromium installed', desc: 'Deterministic headless Chromium renders 1920x1080 SVG frames at exact 30.00 fps.' },
+      { id: 'tts', title: 'edge-tts installed ($0 neural voiceover)', desc: 'Generates 48 kHz voiceover WAV and 30fps RMS lip-sync envelope JSON.' },
+      { id: 'ff', title: 'FFmpeg & FFprobe available on PATH', desc: 'Encodes BT.709 H.264 video and runs two-pass linear loudnorm (-14.0 LUFS, -1.5 dBTP).' },
+      { id: 'skill', title: 'viral-explainer-skill folder added to workspace', desc: 'Contains SKILL.md, puppet.js, mapdata.js, fonts, and comic-ink room prompt templates.' },
+      { id: 'bg', title: '3 character-free comic-ink room PNGs ready', desc: 'Start with included example/bg/ PNGs or generate 3 fresh rooms from the Template page.' },
+    ];
+
+    const STORE_KEY = 'viral_explainer_prereq_checks_v1';
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch { saved = {}; }
+
+    function renderChecklist() {
+      const ul = document.getElementById('prereq-checklist');
+      ul.innerHTML = STEPS.map((s) => {
+        const checked = !!saved[s.id];
+        return `
+          <li>
+            <label class="check-item ${checked ? 'checked' : ''}">
+              <input type="checkbox" data-step="${s.id}" ${checked ? 'checked' : ''} />
+              <span>
+                <strong style="display:block; font-family: Montserrat, sans-serif; font-size: 0.95rem;">${s.title}</strong>
+                <span style="font-size: 0.88rem; color: #3A3D40;">${s.desc}</span>
+              </span>
+            </label>
+          </li>`;
+      }).join('');
+
+      const done = STEPS.filter((s) => saved[s.id]).length;
+      document.getElementById('checklist-count').textContent = `${done} / ${STEPS.length} Completed`;
+      document.getElementById('checklist-progress').style.width = `${Math.round((done / STEPS.length) * 100)}%`;
+
+      ul.querySelectorAll('input[type="checkbox"]').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          saved[cb.getAttribute('data-step')] = cb.checked;
+          localStorage.setItem(STORE_KEY, JSON.stringify(saved));
+          renderChecklist();
+        });
+      });
+    }
+    renderChecklist();
+
+    // Live /api/status check
+    fetch('/api/status')
+      .then((r) => r.json())
+      .then((data) => {
+        const isFly = data.environment === 'fly.io';
+        const envBadge = document.getElementById('env-badge');
+        envBadge.textContent = isFly
+          ? `CLOUD: FLY.IO (${data.flyRegion || 'edge'})`
+          : 'LOCAL WORKSTATION';
+        envBadge.className = isFly ? 'chip chip-teal' : 'chip chip-green';
+        if (isFly) document.getElementById('fly-note').style.display = 'block';
+
+        const cards = [
+          { name: 'Node.js Web Server', ok: data.tools.node.available, detail: data.tools.node.version || 'Missing' },
+          { name: 'Python Runtime', ok: data.tools.python.available, detail: data.tools.python.version || (isFly ? 'Local CLI tool' : 'Not found') },
+          { name: 'Playwright Chromium', ok: data.tools.playwright.available, detail: data.tools.playwright.available ? 'Installed & ready' : (isFly ? 'Local render tool' : 'Run pip install playwright') },
+          { name: 'edge-tts ($0 Voice)', ok: data.tools.edgeTts.available, detail: data.tools.edgeTts.available ? 'Installed & ready' : (isFly ? 'Local render tool' : 'Run pip install edge-tts') },
+          { name: 'FFmpeg Encoder', ok: data.tools.ffmpeg.available, detail: data.tools.ffmpeg.available ? 'Available on PATH' : (isFly ? 'Local render tool' : 'Install ffmpeg') },
+          { name: 'Rendered Explainer MP4', ok: data.artifacts.video.exists, detail: data.artifacts.video.exists ? `${data.artifacts.video.sizeMB} MB ready` : 'Not rendered yet' },
+          { name: 'Preflight QA Stills', ok: data.artifacts.preflight.length > 0, detail: `${data.artifacts.preflight.length} PNG stills exported` },
+          { name: 'Lip-Sync Envelope', ok: data.artifacts.envelope.exists, detail: data.artifacts.envelope.exists ? `${data.artifacts.envelope.frames} frames @ ${data.artifacts.envelope.fps}fps` : 'Run tts_free.py' },
+        ];
+
+        document.getElementById('status-grid').innerHTML = cards
+          .map(
+            (c) => `
+          <div class="card" style="padding: 18px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom: 8px;">
+              <span class="chip ${c.ok ? 'chip-green' : (isFly ? 'chip-yellow' : 'chip-red')}">
+                ${c.ok ? 'READY' : (isFly ? 'LOCAL CLI' : 'NEEDED')}
+              </span>
+            </div>
+            <h3 style="font-size: 0.96rem; margin-bottom: 4px;">${c.name}</h3>
+            <p style="margin:0; font-size: 0.82rem; color: #3A3D40;">${c.detail}</p>
+          </div>`
+          )
+          .join('');
+      })
+      .catch(() => {
+        document.getElementById('status-grid').innerHTML =
+          '<div class="card"><p style="margin:0;">Could not load live server status.</p></div>';
+      });
+  </script>
+</body>
+</html>

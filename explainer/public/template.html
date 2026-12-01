@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Template &amp; Prompt Studio — Viral Explainer Studio</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-kicker">Page 03 • Reusable Video Style Template &amp; Prompt Builder</div>
+      <h1>Clone This Exact Explainer Style for Any New Topic</h1>
+      <p class="lead">
+        Fill in your topic, verified facts, 3 room settings, and closing thesis below. This page generates
+        the exact <strong>Master Coding-Agent Prompt</strong> (referencing <code>viral-explainer-skill/SKILL.md</code>),
+        <strong>3 character-free comic-ink room background prompts</strong>, and a <strong>starter narration script + 7-scene timing blueprint</strong>
+        ready to drop into Claude Code, Antigravity, or $0 OpenCode.
+      </p>
+      <div class="btn-row">
+        <button class="btn btn-yellow" id="btn-copy-master-top">Copy Master Agent Prompt</button>
+        <button class="btn btn-green" id="btn-download-bundle">Download Full Prompt Pack (.md)</button>
+        <a class="btn" href="/render">Compare With Live Render &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Presets -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>1. Load a Starter Preset or Customize From Scratch</h2>
+          <p>Click any preset to see how verified business economics map cleanly onto the 7-scene template.</p>
+        </div>
+      </div>
+      <div class="btn-row" id="preset-buttons"></div>
+    </section>
+
+    <!-- Brief Builder Form -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>2. Configure Your New Video Brief</h2>
+          <p>Every field updates all generated prompts and timing sheets in real time.</p>
+        </div>
+        <span class="chip chip-yellow" id="wpm-estimate">~145 wpm target</span>
+      </div>
+
+      <div class="card card-cream">
+        <form id="template-form" class="form-grid" onsubmit="return false;">
+          <div class="field">
+            <label for="f-topic">Topic / Company / Concept</label>
+            <input id="f-topic" type="text" placeholder="e.g., IKEA's Maze & $1 Meatball Economics" />
+          </div>
+          <div class="field">
+            <label for="f-hook">Scene 1 Hook Headline (2 short lines, ALL CAPS)</label>
+            <input id="f-hook" type="text" placeholder="THE $1.50 HOT DOG: / UNCHANGED SINCE 1985" />
+          </div>
+          <div class="field">
+            <label for="f-duration">Target Duration</label>
+            <select id="f-duration">
+              <option value="45">45 seconds (~110 words)</option>
+              <option value="56" selected>56–60 seconds (~145 words — Reference)</option>
+              <option value="75">75 seconds (~185 words)</option>
+              <option value="90">90 seconds (~225 words)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-agent">Coding Agent Target</label>
+            <select id="f-agent">
+              <option value="claude-antigravity" selected>Claude Code / Antigravity</option>
+              <option value="opencode-free">OpenCode + DeepSeek V4.1 Flash ($0 Free)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-source">Primary Citation Pill (SOURCE:)</label>
+            <input id="f-source" type="text" placeholder="Costco FY2025 Form 10-K" />
+          </div>
+          <div class="field">
+            <label for="f-waffle">Scene 5 Waffle Grid Share (0–100 cents)</label>
+            <input id="f-waffle" type="number" min="1" max="99" value="65" />
+          </div>
+
+          <div class="field full">
+            <label for="f-facts">Verified Primary Facts &amp; Additive Numbers (1 per line)</label>
+            <textarea id="f-facts" rows="4"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="f-room1">Room 1 Background (Scene 1 Hook)</label>
+            <input id="f-room1" type="text" placeholder="bright sunlit warehouse club food court" />
+          </div>
+          <div class="field">
+            <label for="f-room2">Room 2 Background (Scene 2 Investigation)</label>
+            <input id="f-room2" type="text" placeholder="modern high-rise corporate executive office" />
+          </div>
+          <div class="field">
+            <label for="f-room3">Room 3 Background (Scene 6 Scale / Ops)</label>
+            <input id="f-room3" type="text" placeholder="symmetrical sunlit wholesale warehouse aisle" />
+          </div>
+
+          <div class="field">
+            <label for="f-map-region">Scene 6 Natural Earth Map Region &amp; 2 Pins</label>
+            <input id="f-map-region" type="text" placeholder="Contiguous US — Tracy, CA & Morris, IL" />
+          </div>
+          <div class="field">
+            <label for="f-thesis-white">Scene 7 DECODED White Setup Lines</label>
+            <input id="f-thesis-white" type="text" placeholder="COSTCO DOESN'T SELL GROCERIES." />
+          </div>
+          <div class="field">
+            <label for="f-thesis-yellow">Scene 7 DECODED Yellow Punchline</label>
+            <input id="f-thesis-yellow" type="text" placeholder="IT SELLS A MEMBERSHIP CARD." />
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Generated Prompts Output -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>3. Generated Reusable Prompts &amp; Blueprints</h2>
+          <p>Copy directly into your coding agent or image generator to produce a new video in this exact visual style.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="out-master">Master Coding-Agent Prompt</button>
+          <button class="tab-btn" data-tab="out-bg">3 Comic-Ink Room Prompts ($0)</button>
+          <button class="tab-btn" data-tab="out-script">Starter Script &amp; 7-Scene Blueprint</button>
+          <button class="tab-btn" data-tab="out-raw">Raw SKILL.md Reference</button>
+        </div>
+
+        <div class="tab-panel active" id="out-master">
+          <p style="margin-top:0; color:#3A3D40;">
+            Paste this into Claude Code, Antigravity, or OpenCode inside your copy of <code>viral-explainer-skill</code>:
+          </p>
+          <div class="code-wrap">
+            <pre class="code-block" id="gen-master-prompt"></pre>
+            <button class="copy-btn" data-copy-target="gen-master-prompt" data-copy-label="Master Agent Prompt">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="out-bg">
+          <p style="margin-top:0; color:#3A3D40;">
+            Paste each 16:9 prompt into any free image generator. Save outputs into <code>viral-explainer-skill/example/bg/</code>.
+            Every room stays 100% character-free, logo-free, and text-free with crisp <code>#1B1E23</code> outlines.
+          </p>
+          <div class="code-wrap">
+            <pre class="code-block" id="gen-bg-prompts"></pre>
+            <button class="copy-btn" data-copy-target="gen-bg-prompts" data-copy-label="3 Room Background Prompts">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="out-script">
+          <p style="margin-top:0; color:#3A3D40;">
+            Starter <code>example/script.txt</code> cadence (~145–160 wpm) paired with the 7-scene storyboard structure:
+          </p>
+          <div class="code-wrap">
+            <pre class="code-block" id="gen-script-blueprint"></pre>
+            <button class="copy-btn" data-copy-target="gen-script-blueprint" data-copy-label="Starter Script & Timing Blueprint">Copy</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="out-raw">
+          <p style="margin-top:0; color:#3A3D40;">
+            Live contents of <code>viral-explainer-skill/SKILL.md</code> bundled inside this repository:
+          </p>
+          <div class="code-wrap">
+            <pre class="code-block" id="raw-skill-md">Loading SKILL.md…</pre>
+            <button class="copy-btn" data-copy-target="raw-skill-md" data-copy-label="SKILL.md">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Design System & Puppet Rig Cheat Sheet -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>4. Exact Editorial Palette &amp; Prebuilt Puppet Rig Reference</h2>
+          <p>Click any color swatch to copy its exact hex value. All puppets &amp; props are prebuilt in <code>src/puppet.js</code>.</p>
+        </div>
+      </div>
+
+      <div class="swatch-row" style="margin-bottom: 24px;" id="swatch-grid"></div>
+
+      <div class="grid-3">
+        <div class="card card-cream">
+          <span class="chip chip-teal">Hair Styles</span>
+          <h3 style="margin: 10px 0 8px;"><code>hair</code> Options</h3>
+          <ul style="margin:0; padding-left: 18px; font-size: 0.9rem;">
+            <li><code>blondePonytail</code> — Warm gold ponytail</li>
+            <li><code>brownShort</code> — Clean brown crop</li>
+            <li><code>darkBun</code> — Service/retail top bun</li>
+            <li><code>greyExec</code> — Executive silver hair</li>
+          </ul>
+        </div>
+
+        <div class="card card-cream">
+          <span class="chip chip-orange">Outfits &amp; Legs</span>
+          <h3 style="margin: 10px 0 8px;"><code>outfit</code> &amp; <code>legs</code></h3>
+          <ul style="margin:0; padding-left: 18px; font-size: 0.9rem;">
+            <li><code>purpleTee</code>, <code>coralTee</code>, <code>tealTee</code></li>
+            <li><code>redApron</code> — White shirt + red bib</li>
+            <li><code>navySuit</code> — Navy suit + gold tie</li>
+            <li><code>legs</code>: <code>false</code>, <code>true</code>, <code>"seatedSuit"</code>, <code>"seatedLap"</code></li>
+          </ul>
+        </div>
+
+        <div class="card card-cream">
+          <span class="chip chip-yellow">Hand-Locked Props</span>
+          <h3 style="margin: 10px 0 8px;"><code>Props.*</code> Helpers</h3>
+          <ul style="margin:0; padding-left: 18px; font-size: 0.9rem;">
+            <li><code>clipboard(circleProgress)</code></li>
+            <li><code>annualReportBook()</code></li>
+            <li><code>membershipCard(scale)</code></li>
+            <li><code>sodaCup()</code>, <code>hotDogPlate()</code>, <code>hotDogHeld()</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strict Quality Gate Card -->
+    <section class="section">
+      <div class="card card-dark">
+        <span class="chip chip-yellow" style="border-color: #FFFFFF;">DECODED: QUALITY GATE</span>
+        <h2 style="margin: 14px 0 10px; color: #FFFFFF;">Non-Negotiable Checklist Before Publishing Any Explainer</h2>
+        <div class="grid-2" style="color: #E2E8F0; font-size: 0.92rem;">
+          <ul style="margin:0; padding-left: 18px; display:grid; gap:8px;">
+            <li>Zero detached sleeves, zero lollipop necks, zero prop-to-counter clipping.</li>
+            <li>Every spoken number appears on screen strictly on cue (no early spoilers).</li>
+            <li>Solid black arrows ONLY for additive slices; dotted grey arrows for rates/drivers.</li>
+          </ul>
+          <ul style="margin:0; padding-left: 18px; display:grid; gap:8px;">
+            <li>Waffle counter locked 1:1 to exact rendered square count (<code>displayCents = filledSquareCount</code>).</li>
+            <li>Real Natural Earth 50m coastlines via <code>build_mapdata.py</code> with inland labels.</li>
+            <li>Run <code>render.py --preflight</code> and inspect ALL stills before <code>--full</code> + <code>mix_audio.py</code>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/nav.js"></script>
+  <script>
+    window.StudioUI.renderHeader('template');
+    window.StudioUI.renderFooter();
+    window.StudioUI.wireCopyButtons();
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.getAttribute('data-tab')).classList.add('active');
+      });
+    });
+
+    const SWATCHES = [
+      { hex: '#1B1E23', name: 'Charcoal Ink & Borders' },
+      { hex: '#FFD43B', name: 'Hero Yellow Callout' },
+      { hex: '#27A563', name: 'Revenue / Money Green' },
+      { hex: '#E67E22', name: 'Secondary Orange' },
+      { hex: '#E04848', name: 'Alert / Pin Red' },
+      { hex: '#2A92A8', name: 'Retention Metric Teal' },
+      { hex: '#F7F3EA', name: 'Warm Parchment Card' },
+    ];
+
+    document.getElementById('swatch-grid').innerHTML = SWATCHES.map(
+      (s) => `
+      <div class="swatch" data-hex="${s.hex}">
+        <div class="swatch-color" style="background:${s.hex};"></div>
+        <div class="swatch-info">
+          <span class="swatch-hex">${s.hex}</span>
+          <span>${s.name}</span>
+        </div>
+      </div>`
+    ).join('');
+
+    document.querySelectorAll('.swatch').forEach((el) => {
+      el.addEventListener('click', () => {
+        const hex = el.getAttribute('data-hex');
+        window.StudioUI.copyText(hex, `Color ${hex}`);
+      });
+    });
+
+    const PRESETS = [
+      {
+        id: 'costco',
+        label: 'Costco $1.50 Hot Dog (Reference)',
+        topic: "Costco's $1.50 Hot Dog Business Model",
+        hook: 'THE $1.50 HOT DOG: / UNCHANGED SINCE 1985',
+        duration: '56',
+        source: 'Costco FY2025 Form 10-K',
+        waffle: '65',
+        facts: [
+          'Hot dog and soda combo has stayed $1.50 since 1985 (245M+ combos/year).',
+          'FY2025 total net sales: $269.9 billion.',
+          'FY2025 membership fee revenue: $5.3 billion collected upfront.',
+          'FY2025 total net income: $8.1 billion ($5.3B membership fees + $2.8B all merchandise).',
+          'US & Canada membership renewal rate: 92.3%.',
+          'Standard membership card price: $65/year; self-owned hot dog plants in Tracy, CA and Morris, IL.',
+        ].join('\n'),
+        room1: 'bright sunlit warehouse club food court with stainless soda fountains along the back wall',
+        room2: 'modern high-rise corporate office room with floor-to-ceiling windows and muted city skyline',
+        room3: 'symmetrical sunlit wholesale warehouse aisle lined with orange-and-steel pallet racks',
+        mapRegion: 'Contiguous US — Tracy, CA & Morris, IL',
+        thesisWhite: "COSTCO DOESN'T SELL GROCERIES.",
+        thesisYellow: 'IT SELLS A MEMBERSHIP CARD.',
+      },
+      {
+        id: 'ikea',
+        label: 'IKEA Maze & Meatballs',
+        topic: "Why IKEA's One-Way Maze & Cheap Meatballs Print Billions",
+        hook: 'THE ONE-WAY MAZE: / WHY YOU BUY MORE',
+        duration: '56',
+        source: 'Inter IKEA Group FY2025 Financial Summary',
+        waffle: '60',
+        facts: [
+          'IKEA serves over 1 billion meatballs a year at razor-thin food court margins.',
+          'Global IKEA retail sales: ~€45 billion across 470+ flagship warehouses.',
+          'Roughly 60% of shopper basket items are unplanned impulse pickups along the Market Hall loop.',
+          'Flat-pack shipping packs up to 3x more furniture units per shipping container, slashing logistics cost.',
+          'Flagship stores sit on suburban land near highway exits, turning real estate into a long-term asset.',
+        ].join('\n'),
+        room1: 'bright Scandinavian minimalist furniture store cafeteria with warm wood walls and skylights',
+        room2: 'clean Nordic corporate design studio office with large glass windows and birch wood floor',
+        room3: 'vast sunlit flat-pack self-serve furniture warehouse aisle with blue-and-yellow steel racks',
+        mapRegion: 'Europe — Älmhult, Sweden & Delft, Netherlands',
+        thesisWhite: "IKEA DOESN'T JUST SELL FURNITURE.",
+        thesisYellow: 'IT SELLS FLAT-PACK LOGISTICS.',
+      },
+      {
+        id: 'nvidia',
+        label: 'NVIDIA 75% Margin Engine',
+        topic: "How NVIDIA Built Software-Like 75% Gross Margins on Hardware",
+        hook: '75% GROSS MARGINS: / ON PHYSICAL SILICON',
+        duration: '56',
+        source: 'NVIDIA FY2025 Form 10-K',
+        waffle: '88',
+        facts: [
+          'Most chipmakers earn 40–50% gross margin; NVIDIA reached ~75% gross margin in FY2025.',
+          'Total FY2025 revenue crossed $130.5 billion, up more than 2x year-over-year.',
+          'Data Center segment generated ~$115.2 billion — 88 cents of every revenue dollar.',
+          'Gaming, Pro Viz, and Auto combined made the remaining ~$15.3 billion.',
+          'Over 5 million developers write on CUDA, locking hyperscalers into full-stack NVLink racks.',
+        ].join('\n'),
+        room1: 'clean sunlit server data center corridor with neat rack cabinets along both sides',
+        room2: 'sleek Silicon Valley executive glass boardroom overlooking a calm pale-blue skyline',
+        room3: 'clean semiconductor research lab aisle with sterile tiled floors and soft overhead lighting',
+        mapRegion: 'US & Pacific — Santa Clara, CA & Hsinchu, Taiwan',
+        thesisWhite: "NVIDIA DOESN'T JUST SELL CHIPS.",
+        thesisYellow: 'IT SELLS THE AI SOFTWARE LOCK-IN.',
+      },
+      {
+        id: 'razor',
+        label: 'Printer Ink & Razor-Blade',
+        topic: 'Why Printers Cost $49 While Replacement Ink Costs $4,000 a Gallon',
+        hook: 'THE $49 PRINTER: / THE $4,000 INK TRAP',
+        duration: '56',
+        source: 'Public Printer OEM Annual Filings',
+        waffle: '72',
+        facts: [
+          'Entry inkjet printers retail near $49 — frequently sold at break-even or a slight hardware loss.',
+          'Consumer ink cartridges hold ~5–15 mL of ink, pricing out to roughly $3,000–$4,000 per gallon.',
+          'Supplies & consumables generate roughly 72 cents of every operating profit dollar in printing divisions.',
+          'Hardware sales drive only ~28 cents of operating profit despite representing most storefront shelf space.',
+          'Smart chips and subscription ink plans lock recurring refills for 4–6 years per device.',
+        ].join('\n'),
+        room1: 'bright modern electronics retail aisle with clean display shelves and tiled floor',
+        room2: 'modern corporate finance office with wide glass windows and neutral carpet floor',
+        room3: 'automated ink cartridge packaging factory floor with clean conveyor framing',
+        mapRegion: 'Contiguous US — Palo Alto, CA & Boise, ID',
+        thesisWhite: "THEY DON'T SELL PRINTERS.",
+        thesisYellow: 'THEY SELL LIQUID SUBSCRIPTIONS.',
+      },
+      {
+        id: 'blank',
+        label: 'Custom Blank Template',
+        topic: '[YOUR TOPIC / BUSINESS MODEL]',
+        hook: '[HOOK LINE 1] / [HOOK LINE 2]',
+        duration: '56',
+        source: '[OFFICIAL FILING / PRIMARY REPORT]',
+        waffle: '65',
+        facts: [
+          '[Verified Hook Stat #1 with exact year and unit]',
+          '[Headline Revenue / Scale Metric]',
+          '[Primary High-Margin Profit Driver + Additive Dollar Split]',
+          '[Secondary Retention / Growth Rate Metric]',
+          '[Physical Operations / Geographic Proof Point]',
+        ].join('\n'),
+        room1: '[YOUR SETTING 1: e.g., retail storefront / bank lobby / trading desk]',
+        room2: 'modern high-rise corporate executive office with floor-to-ceiling windows',
+        room3: '[YOUR SETTING 3: e.g., quiet factory floor / warehouse aisle / shipping port]',
+        mapRegion: '[REGION — CITY 1 & CITY 2]',
+        thesisWhite: "[COMPANY] DOESN'T SELL [OBVIOUS THING].",
+        thesisYellow: 'IT SELLS [REAL ENGINE].',
+      },
+    ];
+
+    const fields = {
+      topic: document.getElementById('f-topic'),
+      hook: document.getElementById('f-hook'),
+      duration: document.getElementById('f-duration'),
+      agent: document.getElementById('f-agent'),
+      source: document.getElementById('f-source'),
+      waffle: document.getElementById('f-waffle'),
+      facts: document.getElementById('f-facts'),
+      room1: document.getElementById('f-room1'),
+      room2: document.getElementById('f-room2'),
+      room3: document.getElementById('f-room3'),
+      mapRegion: document.getElementById('f-map-region'),
+      thesisWhite: document.getElementById('f-thesis-white'),
+      thesisYellow: document.getElementById('f-thesis-yellow'),
+    };
+
+    function getState() {
+      return {
+        topic: fields.topic.value.trim() || '[YOUR TOPIC]',
+        hook: fields.hook.value.trim() || '[HOOK LINE 1] / [HOOK LINE 2]',
+        duration: parseInt(fields.duration.value, 10) || 56,
+        agent: fields.agent.value,
+        source: fields.source.value.trim() || '[PRIMARY SOURCE]',
+        waffle: Math.max(1, Math.min(99, parseInt(fields.waffle.value, 10) || 65)),
+        facts: fields.facts.value.trim(),
+        room1: fields.room1.value.trim() || 'clean retail interior',
+        room2: fields.room2.value.trim() || 'modern corporate office',
+        room3: fields.room3.value.trim() || 'sunlit warehouse aisle',
+        mapRegion: fields.mapRegion.value.trim() || 'Contiguous US — City A & City B',
+        thesisWhite: fields.thesisWhite.value.trim() || "THEY DON'T SELL THE OBVIOUS PRODUCT.",
+        thesisYellow: fields.thesisYellow.value.trim() || 'THEY SELL THE HIDDEN ENGINE.',
+      };
+    }
+
+    function buildMasterPrompt(s) {
+      const targetWords = Math.round((s.duration / 60) * 150);
+      const agentNote =
+        s.agent === 'opencode-free'
+          ? 'You are running on OpenCode ($0 free open-weight model). Keep all prebuilt files (src/puppet.js, src/render.py, src/tts_free.py, src/mix_audio.py) untouched unless fixing a bug; only wire the new facts into example/script.txt, src/scenes.js, and (if map region changes) src/build_mapdata.py.'
+          : 'Read viral-explainer-skill/SKILL.md completely before editing any files.';
+
+      return `Read viral-explainer-skill/SKILL.md and build a deterministic 1920x1080 30.00 fps animated business explainer video (~${s.duration} seconds, ~${targetWords} words at ~150 wpm) on:
+
+TOPIC: ${s.topic}
+HOOK HEADLINE: ${s.hook}
+PRIMARY SOURCE CITATION: SOURCE: ${s.source}
+
+VERIFIED FACTS (use ONLY these exact verified figures — zero hallucinated numbers):
+${s.facts}
+
+REQUIRED 7-SCENE EDITORIAL ARCHITECTURE (match exact visual language of viral-explainer-skill):
+- Scene 1 (Room 1 Hook — ${s.room1}): Bold stroked Montserrat 900 hook title ("${s.hook}"), 2–3 modular SVG puppets from src/puppet.js behind a foreground SVG counter/surface, on-cue yellow callout pill.
+- Scene 2 (Room 2 Investigation — ${s.room2}): Executive puppet in rolling leather chair behind walnut desk, raising clipboard & annual report on spoken cue, non-spoiling centered yellow banner.
+- Scene 3 (Warm Parchment Document Highlight): Tilted white filing page on radial #F7F3EA -> #DFD6C2 parchment, animated gold & #FFD43B highlighter sweeps synchronized to spoken numbers.
+- Scene 4 (Cash-Stack Profit / Revenue Split): Left metric tile + stacked green cash bills + SOLID #1B1E23 curved arrows for strictly additive slices + DOTTED #64748B arrow for rate/driver metrics.
+- Scene 5 (100-Square Waffle Grid): 20x5 grid representing 100 cents of every $1, filling ${s.waffle} gold squares with 1:1 exact counter lock (displayCents = filledSquareCount — zero easing desync).
+- Scene 6 (Split-Screen Room 3 + Real Natural Earth Map): Left panel shows puppet in "${s.room3}"; split divider wipes in Natural Earth 50m vector map for "${s.mapRegion}" compiled via src/build_mapdata.py with dropping red pins and strictly inland labels.
+- Scene 7 (Dark DECODED: Thesis Card): #262930 -> #111316 radial backdrop, white-bordered #FFD43B "DECODED:" pill, staggered reveal:
+  White lines: "${s.thesisWhite}"
+  Yellow punchline: "${s.thesisYellow}"
+
+STRICT STYLE & ENGINEERING RULES:
+1. ${agentNote}
+2. Exact palette: Ink #1B1E23, Hero Yellow #FFD43B, Money Green #27A563, Orange #E67E22, Red #E04848, Teal #2A92A8, Parchment #F7F3EA -> #DFD6C2.
+3. Zero detached sleeves (sleeves rotate inside upper-arm <g>), zero lollipop necks, zero clipped props, zero early visual spoilers.
+4. Generate $0 voiceover + 30fps lip-sync envelope: python3 src/tts_free.py
+5. MANDATORY QA: Run python3 src/render.py --preflight and visually inspect EVERY PNG in preflight/ to verify zero overlaps, accurate map pins, and 1:1 counter lock.
+6. Final render & YouTube -14.0 LUFS linear loudnorm master:
+   python3 src/render.py --full --duration ${s.duration + 3} && python3 src/mix_audio.py
+   Verify out/final-explainer.mp4 plays smoothly at 1920x1080 30.00 fps.`;
+    }
+
+    function buildBackgroundPrompts(s) {
+      return `# 3 Character-Free Comic-Ink Room Background Prompts ($0)
+# Topic: ${s.topic}
+# Target Resolution: 16:9 widescreen (1920x1080)
+# Save outputs to: viral-explainer-skill/example/bg/
+
+## 1. Scene 1 Hook Room (bg_foodcourt.png or bg_room1.png)
+Clean 2D flat cel-shaded editorial comic-ink illustration, 16:9 widescreen interior of a ${s.room1}, straight-on eye-level camera, wide uncluttered foreground floor space leaving ample lower space for a foreground SVG counter and modular characters, crisp uniform #1B1E23 black ink outlines matching vector cartoon line weight, calm balanced lighting, flat vector shading with zero 3D photorealism, zero people, zero characters, zero text, zero logos, zero signs with words.
+
+## 2. Scene 2 Corporate / Investigation Room (bg_office.png or bg_room2.png)
+Clean 2D flat cel-shaded editorial comic-ink illustration, 16:9 widescreen interior of a ${s.room2}, viewed straight on, wide empty neutral floor in the center foreground with zero desk or chair in the middle so an SVG executive chair and desk layer cleanly on top, crisp uniform #1B1E23 black ink outlines, desaturated cool palette so foreground characters pop, flat vector cel shading, zero people, zero characters, zero text, zero logos.
+
+## 3. Scene 6 Operations / Scale Room (bg_warehouse.png or bg_room3.png)
+Clean 2D flat cel-shaded editorial comic-ink illustration, 16:9 widescreen symmetrical straight-on view down a ${s.room3}, wide uncluttered sunlit center foreground floor so a standing SVG puppet sits cleanly on the left half during a split-screen map wipe, crisp uniform #1B1E23 black ink outlines, flat editorial cel shading, zero people, zero characters, zero text, zero signs, zero logos.`;
+    }
+
+    function buildScriptBlueprint(s) {
+      const targetWords = Math.round((s.duration / 60) * 150);
+      const factLines = s.facts.split('\n').filter(Boolean);
+      const scale = s.duration / 56;
+      const t = (sec) => (sec * scale).toFixed(2) + 's';
+      return `# Starter Script Skeleton (viral-explainer-skill/example/script.txt)
+# Target: ~${s.duration}s (~${targetWords} words @ ~150 wpm — short declarative sentences)
+# Source Citation: ${s.source}
+
+[0.00s – ${t(10.45)} | Scene 1: Hook — ${s.room1}]
+${factLines[0] || '[Open with the surprising everyday consumer hook and scale stat.]'}
+
+[${t(10.45)} – ${t(19.60)} | Scene 2: Executive Office — ${s.room2}]
+How does this business make the math work? Open ${s.source}, and the real model jumps off the page.
+
+[${t(19.60)} – ${t(26.35)} | Scene 3: Filing Highlight Card]
+${factLines[1] || '[State the giant headline revenue figure, then contrast it with the core fee/margin stream.]'}
+${factLines[2] || ''}
+
+[${t(26.35)} – ${t(36.55)} | Scene 4: Cash-Stack Additive Split]
+${factLines[3] || '[Break total profit into strictly additive slices plus one retention/efficiency driver.]'}
+
+[${t(36.55)} – ${t(43.10)} | Scene 5: 100-Square Waffle Grid]
+Picture every dollar of profit as one hundred cents. The core engine drives ${s.waffle} cents of every dollar.
+
+[${t(43.10)} – ${t(50.90)} | Scene 6: Operations & Natural Earth Map (${s.mapRegion})]
+${factLines[4] || '[Show the physical infrastructure or geographic hubs anchoring the moat on the map.]'}
+
+[${t(50.90)} – ${t(56.00)} | Scene 7: Dark DECODED Thesis Card]
+Decoded: ${s.thesisWhite} ${s.thesisYellow}`;
+    }
+
+    function updateOutputs() {
+      const s = getState();
+      const words = Math.round((s.duration / 60) * 150);
+      document.getElementById('wpm-estimate').textContent = `${s.duration}s target • ~${words} words (~150 wpm)`;
+      document.getElementById('gen-master-prompt').textContent = buildMasterPrompt(s);
+      document.getElementById('gen-bg-prompts').textContent = buildBackgroundPrompts(s);
+      document.getElementById('gen-script-blueprint').textContent = buildScriptBlueprint(s);
+    }
+
+    function loadPreset(preset) {
+      fields.topic.value = preset.topic;
+      fields.hook.value = preset.hook;
+      fields.duration.value = preset.duration;
+      fields.source.value = preset.source;
+      fields.waffle.value = preset.waffle;
+      fields.facts.value = preset.facts;
+      fields.room1.value = preset.room1;
+      fields.room2.value = preset.room2;
+      fields.room3.value = preset.room3;
+      fields.mapRegion.value = preset.mapRegion;
+      fields.thesisWhite.value = preset.thesisWhite;
+      fields.thesisYellow.value = preset.thesisYellow;
+      updateOutputs();
+      window.StudioUI.showToast(`Loaded preset: ${preset.label}`);
+    }
+
+    const presetWrap = document.getElementById('preset-buttons');
+    presetWrap.innerHTML = PRESETS.map(
+      (p, i) => `<button class="btn btn-sm ${i === 0 ? 'btn-yellow' : ''}" data-preset="${p.id}">${p.label}</button>`
+    ).join('');
+
+    presetWrap.querySelectorAll('button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        presetWrap.querySelectorAll('button').forEach((b) => b.classList.remove('btn-yellow'));
+        btn.classList.add('btn-yellow');
+        const p = PRESETS.find((x) => x.id === btn.getAttribute('data-preset'));
+        if (p) loadPreset(p);
+      });
+    });
+
+    Object.values(fields).forEach((el) => {
+      el.addEventListener('input', updateOutputs);
+      el.addEventListener('change', updateOutputs);
+    });
+
+    // Initial load: Costco Reference preset
+    loadPreset(PRESETS[0]);
+
+    // Top Copy & Download buttons
+    document.getElementById('btn-copy-master-top').addEventListener('click', () => {
+      const txt = document.getElementById('gen-master-prompt').textContent;
+      window.StudioUI.copyText(txt, 'Master Coding-Agent Prompt');
+    });
+
+    document.getElementById('btn-download-bundle').addEventListener('click', () => {
+      const s = getState();
+      const md = [
+        `# Viral Explainer Prompt Bundle — ${s.topic}`,
+        '',
+        '## 1. Master Coding-Agent Prompt',
+        '```text',
+        buildMasterPrompt(s),
+        '```',
+        '',
+        '## 2. Three Character-Free Comic-Ink Background Prompts',
+        buildBackgroundPrompts(s),
+        '',
+        '## 3. Starter Script & 7-Scene Timing Blueprint',
+        '```text',
+        buildScriptBlueprint(s),
+        '```',
+      ].join('\n');
+      const slug = s.topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'explainer-template';
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${slug}-prompt-pack.md`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      window.StudioUI.showToast(`Downloaded ${slug}-prompt-pack.md`);
+    });
+
+    // Fetch live SKILL.md
+    fetch('/api/skill-files')
+      .then((r) => r.json())
+      .then((data) => {
+        document.getElementById('raw-skill-md').textContent = data.skillMd || 'SKILL.md not found.';
+      })
+      .catch(() => {
+        document.getElementById('raw-skill-md').textContent = 'Could not load SKILL.md from server.';
+      });
+  </script>
+</body>
+</html>

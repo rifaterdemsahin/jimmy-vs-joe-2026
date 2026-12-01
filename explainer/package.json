@@ -1,0 +1,14 @@
+{
+  "name": "cartoon-explainer-videos",
+  "version": "1.0.0",
+  "description": "Viral Explainer Skill Studio — 30fps SVG Cartoon Explainer Video Pipeline, Prerequisites, Render Showcase & Reusable Prompt Template",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "STUDIO_PORT=30840 node server.js",
+    "build": "node -c server.js && node scripts/verify-build.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

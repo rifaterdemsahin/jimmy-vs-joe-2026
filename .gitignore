@@ -1,0 +1,8 @@
+data/source/
+explainer/.venv/
+explainer/viral-explainer-skill/out/*.wav
+explainer/viral-explainer-skill/out/video_silent.mp4
+explainer/viral-explainer-skill/audio/*.mp3
+__pycache__/
+*.pyc
+.DS_Store
