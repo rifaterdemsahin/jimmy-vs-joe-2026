@@ -16,32 +16,61 @@ from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HTML_PATH = ROOT / "src" / "index.html"
 ENVELOPE_PATH = ROOT / "audio" / "vo_envelope.json"
+CUES_PATH = ROOT / "audio" / "cues.json"
 PREFLIGHT_DIR = ROOT / "preflight"
 OUT_DIR = ROOT / "out"
 
 FPS = 30
-DEFAULT_DURATION = 56.00
-
-PREFLIGHT_SHOTS = [
-    ("01a_s1_foodcourt_hook", 4.60),
-    ("01b_s1_foodcourt_245m", 8.80),
-    ("02a_s2_office_clipboard", 13.40),
-    ("02b_s2_office_report", 18.20),
-    ("03a_s3_early_sales_hl", 21.50),
-    ("03b_s3_report_highlight", 25.80),
-    ("04_s4_cash_breakdown", 35.60),
-    ("05a_s5_waffle_midfill", 40.97),
-    ("05b_s5_waffle_65c", 42.60),
-    ("06a_s6_warehouse_card", 44.80),
-    ("06b_s6_split_map_pins", 50.45),
-    ("07_s7_decoded_dark", 55.20),
-]
+DEFAULT_DURATION = 105.14
 
 
 def load_envelope():
     if ENVELOPE_PATH.exists():
         return json.loads(ENVELOPE_PATH.read_text(encoding="utf-8"))
-    return {"fps": FPS, "duration": DEFAULT_DURATION, "rms": []}
+    return {"fps": FPS, "duration": DEFAULT_DURATION - 1.0, "rms": []}
+
+
+def load_cues():
+    if CUES_PATH.exists():
+        return json.loads(CUES_PATH.read_text(encoding="utf-8"))
+    return None
+
+
+def get_preflight_shots(cues):
+    if not cues:
+        return [
+            ("s1a_hook", 0.50),
+            ("s1b_title", 3.50),
+            ("s2a_ai_card1", 16.27),
+            ("s2b_ai_card2", 24.23),
+            ("s3a_social_card1", 37.47),
+            ("s3b_social_card2", 48.87),
+            ("s4a_addiction_card1", 61.05),
+            ("s4b_addiction_card2", 66.81),
+            ("s5a_passion_card1", 81.81),
+            ("s5b_passion_card2", 91.61),
+            ("s6a_decoded_early", 98.20),
+            ("s6b_decoded", 102.00),
+        ]
+    q = cues["quotes"]
+    s = cues["scenes"]
+    return [
+        ("s1a_hook", round(s["S1"]["start"] + 0.70, 2)),
+        ("s1b_title", round(s["S1"]["start"] + 3.50, 2)),
+        ("s2a_ai_card1", round(q["ai_04"]["appearAt"] + 0.50, 2)),
+        ("s2b_ai_card2", round(q["ai_08"]["appearAt"] + 0.50, 2)),
+        ("s3a_social_card1", round(q["social_03"]["appearAt"] + 0.50, 2)),
+        ("s3b_social_card2", round(q["social_05"]["appearAt"] + 0.50, 2)),
+        ("s4a_addiction_card1", round(q["addiction_05"]["appearAt"] + 0.50, 2)),
+        ("s4b_addiction_card2", round(q["addiction_07"]["appearAt"] + 0.50, 2)),
+        ("s5a_passion_card1", round(q["passion_04"]["appearAt"] + 0.50, 2)),
+        ("s5b_passion_card2", round(q["passion_06"]["appearAt"] + 0.50, 2)),
+        ("s6a_decoded_early", round(s["S6"]["start"] + 1.20, 2)),
+        ("s6b_decoded", round(s["S6"]["start"] + 4.20, 2)),
+    ]
+
+
+PREFLIGHT_SHOTS = get_preflight_shots(load_cues())
 
 
 def find_fallback_browser():
@@ -88,9 +117,13 @@ def open_page(playwright):
     page.goto(HTML_PATH.as_uri(), wait_until="load")
     page.evaluate("() => document.fonts.ready")
     env = load_envelope()
+    cues = load_cues()
     page.evaluate("(env) => { window.VO_ENVELOPE = env; }", env)
-    # Preload background images cleanly across room scenes
-    for sample_t in (1.0, 12.0, 44.0):
+    if cues:
+        page.evaluate("(cues) => { window.CUES = cues; }", cues)
+    # Preload all 5 background images cleanly across all room scenes
+    sample_times = [1.0, 12.0, 35.0, 58.0, 80.0, 99.0]
+    for sample_t in sample_times:
         page.evaluate("(t) => window.renderFrame(t)", sample_t)
         page.evaluate(
             """() => Promise.all(
@@ -112,17 +145,21 @@ def open_page(playwright):
 
 def run_preflight():
     PREFLIGHT_DIR.mkdir(parents=True, exist_ok=True)
+    # Clean previous preflight PNGs so directory always matches current PREFLIGHT_SHOTS
+    for old_png in PREFLIGHT_DIR.glob("*.png"):
+        old_png.unlink()
+    shots = get_preflight_shots(load_cues())
     t0 = time.time()
     with sync_playwright() as p:
         browser, page = open_page(p)
-        for name, ts in PREFLIGHT_SHOTS:
+        for name, ts in shots:
             page.evaluate("(t) => window.renderFrame(t)", ts)
             out_png = PREFLIGHT_DIR / f"{name}_t{ts:05.2f}s.png"
             page.screenshot(path=str(out_png), type="png")
             print(f"PREFLIGHT saved: {out_png.name}")
         browser.close()
     dt = time.time() - t0
-    print(f"Preflight complete ({len(PREFLIGHT_SHOTS)} stills in {dt:.2f}s)")
+    print(f"Preflight complete ({len(shots)} stills in {dt:.2f}s)")
 
 
 def run_full(duration: float):
@@ -171,10 +208,12 @@ def run_full(duration: float):
 
 
 def main():
+    cues = load_cues()
+    default_dur = float(cues["total_duration"]) if cues and "total_duration" in cues else DEFAULT_DURATION
     ap = argparse.ArgumentParser(description="Deterministic 30fps Playwright + FFmpeg explainer renderer.")
     ap.add_argument("--preflight", action="store_true", help="Render 1920x1080 verification stills for every scene")
     ap.add_argument("--full", action="store_true", help="Render full 30fps video to out/video_silent.mp4")
-    ap.add_argument("--duration", type=float, default=DEFAULT_DURATION, help="Video duration in seconds")
+    ap.add_argument("--duration", type=float, default=default_dur, help="Video duration in seconds")
     args = ap.parse_args()
     if args.preflight:
         run_preflight()

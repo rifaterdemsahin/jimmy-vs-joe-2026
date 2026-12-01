@@ -26,31 +26,27 @@ VIDEO_SILENT = OUT_DIR / "video_silent.mp4"
 FINAL_MP4 = OUT_DIR / "final-explainer.mp4"
 
 SR = 48000
-DEFAULT_DURATION = 56.000
+DEFAULT_DURATION = 105.140
 
 # Scene-aligned UI/editorial SFX cues: (time_sec, kind, gain_scale, pitch_hz)
+# Soft "pop" at each quote-card appearAt, "swipe" at each scene change, "sub" at DECODED reveal
 SFX_EVENTS = [
-    (0.38,  "pop",   0.18, 520),
-    (1.50,  "whoosh",0.14, 420),
-    (3.35,  "click", 0.16, 760),
-    (7.88,  "pop",   0.17, 580),
-    (12.10, "swipe", 0.15, 480),
-    (14.20, "whoosh",0.15, 390),
-    (17.50, "pop",   0.16, 540),
-    (19.60, "whoosh",0.16, 360),
-    (20.10, "swipe", 0.13, 510),
-    (23.70, "swipe", 0.16, 460),
-    (26.35, "thud",  0.20, 115),
-    (28.35, "pop",   0.16, 500),
-    (30.15, "click", 0.16, 710),
-    (34.45, "pop",   0.16, 610),
-    (36.60, "whoosh",0.14, 430),
-    (40.25, "swipe", 0.15, 495),
-    (40.95, "thud",  0.19, 125),
-    (45.55, "whoosh",0.16, 340),
-    (48.55, "pop",   0.18, 640),
-    (49.65, "click", 0.18, 790),
-    (51.05, "sub",   0.26,  62),
+    (0.25,  "pop",   0.17, 540),   # S1 Hook title reveal
+    (0.85,  "click", 0.14, 720),   # S1 Subtitle pill
+    (9.65,  "swipe", 0.15, 480),   # S2 AI scene change
+    (15.77, "pop",   0.17, 560),   # ai_04 quote card appearAt
+    (23.73, "pop",   0.17, 590),   # ai_08 quote card appearAt
+    (30.53, "swipe", 0.15, 465),   # S3 Social Media scene change
+    (36.97, "pop",   0.17, 530),   # social_03 quote card appearAt
+    (48.37, "pop",   0.17, 575),   # social_05 quote card appearAt
+    (55.08, "swipe", 0.15, 450),   # S4 Addiction scene change
+    (60.55, "pop",   0.17, 515),   # addiction_05 quote card appearAt
+    (66.31, "pop",   0.17, 550),   # addiction_07 quote card appearAt
+    (77.25, "swipe", 0.15, 495),   # S5 Passion scene change
+    (81.31, "pop",   0.17, 585),   # passion_04 quote card appearAt
+    (91.11, "pop",   0.17, 615),   # passion_06 quote card appearAt
+    (97.05, "swipe", 0.16, 470),   # S6 Decoded scene change
+    (97.17, "sub",   0.26,  62),   # DECODED reveal sub-bass
 ]
 
 

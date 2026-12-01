@@ -1,0 +1,236 @@
+{
+  "vo_duration": 104.14,
+  "total_duration": 105.14,
+  "scenes": {
+    "S1": {
+      "start": 0.0,
+      "end": 9.65
+    },
+    "S2": {
+      "start": 9.65,
+      "end": 30.53
+    },
+    "S3": {
+      "start": 30.53,
+      "end": 55.08
+    },
+    "S4": {
+      "start": 55.08,
+      "end": 77.25
+    },
+    "S5": {
+      "start": 77.25,
+      "end": 97.05
+    },
+    "S6": {
+      "start": 97.05,
+      "end": 105.14
+    }
+  },
+  "quotes": {
+    "ai_04": {
+      "id": "ai_04",
+      "quote": "AI is basically a covers band, right? … The Beatles aren't worried about the Bootleg Beatles.",
+      "timestamp": "02:02:12",
+      "attribution": "— Jimmy Carr · 02:02:12",
+      "start": 15.92,
+      "end": 21.36,
+      "appearAt": 15.77,
+      "highlightWords": [
+        {
+          "word": "covers",
+          "at": 16.94
+        },
+        {
+          "word": "band",
+          "at": 17.18
+        },
+        {
+          "word": "Bootleg",
+          "at": 20.56
+        },
+        {
+          "word": "Beatles",
+          "at": 20.94
+        }
+      ]
+    },
+    "ai_08": {
+      "id": "ai_08",
+      "quote": "I don't mind AI for admin kind of stuff, but … don't outsource any skill you're not comfortable losing.",
+      "timestamp": "02:22:56",
+      "attribution": "— Jimmy Carr · 02:22:56",
+      "start": 23.88,
+      "end": 29.26,
+      "appearAt": 23.73,
+      "highlightWords": [
+        {
+          "word": "outsource",
+          "at": 26.92
+        },
+        {
+          "word": "any",
+          "at": 27.32
+        },
+        {
+          "word": "skill",
+          "at": 27.58
+        },
+        {
+          "word": "losing",
+          "at": 28.74
+        }
+      ]
+    },
+    "social_03": {
+      "id": "social_03",
+      "quote": "The phone now is religion, right? And the church used to ask for one hour a week. The phone is asking for four or five hours a day.",
+      "timestamp": "01:20:42",
+      "attribution": "— Jimmy Carr · 01:20:42",
+      "start": 37.12,
+      "end": 45.7,
+      "appearAt": 36.97,
+      "highlightWords": [
+        {
+          "word": "religion",
+          "at": 37.86
+        },
+        {
+          "word": "four",
+          "at": 44.26
+        },
+        {
+          "word": "five",
+          "at": 44.6
+        },
+        {
+          "word": "hours",
+          "at": 44.98
+        }
+      ]
+    },
+    "social_05": {
+      "id": "social_05",
+      "quote": "Being famous on Instagram is like being rich in Monopoly, right? You want the real thing.",
+      "timestamp": "01:21:23",
+      "attribution": "— Jimmy Carr · 01:21:23",
+      "start": 48.52,
+      "end": 54.1,
+      "appearAt": 48.37,
+      "highlightWords": [
+        {
+          "word": "famous",
+          "at": 48.7
+        },
+        {
+          "word": "Monopoly",
+          "at": 51.0
+        },
+        {
+          "word": "real",
+          "at": 53.48
+        },
+        {
+          "word": "thing",
+          "at": 53.72
+        }
+      ]
+    },
+    "addiction_05": {
+      "id": "addiction_05",
+      "quote": "Alcohol is borrowing happiness from tomorrow.",
+      "timestamp": "01:15:36",
+      "attribution": "— Jimmy Carr · 01:15:36",
+      "start": 60.7,
+      "end": 63.38,
+      "appearAt": 60.55,
+      "highlightWords": [
+        {
+          "word": "borrowing",
+          "at": 61.72
+        },
+        {
+          "word": "happiness",
+          "at": 62.1
+        },
+        {
+          "word": "tomorrow",
+          "at": 62.9
+        }
+      ]
+    },
+    "addiction_07": {
+      "id": "addiction_07",
+      "quote": "Boredom is unappreciated serenity. … Boredom is a problem now, massively overstimulated. And the answers you're looking for are in the silence you're avoiding.",
+      "timestamp": "02:39:34",
+      "attribution": "— Jimmy Carr · 02:39:34",
+      "start": 66.46,
+      "end": 76.28,
+      "appearAt": 66.31,
+      "highlightWords": [
+        {
+          "word": "unappreciated",
+          "at": 67.22
+        },
+        {
+          "word": "serenity",
+          "at": 68.18
+        },
+        {
+          "word": "silence",
+          "at": 75.24
+        },
+        {
+          "word": "avoiding",
+          "at": 75.88
+        }
+      ]
+    },
+    "passion_04": {
+      "id": "passion_04",
+      "quote": "The opposite of being a spectator is not being a professional. The opposite of being a spectator is being a participant.",
+      "timestamp": "00:51:05",
+      "attribution": "— Jimmy Carr · 00:51:05",
+      "start": 81.46,
+      "end": 88.52,
+      "appearAt": 81.31,
+      "highlightWords": [
+        {
+          "word": "spectator",
+          "at": 82.68
+        },
+        {
+          "word": "participant",
+          "at": 87.9
+        }
+      ]
+    },
+    "passion_06": {
+      "id": "passion_06",
+      "quote": "We don't stop playing because we grow old. We grow old because we stop playing.",
+      "timestamp": "01:07:34",
+      "attribution": "— Jimmy Carr · 01:07:34",
+      "start": 91.26,
+      "end": 96.24,
+      "appearAt": 91.11,
+      "highlightWords": [
+        {
+          "word": "grow",
+          "at": 92.72
+        },
+        {
+          "word": "old",
+          "at": 92.96
+        },
+        {
+          "word": "stop",
+          "at": 95.52
+        },
+        {
+          "word": "playing",
+          "at": 95.78
+        }
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Costco Business Model — 30fps SVG Explainer Engine</title>
+<title>Jimmy Carr on AI, Social Media, Addiction &amp; Passion — 30fps SVG Explainer Engine</title>
 <style>
   @font-face {
     font-family: "Montserrat";
@@ -57,13 +57,6 @@
       <stop offset="100%" stop-color="#111316"/>
     </radialGradient>
 
-    <!-- Soft sky-blue map ocean radial vignette  -->
-    <radialGradient id="oceanVignette" cx="50%" cy="48%" r="68%">
-      <stop offset="0%" stop-color="#CBE6F4"/>
-      <stop offset="68%" stop-color="#B1D9EE"/>
-      <stop offset="100%" stop-color="#96C8E3"/>
-    </radialGradient>
-
     <!-- Subtle warm studio light overlay -->
     <radialGradient id="warmOverlay" cx="50%" cy="40%" r="70%">
       <stop offset="0%" stop-color="#FFF7DC" stop-opacity="0.35"/>
@@ -80,11 +73,11 @@
 </svg>
 
 <script src="puppet.js"></script>
-<script src="mapdata.js"></script>
 <script src="scenes.js"></script>
 <script>
   // Initial safe render on load
   window.VO_ENVELOPE = window.VO_ENVELOPE || { fps: 30, rms: [] };
+  window.CUES = window.CUES || null;
   window.renderFrame(0);
 </script>
 </body>
