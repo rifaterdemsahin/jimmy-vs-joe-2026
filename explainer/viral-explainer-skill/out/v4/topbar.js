@@ -6,6 +6,7 @@
     { key: "broll",    label: "B-roll",    href: "broll.html" },
     { key: "player",   label: "Player",    href: "review.html" },
     { key: "feedback", label: "Feedback",  href: "feedback.html" },
+    { key: "recs",     label: "v7 Recs",   href: "recommendations.html" },
     { key: "comment",  label: "Comment",   href: "review.html#notes" },
     { key: "stages",   label: "Stages",    href: "stages.html" },
     { key: "pipeline", label: "Pipeline",  href: "pipeline.html" },

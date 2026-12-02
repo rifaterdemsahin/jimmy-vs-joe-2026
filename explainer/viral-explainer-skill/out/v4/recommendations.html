@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v7 Recommendations & Launch Kit · Jimmy Carr × Build &amp; Fix AI (v5)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070b14;--panel:#0e1626;--panel2:#121c30;--border:rgba(11,181,164,.25);--teal:#0bb5a4;--orange:#e5470e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;padding-bottom:72px}
+  main{max-width:1160px;margin:28px auto;padding:0 24px;display:flex;flex-direction:column;gap:24px}
+  .hero{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:28px 32px}
+  .hero h1{font:800 32px/1.15 Outfit,sans-serif;margin-bottom:8px}
+  .hero p{color:var(--muted);font-size:15px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px 28px;display:flex;flex-direction:column;gap:14px}
+  .card h2{font:800 22px Outfit,sans-serif}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat .k{font:600 12px 'JetBrains Mono',monospace;color:var(--teal);letter-spacing:.08em}
+  .stat .v{font:800 22px Outfit,sans-serif;margin-top:6px}
+  .stat .d{font-size:13px;color:var(--muted);margin-top:4px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font:600 12px 'JetBrains Mono',monospace;color:var(--teal);letter-spacing:.06em}
+  .badge{display:inline-block;font:600 11px 'JetBrains Mono',monospace;padding:3px 9px;border-radius:999px;border:1px solid var(--border);color:var(--teal);background:rgba(11,181,164,.12)}
+  .badge.org{color:var(--orange);border-color:rgba(229,71,14,.45);background:rgba(229,71,14,.12)}
+  pre{background:#050811;border:1px solid var(--line);border-radius:10px;padding:14px;font:500 13px/1.5 'JetBrains Mono',monospace;overflow:auto;color:#cfe4ee}
+  .bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .bitem{background:var(--panel2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .bitem img,.bitem video{width:100%;height:190px;object-fit:cover;display:block;background:#000}
+  .bitem .meta{padding:12px 14px;font-size:13px}
+  .bitem .meta b{display:block;font:700 15px Outfit,sans-serif;margin-bottom:4px}
+  .bitem .meta span{color:var(--muted);font:500 12px 'JetBrains Mono',monospace}
+</style>
+</head>
+<body>
+<div id="top-nav"></div>
+<main>
+
+<section class="hero">
+  <h1>v7 Recommendations &amp; Pre-Release Launch Kit</h1>
+  <p>Structured feedback from Google AI Studio on <code>v6</code>. Select the edits you want for <code>v7</code>, copy them as Markdown, or push them straight into the Review Tool.</p>
+</section>
+
+<section class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <h2>1. Script &amp; Edit Notes for v7</h2>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="copyRecsBtn" style="background:var(--teal);color:#070b14;border:0;border-radius:9px;padding:8px 14px;font:700 12px 'JetBrains Mono',monospace;cursor:pointer">📋 Copy Selected for v7</button>
+      <button id="pushReviewBtn" style="background:rgba(11,181,164,.14);color:var(--teal);border:1px solid var(--teal);border-radius:9px;padding:8px 14px;font:700 12px 'JetBrains Mono',monospace;cursor:pointer">📥 Send to Review Tool</button>
+      <span id="recsStatus" style="font:600 12px 'JetBrains Mono',monospace;color:var(--teal);align-self:center"></span>
+    </div>
+  </div>
+  <div id="recsList" style="display:flex;flex-direction:column;gap:12px"></div>
+</section>
+
+<section class="card">
+  <h2>2. Pre-Release YouTube Titles</h2>
+  <div class="grid">
+    <div class="stat">
+      <div class="k">MATCHES YOUR STYLE</div>
+      <div id="titlesStyle" style="margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:14px"></div>
+    </div>
+    <div class="stat">
+      <div class="k">MOST ENGAGING</div>
+      <div id="titlesEng" style="margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:14px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>3. Thumbnail Concepts</h2>
+  <div class="grid">
+    <div class="stat">
+      <div class="k">CONCEPT 1 · SPLIT-SCREEN COMPARISON</div>
+      <div class="v" style="font-size:18px;margin-top:8px">35 HRS/WK vs BUILD AI</div>
+      <p style="font-size:13px;color:var(--muted);margin-top:8px">Two-panel dark editorial composition: glowing smartphone with red notification badges ("35 HRS/WK") on the left vs dark-mode AI agent terminal &amp; node diagram ("BUILD AI") on the right, bridged at top by a mint teal "4 NEW RULES" pill badge.</p>
+    </div>
+    <div class="stat">
+      <div class="k">CONCEPT 2 · TITLE SUBTITLE</div>
+      <div class="v" style="font-size:18px;margin-top:8px">2027 AI SKILLS GAP · SCROLLING VS. PILOTING</div>
+      <p style="font-size:13px;color:var(--muted);margin-top:8px">Dark minimalist poster with mint teal "JIMMY CARR ON AI" pill badge above bold stacked typography ("2027 AI SKILLS GAP" + "SCROLLING VS. PILOTING"), anchored by a tilted smartphone transforming into a glowing mint-teal AI control node.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <h2>4. Launch Pinned Comment</h2>
+    <button id="copyPinBtn" style="background:var(--teal);color:#070b14;border:0;border-radius:9px;padding:8px 14px;font:700 12px 'JetBrains Mono',monospace;cursor:pointer">📋 Copy Pinned Comment</button>
+  </div>
+  <textarea id="pinnedComment" rows="12" style="width:100%;background:#050811;color:#cfe4ee;border:1px solid var(--border);border-radius:12px;padding:14px;font:500 13px/1.55 Inter,sans-serif">The 2027 bar is rising fast—are you spending more hours scrolling feeds or piloting AI agents right now?
+
+Quick recap of the 4 rules from this breakdown:
+1. Protect your core architecture — Don't let AI turn your engineering into cookie-cutter output.
+2. Reclaim your attention — Audit the 35 hrs/wk going to feeds vs. deep work.
+3. Replace noise with quiet focus — Treat endless scrolling like any other distraction.
+4. Build bots from your own world — Automate one real workflow this week.
+
+Want to level up your hands-on agent skills? Join our Delivery Pilot community on Skool (including our free Anthropic Claude AI Certification &amp; starter lab): https://www.skool.com/delivery-pilot-8938
+
+Drop the #1 workflow you want to automate this month below 👇</textarea>
+</section>
+
+<script>
+const RECS = [
+  { id: "r1", scene: "s02", t: 35.0, cat: "timing", prio: "must", title: "Compress S02 intro to < 4s", text: "Compress S02 to under 4 seconds: keep one punchy line ('I'm Rifat—I build and fix AI systems at enterprise scale') and jump straight into the 2022-2027 timeline (S03) inside the first 25 seconds." },
+  { id: "r2", scene: "all", t: null, noTc: true, cat: "timing", prio: "should", title: "Tighten dual-design transitions to 0.4s-0.6s", text: "Tighten 1.1s graphic wipe transitions between podcast clips and chart-paper scenes to 0.4s-0.6s with a subtle whoosh/click riser so rhythm stays brisk." },
+  { id: "r3", scene: "all", t: null, noTc: true, cat: "voice", prio: "must", title: "Verify music ducking (-inf dB) & podcast -16..-18 LUFS", text: "Verify music bed is muted (-inf dB) during all 5 podcast clips and podcast clip dialogue sits at -16 to -18 LUFS to match ElevenLabs George without volume jumps." },
+  { id: "r4", scene: "s01", t: 17.8, cat: "visual", prio: "should", title: "Highlight 3-5 bolded words per S01 pain comment", text: "In S01, highlight 3-5 key words per YouTube comment screenshot in yellow or mint teal so viewers catch the sentiment in under a second." },
+  { id: "r5", scene: "s03", t: 55.0, cat: "visual", prio: "nice", title: "Keep 2022-2027 progression anchored on one horizontal timeline", text: "Keep ChatGPT (2022) -> Claude (2023) -> Agents (2025) -> Grokbot (2026) -> 2027 anchored on a single horizontal timeline." },
+  { id: "r6", scene: "s07", t: 165.0, cat: "script", prio: "should", title: "Frame mid-roll Skool mention as focus tool; keep direct link at end", text: "Frame Rule 2 Skool mention as a practical tool to reclaim focus ('Use our free Claude certification lab on Skool to replace passive scrolling with real builds'), saving the direct link callout for the final 20s." }
+];
+
+const listEl = document.getElementById("recsList");
+listEl.innerHTML = RECS.map((r, i) => `
+  <div style="background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <input type="checkbox" class="rec-chk" data-idx="${{i}}" checked style="width:16px;height:16px;accent-color:var(--teal);cursor:pointer">
+      <b style="font:700 15px Outfit,sans-serif">${{r.title}}</b>
+      <span class="badge">${{r.noTc ? "GLOBAL" : r.scene.toUpperCase()}}</span>
+      <span class="badge org">${{r.prio.toUpperCase()}}</span>
+    </div>
+    <textarea class="rec-txt" data-idx="${{i}}" rows="2" style="width:100%;background:#050811;color:#cfe4ee;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px">${{r.text}}</textarea>
+  </div>
+`).join("");
+
+function getSelectedRecs() {{
+  return Array.from(document.querySelectorAll(".rec-chk"))
+    .filter(c => c.checked)
+    .map(c => {{
+      const i = +c.dataset.idx;
+      const txt = document.querySelector(`.rec-txt[data-idx="${{i}}"]`).value.trim();
+      return {{ ...RECS[i], text: txt }};
+    }});
+}}
+
+document.getElementById("copyRecsBtn").onclick = async () => {{
+  const sel = getSelectedRecs();
+  if (!sel.length) return;
+  const md = ["## v7 Actionable Recommendations (from AI Studio)", ""].concat(
+    sel.map((r, idx) => `${{idx + 1}}. **[${{r.noTc ? "GENERAL" : r.scene.toUpperCase()}}] · ${{r.cat}} · ${{r.prio.toUpperCase()}}**: ${{r.text}}`)
+  ).join("\n");
+  await navigator.clipboard.writeText(md);
+  document.getElementById("recsStatus").textContent = `✓ Copied ${{sel.length}} notes!`;
+  setTimeout(() => document.getElementById("recsStatus").textContent = "", 2500);
+}};
+
+document.getElementById("pushReviewBtn").onclick = () => {{
+  const sel = getSelectedRecs();
+  const key = "aiEconomyReview:v6";
+  const existing = JSON.parse(localStorage.getItem(key) || "[]");
+  sel.forEach((r, idx) => {{
+    const id = "rec_" + r.id;
+    if (!existing.some(x => x.id === id)) {{
+      existing.push({{ id, noTc: !!r.noTc, t: r.t, scene: r.scene, sceneLabel: r.title, cat: r.cat, prio: r.prio, text: r.text, created: new Date().toISOString() }});
+    }}
+  }});
+  localStorage.setItem(key, JSON.stringify(existing));
+  document.getElementById("recsStatus").textContent = `✓ Added ${{sel.length}} notes to v6 Review Tool!`;
+  setTimeout(() => document.getElementById("recsStatus").textContent = "", 3000);
+}};
+
+function renderTitles(targetId, arr) {{
+  document.getElementById(targetId).innerHTML = arr.map(t => `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;background:#050811;padding:8px 10px;border-radius:8px;border:1px solid var(--line)">
+      <span>${{t}}</span>
+      <button onclick="navigator.clipboard.writeText('${{t.replace(/'/g, "\\'")}}');this.textContent='✓';setTimeout(()=>this.textContent='📋',1400)" style="background:none;border:1px solid var(--line);color:var(--teal);border-radius:6px;padding:3px 7px;cursor:pointer">📋</button>
+    </div>
+  `).join("");
+}}
+renderTitles("titlesStyle", [
+  "Jimmy Carr on AI: 4 Survival Rules for 2027",
+  "Why 2027 Will Expose Passive Coders: Jimmy Carr's 4 Rules",
+  "The Attention Trap: What Jimmy Carr Got Right About AI"
+]);
+renderTitles("titlesEng", [
+  "Stop Scrolling, Start Piloting: The 2027 AI Skills Gap",
+  "35 Hours Scrolling vs. 1 Hour Building (2027 AI Warning)",
+  "Jimmy Carr's Warning About AI & Addiction (4 Rules for Builders)"
+]);
+
+document.getElementById("copyPinBtn").onclick = async () => {{
+  await navigator.clipboard.writeText(document.getElementById("pinnedComment").value);
+  const b = document.getElementById("copyPinBtn");
+  b.textContent = "✓ Copied!";
+  setTimeout(() => b.textContent = "📋 Copy Pinned Comment", 2000);
+}};
+</script>
+
+</main>
+<script src="topbar.js"></script>
+<script>HFTopbar.mount("recs");</script>
+</body>
+</html>
