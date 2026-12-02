@@ -1,0 +1,16 @@
+# Preflight Visual QA Notes (Phase 7)
+
+All 12 preflight stills rendered by `python3 viral-explainer-skill/src/render.py --preflight` at 1920x1080 and visually inspected against the SKILL.md and Phase 7 checklist:
+
+- `s1a_hook_t00.70s.png` — PASS: Two generic puppets seated behind foreground SVG podcast desk with mics; no detached sleeves or lollipop necks; character-free `bg_studio.png`; hook title card and bottom-left `SOURCE: JRE #2571 (YouTube, 28 Oct 2026)` pill crisp and legible.
+- `s1b_title_t03.50s.png` — PASS: Full hook title + `AI · Social Media · Addiction · Passion` subtitle pill revealed cleanly; Guest arm gesture behind desk; `SOURCE` pill present; zero background people/text/logos.
+- `s2a_ai_card1_t16.27s.png` — PASS: `bg_ai_lab.png` clean; Guest puppet in navy suit (`brownShort` hair, snug collar neck) gesturing cleanly; `ai_04` verbatim quote fits inside card in 4 lines with generous margins and `— Jimmy Carr · 02:02:12` attribution.
+- `s2b_ai_card2_t24.23s.png` — PASS: `ai_08` verbatim quote fits inside parchment card in 4 lines with teal `#2A92A8` accent and `— Jimmy Carr · 02:22:56` attribution; VO-driven mouth open while reading quote; zero clipping.
+- `s3a_social_card1_t37.47s.png` — PASS: `bg_phone_room.png` has blank notification bubbles with zero text; Guest holds hand-locked phone prop cleanly without clipping; `social_03` verbatim quote fits in 4 lines with generous right margin and `— Jimmy Carr · 01:20:42`; `2 LIKES` counter matches 2 filled red hearts 1:1.
+- `s3b_social_card2_t48.87s.png` — PASS: `social_05` verbatim quote in 3 lines with `— Jimmy Carr · 01:21:23` attribution and active `#FFD43B` yellow highlight sweep on `"famous"`; `6 LIKES` counter matches 6 filled red hearts 1:1.
+- `s4a_addiction_card1_t61.05s.png` — PASS: `bg_late_night.png` rainy bar has unlabelled bottles and zero people/text; `addiction_05` verbatim quote in 2 lines with orange `#E67E22` accent and `— Jimmy Carr · 01:15:36`; non-additive `TRIGGER -> CHEAP HIT -> REPEAT` chain uses dotted grey arrows.
+- `s4b_addiction_card2_t66.81s.png` — PASS: `addiction_07` verbatim quote fits cleanly in 4 lines with `— Jimmy Carr · 02:39:34` attribution; puppet mouth synced to quote narration; zero arm or prop overlap.
+- `s5a_passion_card1_t81.81s.png` — PASS: `bg_comedy_stage.png` empty stage with brick wall and spotlight; Guest puppet stands cleanly beside foreground mic stand with zero hand-to-stand clipping; `passion_04` verbatim quote in 4 lines with green `#27A563` accent and `— Jimmy Carr · 00:51:05`.
+- `s5b_passion_card2_t91.61s.png` — PASS: `passion_06` verbatim quote in 4 lines with `— Jimmy Carr · 01:07:34` attribution; expressive left/right arm gesture clear of left edge and clear of mic stand.
+- `s6a_decoded_early_t98.25s.png` — PASS: Dark `#262930 -> #111316` vignette with white-bordered yellow `DECODED:` pill, first thesis line revealed on cue, and mandatory bottom fan disclaimer legible.
+- `s6b_decoded_t101.25s.png` — PASS: Full 4-line thesis (`DON'T OUTSOURCE YOUR ATTENTION. STOP SCROLLING AND START PLAYING.`) centered cleanly above mandatory fan disclaimer footer (`Unofficial fan explainer. Quotes: Jimmy Carr on The Joe Rogan Experience #2571. Watch the full episode on YouTube.`).

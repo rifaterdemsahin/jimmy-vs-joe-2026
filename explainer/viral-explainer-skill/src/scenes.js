@@ -261,30 +261,42 @@
   // attribution "— Jimmy Carr · HH:MM:SS" in Inter 600 ~30px,
   // yellow #FFD43B highlighter sweep timed to highlightWords[{word, at}].
   // =========================================================================
-  function estimateWordWidth(word, fontSize) {
+  const measureCanvas = document.createElement("canvas");
+  const measureCtx = measureCanvas.getContext("2d");
+
+  function measureWordPx(word, fontSize) {
+    if (measureCtx) {
+      measureCtx.font = `800 ${fontSize}px Montserrat, sans-serif`;
+      const m = measureCtx.measureText(word);
+      if (m && m.width > 0) return m.width;
+    }
     let units = 0;
     for (const ch of word) {
-      if ("ilI1.,':;!|".includes(ch)) units += 0.34;
-      else if ("mwMW%".includes(ch)) units += 0.88;
-      else if (ch >= "A" && ch <= "Z") units += 0.69;
-      else units += 0.58;
+      if ("ilI1.,':;!|".includes(ch)) units += 0.36;
+      else if ("mwMW%".includes(ch)) units += 0.94;
+      else if (ch >= "A" && ch <= "Z") units += 0.75;
+      else units += 0.64;
     }
     return units * fontSize;
   }
 
   function layoutQuoteLines(text, maxLinePx) {
     const words = text.split(/\s+/).filter(Boolean);
-    const candidateSizes = [60, 56, 52, 48, 44, 41];
+    const candidateSizes = [58, 54, 50, 46, 42, 39];
 
     for (const fs of candidateSizes) {
-      const spaceW = fs * 0.31;
+      let spaceW = fs * 0.34;
+      if (measureCtx) {
+        measureCtx.font = `800 ${fs}px Montserrat, sans-serif`;
+        spaceW = measureCtx.measureText(" ").width || spaceW;
+      }
       const lines = [];
       let cur = [];
       let curW = 0;
       for (const w of words) {
-        const ww = estimateWordWidth(w, fs);
+        const ww = measureWordPx(w, fs);
         const nextW = cur.length === 0 ? ww : curW + spaceW + ww;
-        if (cur.length > 0 && nextW > maxLinePx) {
+        if (cur.length > 0 && nextW > (maxLinePx - 24)) {
           lines.push(cur);
           cur = [{ word: w, width: ww }];
           curW = ww;
@@ -299,14 +311,14 @@
       }
     }
 
-    // Guaranteed <=4-line fallback at 39px
-    const fs = 39;
-    const spaceW = fs * 0.30;
+    // Guaranteed <=4-line fallback at 37px
+    const fs = 37;
+    const spaceW = fs * 0.33;
     const lines = [];
     let cur = [];
     let curW = 0;
     for (const w of words) {
-      const ww = estimateWordWidth(w, fs);
+      const ww = measureWordPx(w, fs);
       const nextW = cur.length === 0 ? ww : curW + spaceW + ww;
       if (cur.length > 0 && nextW > maxLinePx && lines.length < 3) {
         lines.push(cur);
@@ -487,7 +499,7 @@
           x: 1310,
           y: 645,
           scale: 1.04,
-          hair: "darkBun",
+          hair: "brownShort",
           outfit: "navySuit",
           mouth: "smile",
           talkOpen: 0,
@@ -608,7 +620,7 @@
           x: 340,
           y: 620,
           scale: 1.06,
-          hair: "darkBun",
+          hair: "brownShort",
           outfit: "navySuit",
           mouth: speakingQuote ? "talking" : "smile",
           talkOpen: vo * 0.9,
@@ -730,7 +742,7 @@
           x: 355,
           y: 620,
           scale: 1.05,
-          hair: "darkBun",
+          hair: "brownShort",
           outfit: "navySuit",
           mouth: speakingQuote ? "talking" : "smile",
           talkOpen: vo * 0.9,
@@ -848,7 +860,7 @@
           x: 345,
           y: 620,
           scale: 1.05,
-          hair: "darkBun",
+          hair: "brownShort",
           outfit: "navySuit",
           eyeStyle: speakingQuote ? "normal" : "skeptical",
           mouth: speakingQuote ? "talking" : "smile",
@@ -952,10 +964,10 @@
 
     const g1 = easeInOutCubic(invLerp(q1.appearAt - 0.2, q1.appearAt + 0.6, t));
     const g2 = easeInOutCubic(invLerp(q2.appearAt - 0.2, q2.appearAt + 0.6, t));
-    const armRUpper = lerp(-20, -72, g1) + g2 * 16 + Math.sin(lt * 2.5) * 3.5;
-    const armRElbow = lerp(14, -54, g1) - g2 * 18;
-    const armLUpper = lerp(18, 52, g2) + Math.sin(lt * 2.2 + 1) * 3.0;
-    const armLElbow = lerp(-12, -46, g2);
+    const armRUpper = lerp(-12, -32, g1) + g2 * 12 + Math.sin(lt * 2.5) * 2.5;
+    const armRElbow = lerp(10, -28, g1) - g2 * 10;
+    const armLUpper = lerp(20, 62, g2) + Math.sin(lt * 2.2 + 1) * 3.0;
+    const armLElbow = lerp(-12, 58, g2);
 
     const q1Exit = q2.appearAt - 0.08;
 
@@ -968,10 +980,10 @@
       <!-- Guest Puppet on Comedy Stage with Foreground Stage Mic Stand -->
       <g transform="translate(360, 590) scale(${fgScale.toFixed(4)}) translate(-360, -590)">
         ${renderPuppet({
-          x: 335,
+          x: 315,
           y: 610,
           scale: 1.05,
-          hair: "darkBun",
+          hair: "brownShort",
           outfit: "navySuit",
           mouth: speakingQuote ? "talking" : "happyOpen",
           talkOpen: vo * 0.9,
@@ -989,7 +1001,7 @@
         })}
 
         <!-- Foreground Stage Mic Stand cleanly beside Guest Puppet -->
-        <g transform="translate(520, 945)">
+        <g transform="translate(595, 945)">
           <ellipse cx="0" cy="0" rx="54" ry="13" fill="#2A2E35" stroke="${INK}" stroke-width="5.5"/>
           <rect x="-6" y="-365" width="12" height="365" fill="#475569" stroke="${INK}" stroke-width="5"/>
           <g transform="translate(-8, -372) rotate(-24)">
