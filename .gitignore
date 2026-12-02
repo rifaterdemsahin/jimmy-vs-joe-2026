@@ -13,3 +13,8 @@ explainer/viral-explainer-skill/out/v2/assets/*.wav
 explainer/viral-explainer-skill/out/v2/assets/media/*.mp4
 explainer/viral-explainer-skill/out/v2/final-explainer-v2.mp4
 explainer/viral-explainer-skill/out/v2/.hyperframes/
+explainer/viral-explainer-skill/out/v3/qa/v3_*.png
+explainer/viral-explainer-skill/out/v3/assets/*.wav
+explainer/viral-explainer-skill/out/v3/assets/media/*.mp4
+explainer/viral-explainer-skill/out/v3/final-explainer-v3.mp4
+explainer/viral-explainer-skill/out/v3/.hyperframes/
