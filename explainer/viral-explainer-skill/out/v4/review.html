@@ -63,6 +63,16 @@
   .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--teal);color:#070b14;font:600 13px 'JetBrains Mono',monospace;padding:10px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}
   .toast.show{opacity:1}
   .c-visual{border-left-color:#0bb5a4}.c-voice{border-left-color:#7aa2ff}.c-script{border-left-color:#f2c14e}.c-timing{border-left-color:#e5470e}.c-fact{border-left-color:#ff7ab6}.c-other{border-left-color:#8fa3b0}
+  .vid-wrap{position:relative;width:100%;display:flex;justify-content:center;background:#000;border-radius:12px;box-shadow:0 0 0 1px var(--border);overflow:hidden}
+  .vid-wrap video{width:100%;max-height:calc(100vh - 320px);border-radius:0;box-shadow:none}
+  #rectOverlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+  #rectOverlay.active{pointer-events:auto;cursor:crosshair}
+  .shuttle{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-left:auto}
+  .shuttle .btn{padding:4px 10px;font-size:12px}
+  .btn.on{background:rgba(11,181,164,.22);border-color:var(--teal);color:var(--teal)}
+  .rect-pill{font:600 11px 'JetBrains Mono',monospace;color:var(--teal);background:rgba(11,181,164,.12);border:1px solid var(--border);border-radius:6px;padding:3px 8px;display:inline-flex;align-items:center;gap:6px}
+  .global-lbl{display:inline-flex;align-items:center;gap:5px;font:600 11px 'JetBrains Mono',monospace;color:var(--muted);cursor:pointer;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel2)}
+  .global-lbl input{accent-color:var(--teal)}
   @media (max-width:980px){main{grid-template-columns:1fr;overflow:auto}aside{border-left:none;border-top:1px solid var(--border);min-height:60vh}body{overflow:auto;height:auto}}
 </style>
 </head>
@@ -73,17 +83,33 @@
 
 <main>
   <section class="left">
-    <video id="vid" src="final-explainer-v5.mp4" controls preload="metadata" playsinline></video>
+    <div class="vid-wrap">
+      <video id="vid" src="final-explainer-v6.mp4" controls preload="metadata" playsinline></video>
+      <canvas id="rectOverlay"></canvas>
+    </div>
     <div class="tl" id="tl" title="Click to seek · dots are your notes"></div>
-    <div class="now"><span class="tc" id="nowTc">00:00.0</span><span class="scene-name" id="nowScene"></span></div>
+    <div class="now">
+      <span class="tc" id="nowTc">00:00.0</span>
+      <span class="scene-name" id="nowScene"></span>
+      <div class="shuttle">
+        <button class="btn" id="stepMinus" title="Decrease step (-)">−</button>
+        <button class="btn" id="jBtn" title="Back (J)">J ◀</button>
+        <button class="btn" id="kBtn" title="Play/Pause (K)">K ⏯</button>
+        <button class="btn" id="lBtn" title="Forward (L)">L ▶</button>
+        <button class="btn" id="stepPlus" title="Increase step (+)">+</button>
+        <span class="rect-pill" id="stepVal">step 2s</span>
+        <button class="btn" id="rectBtn" title="Rectangle Select (R)">📐 Rect</button>
+      </div>
+    </div>
     <div class="vo-line" id="nowLine"></div>
-    <div class="keys"><b>N</b> new note at playhead · <b>Space</b> play/pause (outside text box) · <b>←/→</b> ±2 s · <b>,/.</b> ±1 frame · <b>Ctrl/⌘+Enter</b> save note</div>
+    <div class="keys"><b>N</b> new note · <b>R</b> rect select · <b>J/K/L</b> back/play/fwd · <b>−/+</b> step size · <b>Space</b> play/pause · <b>,/.</b> ±1 frame · <b>Ctrl/⌘+Enter</b> save</div>
   </section>
 
   <aside>
     <div class="form">
       <div class="form-top">
         <span class="stamp" id="formTc" title="Click to re-stamp at the current playhead">00:00.0</span>
+        <label class="global-lbl" title="Non-timecode-dependent global note"><input type="checkbox" id="globalToggle"> 📌 Global</label>
         <select id="cat">
           <option value="visual">🎨 Visual</option>
           <option value="voice">🎙️ Voice</option>
@@ -98,13 +124,14 @@
           <option value="nice">Nice to have</option>
         </select>
       </div>
+      <div id="rectPreview" class="rect-pill" hidden></div>
       <textarea id="txt" placeholder="What should change here? (the video pauses while you type)"></textarea>
       <div class="row">
         <button class="btn primary" id="saveBtn">＋ Add note</button>
         <button class="btn" id="cancelBtn" hidden>Cancel edit</button>
       </div>
     </div>
-    <div class="list-head"><span id="count">0 NOTES</span><span>sorted by time</span></div>
+    <div class="list-head"><span id="count">0 NOTES</span><span>global + sorted by time</span></div>
     <div class="list" id="list"></div>
     <div class="foot">
       <button class="btn primary" id="copyBtn">📋 Copy for Claude</button>
@@ -118,22 +145,104 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const VERSION = "draft-v7";
+const VERSION = "draft-v8";
 const FPS = 30;
 const KEY = "aiEconomyReview:" + VERSION;
 const $ = id => document.getElementById(id);
-const vid = $("vid"), tl = $("tl");
-let scenes = [], lines = {}, total = 341.6;
+const vid = $("vid"), tl = $("tl"), overlay = $("rectOverlay"), ctx = overlay.getContext("2d");
+let scenes = [], lines = {}, total = 350.03;
 let notes = JSON.parse(localStorage.getItem(KEY) || "[]");
 let editingId = null, stampT = 0;
+let rectMode = false, currentRect = null, dragStart = null;
+const STEPS = [0.5, 1, 2, 5, 10];
+let stepIdx = 2; // 2s default
 
-const fmt = t => { t = Math.max(0, t); const m = Math.floor(t / 60), s = t - m * 60; return String(m).padStart(2, "0") + ":" + s.toFixed(1).padStart(4, "0"); };
+const fmt = t => { if (t === null || t === undefined) return "GLOBAL"; t = Math.max(0, t); const m = Math.floor(t / 60), s = t - m * 60; return String(m).padStart(2, "0") + ":" + s.toFixed(1).padStart(4, "0"); };
 const sceneAt = t => { let s = scenes[0]; for (const x of scenes) if (t >= x.start) s = x; return s || {id: "?", label: "", start: 0}; };
 const save = () => localStorage.setItem(KEY, JSON.stringify(notes));
 const toast = m => { const el = $("toast"); el.textContent = m; el.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("show"), 1600); };
 const esc = s => s.replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const catIcon = {visual: "🎨", voice: "🎙️", script: "✍️", timing: "⏱️", fact: "🔎", other: "💬"};
 const prioLabel = {must: "MUST", should: "SHOULD", nice: "NICE"};
+
+function syncOverlaySize() {
+  const r = overlay.getBoundingClientRect();
+  if (r.width && r.height) { overlay.width = Math.round(r.width); overlay.height = Math.round(r.height); }
+  drawRect(currentRect);
+}
+window.addEventListener("resize", syncOverlaySize);
+vid.addEventListener("loadedmetadata", syncOverlaySize);
+
+function drawRect(rect) {
+  ctx.clearRect(0, 0, overlay.width, overlay.height);
+  if (!rect) return;
+  const [rx, ry, rw, rh] = rect;
+  const sx = overlay.width / 1920, sy = overlay.height / 1080;
+  ctx.save();
+  ctx.strokeStyle = "#0bb5a4"; ctx.lineWidth = 3;
+  ctx.fillStyle = "rgba(11,181,164,0.16)";
+  ctx.fillRect(rx * sx, ry * sy, rw * sx, rh * sy);
+  ctx.strokeRect(rx * sx, ry * sy, rw * sx, rh * sy);
+  ctx.fillStyle = "#0bb5a4"; ctx.font = "600 12px JetBrains Mono, monospace";
+  ctx.fillText(`1920×1080 [${rx},${ry},${rw},${rh}]`, rx * sx + 4, Math.max(14, ry * sy - 6));
+  ctx.restore();
+}
+
+function updateRectPreview() {
+  const rp = $("rectPreview");
+  if (!currentRect) { rp.hidden = true; rp.innerHTML = ""; return; }
+  rp.hidden = false;
+  rp.innerHTML = `📐 rect=[${currentRect.join(",")}] <button class="btn" style="padding:1px 6px;font-size:10px" onclick="clearRect()">✕</button>`;
+}
+window.clearRect = () => { currentRect = null; drawRect(null); updateRectPreview(); };
+
+function toggleRectMode(force) {
+  rectMode = force !== undefined ? force : !rectMode;
+  $("rectBtn").classList.toggle("on", rectMode);
+  overlay.classList.toggle("active", rectMode);
+  if (rectMode) { vid.pause(); syncOverlaySize(); toast("Drag on video to select coordinates"); }
+}
+$("rectBtn").onclick = () => toggleRectMode();
+
+overlay.addEventListener("pointerdown", e => {
+  if (!rectMode) return;
+  syncOverlaySize();
+  const r = overlay.getBoundingClientRect();
+  dragStart = {x: e.clientX - r.left, y: e.clientY - r.top};
+  overlay.setPointerCapture(e.pointerId);
+});
+overlay.addEventListener("pointermove", e => {
+  if (!dragStart) return;
+  const r = overlay.getBoundingClientRect();
+  const cx = Math.max(0, Math.min(r.width, e.clientX - r.left));
+  const cy = Math.max(0, Math.min(r.height, e.clientY - r.top));
+  const sx = 1920 / r.width, sy = 1080 / r.height;
+  currentRect = [
+    Math.round(Math.min(dragStart.x, cx) * sx),
+    Math.round(Math.min(dragStart.y, cy) * sy),
+    Math.round(Math.abs(cx - dragStart.x) * sx),
+    Math.round(Math.abs(cy - dragStart.y) * sy),
+  ];
+  drawRect(currentRect);
+});
+overlay.addEventListener("pointerup", () => {
+  if (!dragStart) return;
+  dragStart = null;
+  if (currentRect && (currentRect[2] < 10 || currentRect[3] < 10)) currentRect = null;
+  updateRectPreview();
+  toggleRectMode(false);
+  if (currentRect) $("txt").focus();
+});
+
+function updateStepUI() { $("stepVal").textContent = "step " + STEPS[stepIdx] + "s"; }
+$("stepMinus").onclick = () => { stepIdx = Math.max(0, stepIdx - 1); updateStepUI(); };
+$("stepPlus").onclick = () => { stepIdx = Math.min(STEPS.length - 1, stepIdx + 1); updateStepUI(); };
+$("jBtn").onclick = () => seek(vid.currentTime - STEPS[stepIdx]);
+$("kBtn").onclick = () => vid.paused ? vid.play() : vid.pause();
+$("lBtn").onclick = () => seek(vid.currentTime + STEPS[stepIdx]);
+$("globalToggle").onchange = () => {
+  $("formTc").textContent = $("globalToggle").checked ? "GLOBAL" : fmt(stampT);
+};
 
 Promise.all([fetch("scenes.json").then(r => r.json()), fetch("scripts/vo.json").then(r => r.json()).catch(() => [])]).then(([sc, vo]) => {
   scenes = sc.scenes; total = sc.total;
@@ -154,7 +263,7 @@ function drawTimeline() {
     tl.appendChild(d);
   });
   const colors = {visual: "#0bb5a4", voice: "#7aa2ff", script: "#f2c14e", timing: "#e5470e", fact: "#ff7ab6", other: "#8fa3b0"};
-  notes.forEach(n => {
+  notes.filter(n => n.t !== null && n.t !== undefined).forEach(n => {
     const m = document.createElement("div");
     m.className = "mk"; m.style.left = (n.t / total * 100) + "%"; m.style.background = colors[n.cat] || "#fff";
     m.title = fmt(n.t) + " · " + n.text.slice(0, 80);
@@ -189,29 +298,31 @@ $("formTc").onclick = () => { stampT = vid.currentTime; $("formTc").textContent 
 function saveNote() {
   const text = $("txt").value.trim();
   if (!text) { $("txt").focus(); return; }
-  const s = sceneAt(stampT);
+  const isGlobal = $("globalToggle").checked;
+  const s = isGlobal ? {id: "GLOBAL", label: "Global (Non-Timecode)"} : sceneAt(stampT);
+  const tVal = isGlobal ? null : +stampT.toFixed(2);
   if (editingId) {
     const n = notes.find(x => x.id === editingId);
-    Object.assign(n, {t: stampT, scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text});
+    Object.assign(n, {t: tVal, scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, rect: currentRect || null, text});
     editingId = null; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note";
     toast("Note updated");
   } else {
-    notes.push({id: Date.now().toString(36), t: +stampT.toFixed(2), scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text, created: new Date().toISOString()});
-    toast("Note added at " + fmt(stampT));
+    notes.push({id: Date.now().toString(36), t: tVal, scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, rect: currentRect || null, text, created: new Date().toISOString()});
+    toast(isGlobal ? "Global note added" : "Note added at " + fmt(stampT));
   }
-  $("txt").value = ""; save(); renderList(); drawTimeline(); $("txt").blur(); updateNow();
+  $("txt").value = ""; $("globalToggle").checked = false; clearRect(); save(); renderList(); drawTimeline(); $("txt").blur(); updateNow();
 }
 $("saveBtn").onclick = saveNote;
-$("cancelBtn").onclick = () => { editingId = null; $("txt").value = ""; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note"; updateNow(); };
+$("cancelBtn").onclick = () => { editingId = null; $("txt").value = ""; $("globalToggle").checked = false; clearRect(); $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note"; updateNow(); };
 $("txt").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); saveNote(); } if (e.key === "Escape") $("txt").blur(); });
 
 function renderList() {
-  notes.sort((a, b) => a.t - b.t);
+  notes.sort((a, b) => (a.t === null ? -1 : b.t === null ? 1 : a.t - b.t));
   $("count").textContent = notes.length + (notes.length === 1 ? " NOTE" : " NOTES");
   const list = $("list");
-  if (!notes.length) { list.innerHTML = '<div class="empty">No notes yet.<br>Play the video, press <b>N</b> (or click the box above) where something should change, type, and press <b>⌘/Ctrl+Enter</b>.<br><br>When you’re done, hit <b>📋 Copy for Claude</b> and paste it in the chat.</div>'; return; }
+  if (!notes.length) { list.innerHTML = '<div class="empty">No notes yet.<br>Play the video, press <b>N</b> for a note, <b>R</b> to rectangle-select coordinates, or check <b>📌 Global</b> for non-timecode notes.<br><br>When you’re done, hit <b>📋 Copy for Claude</b>.</div>'; return; }
   list.innerHTML = notes.map(n => `<div class="note c-${n.cat}" data-id="${n.id}">
-    <div class="meta"><span class="t">${fmt(n.t)}</span><span>${n.scene.toUpperCase()}</span><span class="cat">${catIcon[n.cat] || ""} ${n.cat}</span><span class="cat">${prioLabel[n.prio] || ""}</span>
+    <div class="meta"><span class="t">${fmt(n.t)}</span><span>${n.scene.toUpperCase()}</span><span class="cat">${catIcon[n.cat] || ""} ${n.cat}</span><span class="cat">${prioLabel[n.prio] || ""}</span>${n.rect ? `<span class="cat">📐 ${n.rect.join(",")}</span>` : ""}
     <span class="x"><button data-act="edit" title="Edit">✎</button><button data-act="del" title="Delete">✕</button></span></div>
     <div class="txt">${esc(n.text)}</div></div>`).join("");
 }
@@ -221,17 +332,28 @@ $("list").addEventListener("click", e => {
   const act = e.target.dataset.act;
   if (act === "del") { notes = notes.filter(x => x !== n); save(); renderList(); drawTimeline(); toast("Deleted"); return; }
   if (act === "edit") {
-    editingId = n.id; stampT = n.t; $("formTc").textContent = fmt(n.t); $("cat").value = n.cat; $("prio").value = n.prio; $("txt").value = n.text;
-    $("cancelBtn").hidden = false; $("saveBtn").textContent = "✔ Update note"; seek(n.t); vid.pause(); $("txt").focus(); return;
+    editingId = n.id;
+    const isG = n.t === null || n.t === undefined;
+    $("globalToggle").checked = isG;
+    stampT = isG ? vid.currentTime : n.t;
+    $("formTc").textContent = isG ? "GLOBAL" : fmt(n.t);
+    $("cat").value = n.cat; $("prio").value = n.prio; $("txt").value = n.text;
+    currentRect = n.rect || null; syncOverlaySize(); updateRectPreview();
+    $("cancelBtn").hidden = false; $("saveBtn").textContent = "✔ Update note";
+    if (!isG) seek(n.t);
+    vid.pause(); $("txt").focus(); return;
   }
-  seek(n.t); highlight(n.id);
+  if (n.t !== null && n.t !== undefined) seek(n.t);
+  currentRect = n.rect || null; syncOverlaySize();
+  highlight(n.id);
 });
 function highlight(id) { document.querySelectorAll(".note").forEach(el => el.classList.toggle("active", el.dataset.id === id)); const el = document.querySelector(`.note[data-id="${id}"]`); if (el) el.scrollIntoView({block: "nearest"}); }
 
 function toMarkdown() {
   const out = [`## Feedback on ${VERSION} (${notes.length} notes)`, ""];
   notes.forEach((n, i) => {
-    out.push(`${i + 1}. **[${fmt(n.t)}] ${n.scene.toUpperCase()} · ${n.cat} · ${prioLabel[n.prio]}**: ${n.text.replace(/\n+/g, " / ")}`);
+    const rectStr = n.rect ? ` · rect=[${n.rect.join(",")}]` : "";
+    out.push(`${i + 1}. **[${fmt(n.t)}] ${n.scene.toUpperCase()} · ${n.cat} · ${prioLabel[n.prio]}${rectStr}**: ${n.text.replace(/\n+/g, " / ")}`);
     const line = lines[n.scene]; if (line) out.push(`   > scene line: "${line.slice(0, 140)}${line.length > 140 ? "…" : ""}"`);
   });
   return out.join("\n");
@@ -263,9 +385,15 @@ document.addEventListener("keydown", e => {
   const typing = ["TEXTAREA", "INPUT", "SELECT"].includes(document.activeElement.tagName);
   if (typing) return;
   if (e.key === "n" || e.key === "N") { e.preventDefault(); startNote(); }
+  else if (e.key === "r" || e.key === "R") { e.preventDefault(); toggleRectMode(); }
+  else if (e.key === "j" || e.key === "J") { e.preventDefault(); seek(vid.currentTime - STEPS[stepIdx] * (e.shiftKey ? 2 : 1)); }
+  else if (e.key === "k" || e.key === "K") { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
+  else if (e.key === "l" || e.key === "L") { e.preventDefault(); seek(vid.currentTime + STEPS[stepIdx] * (e.shiftKey ? 2 : 1)); }
+  else if (e.key === "-" || e.key === "_") { e.preventDefault(); stepIdx = Math.max(0, stepIdx - 1); updateStepUI(); }
+  else if (e.key === "+" || e.key === "=") { e.preventDefault(); stepIdx = Math.min(STEPS.length - 1, stepIdx + 1); updateStepUI(); }
   else if (e.code === "Space" && document.activeElement !== vid) { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
-  else if (e.key === "ArrowRight") { e.preventDefault(); seek(vid.currentTime + 2); }
-  else if (e.key === "ArrowLeft") { e.preventDefault(); seek(vid.currentTime - 2); }
+  else if (e.key === "ArrowRight") { e.preventDefault(); seek(vid.currentTime + STEPS[stepIdx]); }
+  else if (e.key === "ArrowLeft") { e.preventDefault(); seek(vid.currentTime - STEPS[stepIdx]); }
   else if (e.key === ".") { vid.pause(); seek(vid.currentTime + 1 / FPS); }
   else if (e.key === ",") { vid.pause(); seek(vid.currentTime - 1 / FPS); }
 });

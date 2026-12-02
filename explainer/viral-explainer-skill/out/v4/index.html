@@ -34,7 +34,7 @@ svg{overflow:visible}
 .strike .bar{position:absolute;left:-10px;right:-10px;top:50%;height:22px;background:var(--orange)}
 .bars{position:absolute;display:flex;align-items:flex-end;gap:120px}
 .bars .col{display:flex;flex-direction:column;align-items:center;width:240px}
-.bars .v{font-size:90px;margin-bottom:20px}
+.bars .v{font-size:72px;margin-bottom:16px;white-space:nowrap}
 .bars .b{width:240px;border-radius:14px 14px 0 0}
 .bars .lbl{font:600 26px 'JetBrains Mono',monospace;margin-top:18px;letter-spacing:.06em;text-align:center}
 .hbars{position:absolute;display:flex;flex-direction:column;gap:56px}
@@ -205,7 +205,7 @@ svg{overflow:visible}
 .pain-stack{position:absolute;left:96px;top:310px;width:820px;height:520px;border-radius:28px;background:#0A1020;border:3px solid rgba(229,71,14,.45);box-shadow:0 24px 60px rgba(14,22,38,.16);overflow:hidden}
 .pain-item{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 16px 36px rgba(0,0,0,.45);border:3px solid #E5470E;background:#fff}
 .pain-item img{display:block;width:100%;height:auto}
-.podcast-ease{position:absolute;left:50%;top:50%;width:520px;height:280px;margin:-140px 0 0 -260px;background:rgba(10,16,32,.92);border:4px solid #0BB5A4;border-radius:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;box-shadow:0 30px 90px rgba(0,0,0,.65);z-index:10;pointer-events:none}
+.podcast-ease{position:absolute;left:50%;top:120px;width:520px;height:250px;margin:0 0 0 -260px;background:rgba(10,16,32,.92);border:4px solid #0BB5A4;border-radius:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;box-shadow:0 30px 90px rgba(0,0,0,.65);z-index:10;pointer-events:none}
 .podcast-ease .pe-label{font:700 28px 'JetBrains Mono',monospace;color:#EAF2F5;letter-spacing:.1em}
 .podcast-ease .pe-sub{font:600 22px 'JetBrains Mono',monospace;color:#0BB5A4;letter-spacing:.14em}
 
@@ -245,7 +245,7 @@ svg{overflow:visible}
       <div class="co k4">Accenture</div><div class="co k5">Capgemini</div><div class="co more">+ more</div>
       <div class="co gh"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>Top 1% of GitHub committers</span></div>
     </div>
-    <div class="ichip c3">🛠️ Helping people adapt to new ways of working</div>
+    <div class="ichip c3">🛠️ I build and fix AI systems</div>
   </div>
 </div>
 <div class="mission">So you can <strong>adapt to new ways of working</strong>.</div>
@@ -272,12 +272,17 @@ svg{overflow:visible}
   <polygon points="652,58 690,54 674,88" fill="#0BB5A4"/>
   <!-- Launch milestone badges -->
   <circle cx="118" cy="334" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
-  <rect x="50" y="274" width="136" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <rect x="52" y="274" width="132" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
   <text x="118" y="299" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">ChatGPT</text>
   <circle cx="248" cy="300" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
-  <rect x="170" y="218" width="156" height="62" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
-  <text x="248" y="244" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">Claude</text>
-  <text x="248" y="268" fill="#0BB5A4" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">&amp; Grokbot</text>
+  <rect x="188" y="240" width="120" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <text x="248" y="265" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Claude</text>
+  <circle cx="378" cy="242" r="9" fill="#EAF2F5" stroke="#E5470E" stroke-width="4"/>
+  <rect x="318" y="182" width="120" height="38" rx="10" fill="#121C30" stroke="#E5470E" stroke-width="2"/>
+  <text x="378" y="207" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Agents</text>
+  <circle cx="508" cy="175" r="9" fill="#EAF2F5" stroke="#E5470E" stroke-width="4"/>
+  <rect x="444" y="114" width="128" height="38" rx="10" fill="#121C30" stroke="#E5470E" stroke-width="2"/>
+  <text x="508" y="139" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Grokbot</text>
   <!-- Year labels -->
   <text x="118" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2022</text>
   <text x="248" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2023</text>
@@ -397,17 +402,17 @@ svg{overflow:visible}
 </div><div class="tracker"><span class="pill done">1 SKILLS</span><span class="pill on">2 ATTENTION</span><span class="pill">3 SILENCE</span><span class="pill">4 PLAY</span></div>
 </section>
 <section id="s08" class="scene clip" data-start="181.85" data-duration="14.25" data-track-index="0" data-track-kind="graphics" data-hold="true">
-<div class="kick">📊 RULE 2 · THE SCREEN TIME MATH</div><div class="h">Church asked <strong>1 hr/wk</strong>. Your phone takes <em>35</em>.</div>
-<div class="bars" style="left:160px;top:320px;height:560px;gap:140px">
+<div class="kick">📊 RULE 2 · THE SCREEN TIME MATH</div><div class="h">⛪ Church asked <strong>1 hr/wk</strong>. Your phone takes <em>35</em>.</div>
+<div class="bars" style="left:140px;top:390px;height:490px;gap:140px">
   <div class="col col1">
     <div class="v num tl">1 hr</div>
-    <div class="b" style="height:28px;background:#08897C"></div>
-    <div class="lbl">CHURCH / WEEK</div>
+    <div class="b" style="height:24px;background:#08897C"></div>
+    <div class="lbl">⛪ CHURCH / WEEK</div>
   </div>
   <div class="col col2">
     <div class="v num org">35 hrs</div>
-    <div class="b" style="height:400px;background:#E5470E"></div>
-    <div class="lbl">PHONE / WEEK (4–5 HRS/DAY)</div>
+    <div class="b" style="height:300px;background:#E5470E"></div>
+    <div class="lbl">📱 PHONE / WEEK (4–5 HRS/DAY)</div>
   </div>
 </div>
 <div class="card c-quote" style="left:1020px;top:360px;width:804px">
@@ -465,12 +470,12 @@ svg{overflow:visible}
   <div class="rn">RULE 4</div>
   <div class="rt">Build the Bots &amp; Progress</div>
 </div>
-<div class="card c-spec" style="left:96px;top:330px;width:820px;border-color:rgba(229,71,14,.5)">
+<div class="card c-spec" style="left:96px;top:330px;width:820px;height:440px;border-color:rgba(229,71,14,.5)">
   <div class="mono org" style="font-size:28px">SPECTATOR</div>
   <h3 style="margin-top:16px">Watch AI Demos</h3>
   <p>Bookmark threads all week without shipping a single agent or workflow.</p>
 </div>
-<div class="card c-part" style="left:996px;top:330px;width:828px;border-color:rgba(11,181,164,.6)">
+<div class="card c-part" style="left:996px;top:330px;width:828px;height:440px;border-color:rgba(11,181,164,.6)">
   <div class="mono tl" style="font-size:28px">PARTICIPANT</div>
   <h3 style="margin-top:16px">Build Bots Every Week</h3>
   <p>Try a Delivery Pilot Skool starter lab or automate something from your own world — break it, then fix it.</p>

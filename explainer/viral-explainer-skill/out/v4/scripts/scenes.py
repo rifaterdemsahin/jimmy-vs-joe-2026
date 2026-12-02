@@ -78,7 +78,7 @@ S.append(dict(
       <div class="co k4">Accenture</div><div class="co k5">Capgemini</div><div class="co more">+ more</div>
       <div class="co gh">{_GH_SVG}<span>Top 1% of GitHub committers</span></div>
     </div>
-    <div class="ichip c3">🛠️ Helping people adapt to new ways of working</div>
+    <div class="ichip c3">🛠️ I build and fix AI systems</div>
   </div>
 </div>
 <div class="mission">So you can <strong>adapt to new ways of working</strong>.</div>
@@ -246,17 +246,17 @@ S.append(dict(
 S.append(dict(
     id="s08", dark=False, rule=2, kick="📊 RULE 2 · THE SCREEN TIME MATH",
     html="""
-<div class="h">Church asked <strong>1 hr/wk</strong>. Your phone takes <em>35</em>.</div>
-<div class="bars" style="left:160px;top:320px;height:560px;gap:140px">
+<div class="h">⛪ Church asked <strong>1 hr/wk</strong>. Your phone takes <em>35</em>.</div>
+<div class="bars" style="left:140px;top:390px;height:490px;gap:140px">
   <div class="col col1">
     <div class="v num tl">1 hr</div>
-    <div class="b" style="height:28px;background:#08897C"></div>
-    <div class="lbl">CHURCH / WEEK</div>
+    <div class="b" style="height:24px;background:#08897C"></div>
+    <div class="lbl">⛪ CHURCH / WEEK</div>
   </div>
   <div class="col col2">
     <div class="v num org">35 hrs</div>
-    <div class="b" style="height:400px;background:#E5470E"></div>
-    <div class="lbl">PHONE / WEEK (4–5 HRS/DAY)</div>
+    <div class="b" style="height:300px;background:#E5470E"></div>
+    <div class="lbl">📱 PHONE / WEEK (4–5 HRS/DAY)</div>
   </div>
 </div>
 <div class="card c-quote" style="left:1020px;top:360px;width:804px">
@@ -357,12 +357,12 @@ S.append(dict(
   <div class="rn">RULE 4</div>
   <div class="rt">Build the Bots &amp; Progress</div>
 </div>
-<div class="card c-spec" style="left:96px;top:330px;width:820px;border-color:rgba(229,71,14,.5)">
+<div class="card c-spec" style="left:96px;top:330px;width:820px;height:440px;border-color:rgba(229,71,14,.5)">
   <div class="mono org" style="font-size:28px">SPECTATOR</div>
   <h3 style="margin-top:16px">Watch AI Demos</h3>
   <p>Bookmark threads all week without shipping a single agent or workflow.</p>
 </div>
-<div class="card c-part" style="left:996px;top:330px;width:828px;border-color:rgba(11,181,164,.6)">
+<div class="card c-part" style="left:996px;top:330px;width:828px;height:440px;border-color:rgba(11,181,164,.6)">
   <div class="mono tl" style="font-size:28px">PARTICIPANT</div>
   <h3 style="margin-top:16px">Build Bots Every Week</h3>
   <p>Try a Delivery Pilot Skool starter lab or automate something from your own world — break it, then fix it.</p>

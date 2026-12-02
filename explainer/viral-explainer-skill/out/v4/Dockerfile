@@ -1,6 +1,6 @@
 FROM nginx:alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY *.html topbar.js scenes.json final-explainer-v5.mp4 /usr/share/nginx/html/
+COPY *.html topbar.js scenes.json final-explainer-v6.mp4 /usr/share/nginx/html/
 COPY scripts/vo.json /usr/share/nginx/html/scripts/
 COPY qa/ /usr/share/nginx/html/qa/
 COPY assets/me.jpg /usr/share/nginx/html/assets/

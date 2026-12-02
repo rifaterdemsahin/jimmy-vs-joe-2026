@@ -23,7 +23,7 @@ def svg_hook_isolation():
 
 
 def svg_2027_shift():
-    """Exponential 2022 (ChatGPT) -> 2023 (Claude, Grok) -> 2025 -> 2026 -> 2027 skill-bar graphic for s03."""
+    """Exponential 2022 (ChatGPT) -> 2023 (Claude) -> 2025 (Agents) -> 2026 (Grokbot) -> 2027 skill-bar graphic for s03."""
     return '''<svg viewBox="0 0 820 480" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
   <rect width="820" height="480" fill="#0A1020"/>
   <g opacity="0.14" stroke="#0BB5A4" stroke-width="2">
@@ -42,12 +42,17 @@ def svg_2027_shift():
   <polygon points="652,58 690,54 674,88" fill="#0BB5A4"/>
   <!-- Launch milestone badges -->
   <circle cx="118" cy="334" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
-  <rect x="50" y="274" width="136" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <rect x="52" y="274" width="132" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
   <text x="118" y="299" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">ChatGPT</text>
   <circle cx="248" cy="300" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
-  <rect x="170" y="218" width="156" height="62" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
-  <text x="248" y="244" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">Claude</text>
-  <text x="248" y="268" fill="#0BB5A4" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">&amp; Grokbot</text>
+  <rect x="188" y="240" width="120" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <text x="248" y="265" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Claude</text>
+  <circle cx="378" cy="242" r="9" fill="#EAF2F5" stroke="#E5470E" stroke-width="4"/>
+  <rect x="318" y="182" width="120" height="38" rx="10" fill="#121C30" stroke="#E5470E" stroke-width="2"/>
+  <text x="378" y="207" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Agents</text>
+  <circle cx="508" cy="175" r="9" fill="#EAF2F5" stroke="#E5470E" stroke-width="4"/>
+  <rect x="444" y="114" width="128" height="38" rx="10" fill="#121C30" stroke="#E5470E" stroke-width="2"/>
+  <text x="508" y="139" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">Grokbot</text>
   <!-- Year labels -->
   <text x="118" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2022</text>
   <text x="248" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2023</text>

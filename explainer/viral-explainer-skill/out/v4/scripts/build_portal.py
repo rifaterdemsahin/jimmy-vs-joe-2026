@@ -190,7 +190,7 @@ write_page("stages.html", "stages", "Stages", """
       <tr><td>Stage 2</td><td>v1–v4 Phase 1 Drafts</td><td>Kokoro <code>bm_george</code> ($0) + hybrid podcast clips + editorial B-roll</td><td><span class="badge">COMPLETE</span></td></tr>
       <tr><td>Stage 3</td><td>Draft-v7 Feedback &amp; Sanity</td><td>4 visual notes + 6 sanity answers (slower cuts, Skool starter lab, Claude cert)</td><td><span class="badge">COMPLETE</span></td></tr>
       <tr><td>Stage 4</td><td>Phase 2 Spend Gate (fal.ai)</td><td>ElevenLabs George VO (15 scenes) + Lyria2 ducked music bed</td><td><span class="badge">COMPLETE</span></td></tr>
-      <tr><td>Stage 5</td><td>Final Render &amp; Fly.io Deploy</td><td><code>final-explainer-v5.mp4</code> + 12-item Spec Portal on Fly.io</td><td><span class="badge">LIVE</span></td></tr>
+      <tr><td>Stage 5</td><td>Final Render &amp; Fly.io Deploy</td><td><code>final-explainer-v6.mp4</code> + 12-item Spec Portal + <code>MASTER_SPEC_v2.md</code></td><td><span class="badge">LIVE</span></td></tr>
     </tbody>
   </table>
 </section>
