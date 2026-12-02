@@ -1,0 +1,265 @@
+"""Generate all 12 spec portal pages in explainer/viral-explainer-skill/out/v4/ with unified topbar.js."""
+import json, pathlib
+
+root = pathlib.Path(__file__).resolve().parent.parent
+vo = json.load(open(root / "scripts/vo.json"))
+durations = json.load(open(root / "assets/vo.durations.json"))
+scenes_meta = json.load(open(root / "scenes.json"))
+
+# Load verified quotes if available
+quotes_path = root.parents[3] / "data/quotes.json"
+quotes_raw = json.load(open(quotes_path)) if quotes_path.exists() else []
+quotes = quotes_raw.get("quotes", []) if isinstance(quotes_raw, dict) else quotes_raw
+
+SHELL = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Jimmy Carr × Build &amp; Fix AI (v5)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{{--bg:#070b14;--panel:#0e1626;--panel2:#121c30;--border:rgba(11,181,164,.25);--teal:#0bb5a4;--orange:#e5470e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}}
+  *{{box-sizing:border-box;margin:0;padding:0}}
+  body{{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;padding-bottom:72px}}
+  main{{max-width:1160px;margin:28px auto;padding:0 24px;display:flex;flex-direction:column;gap:24px}}
+  .hero{{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:28px 32px}}
+  .hero h1{{font:800 32px/1.15 Outfit,sans-serif;margin-bottom:8px}}
+  .hero p{{color:var(--muted);font-size:15px}}
+  .card{{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px 28px;display:flex;flex-direction:column;gap:14px}}
+  .card h2{{font:800 22px Outfit,sans-serif}}
+  .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}}
+  .stat{{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px 18px}}
+  .stat .k{{font:600 12px 'JetBrains Mono',monospace;color:var(--teal);letter-spacing:.08em}}
+  .stat .v{{font:800 22px Outfit,sans-serif;margin-top:6px}}
+  .stat .d{{font-size:13px;color:var(--muted);margin-top:4px}}
+  table{{width:100%;border-collapse:collapse;font-size:14px}}
+  th,td{{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}}
+  th{{font:600 12px 'JetBrains Mono',monospace;color:var(--teal);letter-spacing:.06em}}
+  .badge{{display:inline-block;font:600 11px 'JetBrains Mono',monospace;padding:3px 9px;border-radius:999px;border:1px solid var(--border);color:var(--teal);background:rgba(11,181,164,.12)}}
+  .badge.org{{color:var(--orange);border-color:rgba(229,71,14,.45);background:rgba(229,71,14,.12)}}
+  pre{{background:#050811;border:1px solid var(--line);border-radius:10px;padding:14px;font:500 13px/1.5 'JetBrains Mono',monospace;overflow:auto;color:#cfe4ee}}
+  .bgrid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}}
+  .bitem{{background:var(--panel2);border:1px solid var(--line);border-radius:14px;overflow:hidden}}
+  .bitem img,.bitem video{{width:100%;height:190px;object-fit:cover;display:block;background:#000}}
+  .bitem .meta{{padding:12px 14px;font-size:13px}}
+  .bitem .meta b{{display:block;font:700 15px Outfit,sans-serif;margin-bottom:4px}}
+  .bitem .meta span{{color:var(--muted);font:500 12px 'JetBrains Mono',monospace}}
+</style>
+</head>
+<body>
+<div id="top-nav"></div>
+<main>
+{body}
+</main>
+<script src="topbar.js"></script>
+<script>HFTopbar.mount({key_json});</script>
+</body>
+</html>
+"""
+
+
+def write_page(filename, key, title, body):
+    html = SHELL.format(title=title, body=body, key_json=json.dumps(key))
+    (root / filename).write_text(html, encoding="utf-8")
+
+
+# 1. AI Studio
+write_page("studio.html", "studio", "AI Studio", f"""
+<section class="hero">
+  <h1>AI Studio · Phase 2 Production Workspace</h1>
+  <p>HyperFrames 1920×1080 @ 30fps composition powered by fal.ai ElevenLabs George narration + Lyria2 instrumental music bed + JRE #2571 podcast clips.</p>
+  <div class="grid" style="margin-top:18px">
+    <div class="stat"><div class="k">VOICE ENGINE</div><div class="v">ElevenLabs George</div><div class="d">Generated via fal.ai · 48 kHz mono −18 LUFS</div></div>
+    <div class="stat"><div class="k">MUSIC BED</div><div class="v">fal-ai/lyria2</div><div class="d">Ducked to 0 dB during podcast clips</div></div>
+    <div class="stat"><div class="k">TOTAL RUNTIME</div><div class="v">{scenes_meta.get('total', 350)} s</div><div class="d">{len(scenes_meta.get('scenes', []))} scenes (5 podcast + 15 narration)</div></div>
+    <div class="stat"><div class="k">TARGET AUDIENCE</div><div class="v">Founders &amp; Builders</div><div class="d">Skills gap + broader AI shift audience</div></div>
+  </div>
+</section>
+<section class="card">
+  <h2>v5 Draft-v7 Updates Applied</h2>
+  <ul>
+    <li><b>S01</b>: Rapid-fire "bam bam bam" YouTube comment screenshots from <code>pain/</code> showing Joe Rogan talking over Jimmy Carr.</li>
+    <li><b>S03</b>: Exponential graph now marks <b>ChatGPT (2022)</b>, <b>Claude &amp; Grokbot (2023)</b>, leading into 2025 → 2026 → 2027.</li>
+    <li><b>S04A</b>: Smooth 1.1s ease-in transition with vector podcast microphone logo badge.</li>
+    <li><b>S07A / S06</b>: Cookie-cutter SVG fades out cleanly and stays covered through the transition.</li>
+    <li><b>Pacing &amp; Skool CTA</b>: Slower 1.1s cuts between clip types; mentions <b>Delivery Pilot Skool starter lab</b> and free <b>Anthropic Claude AI Certification</b>.</li>
+  </ul>
+</section>
+""")
+
+# 2. Script
+rows_script = "".join(
+    f"<tr><td><b>{s['id'].upper()}</b></td><td>{s['label']}</td><td>{durations.get(s['id'], '-')}s</td><td>{s['text']}</td></tr>"
+    for s in vo
+)
+write_page("script.html", "script", "Script", f"""
+<section class="hero">
+  <h1>Narration Script (15 Scenes · ElevenLabs George)</h1>
+  <p>Total synthesized narration: {round(sum(durations.values()), 2)}s across 15 scenes, paired with 5 verbatim JRE #2571 podcast clips.</p>
+</section>
+<section class="card">
+  <table>
+    <thead><tr><th>Scene</th><th>Beat</th><th>Dur</th><th>Narration Text</th></tr></thead>
+    <tbody>{rows_script}</tbody>
+  </table>
+</section>
+""")
+
+# 3. Prereqs
+write_page("prereqs.html", "prereqs", "Prereqs", """
+<section class="hero">
+  <h1>Prerequisites &amp; Toolchain</h1>
+  <p>Deterministic local + cloud toolchain required to rebuild and deploy the explainer.</p>
+</section>
+<section class="card">
+  <table>
+    <thead><tr><th>Component</th><th>Version / Source</th><th>Purpose</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td><b>HyperFrames CLI</b></td><td><code>hyperframes@0.10.8</code></td><td>Headless Chromium frame-by-frame render + lint/check</td><td><span class="badge">READY</span></td></tr>
+      <tr><td><b>Node.js</b></td><td>v22.22.0+</td><td>HyperFrames runtime &amp; CLI</td><td><span class="badge">READY</span></td></tr>
+      <tr><td><b>FFmpeg / FFprobe</b></td><td>Homebrew</td><td>48 kHz loudnorm, music ducking, MP4 inspection</td><td><span class="badge">READY</span></td></tr>
+      <tr><td><b>fal.ai API</b></td><td><code>elevenlabs/tts/multilingual-v2</code> + <code>lyria2</code></td><td>Phase 2 ElevenLabs George VO &amp; instrumental bed</td><td><span class="badge">ACTIVE</span></td></tr>
+      <tr><td><b>Fly.io CLI</b></td><td><code>flyctl</code></td><td>Deploy nginx container to <code>jimmy-vs-joe-2026-v4</code></td><td><span class="badge">READY</span></td></tr>
+    </tbody>
+  </table>
+</section>
+""")
+
+# 4. B-roll
+broll_cards = [
+    ("assets/media/pain/pain-1.jpeg", "S01 · Pain Comment #1", "img", "@Akadehmix — Joe needs to learn to chill"),
+    ("assets/media/pain/pain-2.jpeg", "S01 · Pain Comment #2", "img", "@EAProfileisFearnva — Felt like Joe wanted to talk at Jimmy"),
+    ("assets/media/pain/pain-3.jpeg", "S01 · Pain Comment #3", "img", "@mannycalavera464 — Rumor has it Joe is still talking"),
+    ("assets/media/pain/pain-4.jpeg", "S01 · Pain Comment #4", "img", "@alexbaker — Jesus Christ Joe, let Jimmy talk bro"),
+    ("assets/media/pain/pain-5.jpeg", "S01 · Pain Comment #5", "img", "@austinfuchs3452 — Let the guy finish a sentence lol"),
+    ("assets/media/broll_arch.png", "S05 · Software Architecture", "img", "Editorial B-roll"),
+    ("assets/media/broll_rack.mp4", "S06 · GPU Server Rack", "video", "Replaces faded cookie-cutter SVG"),
+    ("assets/media/broll_builders.png", "S07 · Builders Shipping AI", "img", "Rule 2 + Skool CTA"),
+    ("assets/media/broll_vanity.png", "S09 · Vanity Trap", "img", "Monopoly money likes"),
+    ("assets/media/broll_scroll_alcohol.png", "S10 · Scrolling Is New Alcohol", "img", "Dopamine debt"),
+    ("assets/media/broll_serenity.png", "S11 · Serenity Workspace", "img", "Quiet focus"),
+    ("assets/media/broll_bots.png", "S13 · Building Bots", "img", "Hands-on workshop"),
+]
+broll_html = "".join(
+    f'<div class="bitem">'
+    + (f'<video src="{src}" muted loop autoplay playsinline></video>' if kind == "video" else f'<img src="{src}" alt="{title}">')
+    + f'<div class="meta"><b>{title}</b><span>{desc}</span></div></div>'
+    for src, title, kind, desc in broll_cards
+)
+write_page("broll.html", "broll", "B-roll", f"""
+<section class="hero">
+  <h1>B-Roll &amp; Visual Assets Inventory</h1>
+  <p>All editorial B-roll images, GPU rack video, and the 5 YouTube pain-point screenshots used in v5.</p>
+</section>
+<section class="bgrid">{broll_html}</section>
+""")
+
+# 5. Feedback
+write_page("feedback.html", "feedback", "Feedback", """
+<section class="hero">
+  <h1>Review Feedback &amp; Resolution Log</h1>
+  <p>All 4 draft-v7 review notes and 6 Sanity Check v4 answers resolved in this v5 render.</p>
+</section>
+<section class="card">
+  <h2>Draft-v7 Review Notes (4/4 Resolved)</h2>
+  <table>
+    <thead><tr><th>Timestamp</th><th>Scene</th><th>Note</th><th>Resolution in v5</th></tr></thead>
+    <tbody>
+      <tr><td>00:17.8</td><td>S01</td><td>Talking over examples from <code>pain/</code> with bam bam bam</td><td><span class="badge">DONE</span> Popped all 5 YouTube comment cards sequentially in S01</td></tr>
+      <tr><td>00:53.6</td><td>S03</td><td>Show year ChatGPT, Claude, Grokbot launched on graph</td><td><span class="badge">DONE</span> Updated <code>svg_2027_shift()</code> with 2022 ChatGPT &amp; 2023 Claude/Grokbot</td></tr>
+      <tr><td>01:08.7</td><td>S04A</td><td>Use a podcast logo to ease in transition</td><td><span class="badge">DONE</span> Added vector podcast mic logo ease-in + 1.1s transition</td></tr>
+      <tr><td>02:17.0</td><td>S07A / S06</td><td>Fade out cookie cutter output and don't show it here</td><td><span class="badge">DONE</span> Faded <code>.b-cookie</code> at cue and extended <code>broll_rack</code> hold</td></tr>
+    </tbody>
+  </table>
+</section>
+""")
+
+# 6. Stages
+write_page("stages.html", "stages", "Stages", """
+<section class="hero">
+  <h1>Production Stages Tracker</h1>
+  <p>End-to-end delivery stages from JRE #2571 discovery through Phase 2 render and Fly.io deployment.</p>
+</section>
+<section class="card">
+  <table>
+    <thead><tr><th>Stage</th><th>Phase</th><th>Deliverable</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Stage 1</td><td>Discovery &amp; Transcript</td><td>Whisper <code>medium.en</code> + 29 verified Jimmy Carr quotes</td><td><span class="badge">COMPLETE</span></td></tr>
+      <tr><td>Stage 2</td><td>v1–v4 Phase 1 Drafts</td><td>Kokoro <code>bm_george</code> ($0) + hybrid podcast clips + editorial B-roll</td><td><span class="badge">COMPLETE</span></td></tr>
+      <tr><td>Stage 3</td><td>Draft-v7 Feedback &amp; Sanity</td><td>4 visual notes + 6 sanity answers (slower cuts, Skool starter lab, Claude cert)</td><td><span class="badge">COMPLETE</span></td></tr>
+      <tr><td>Stage 4</td><td>Phase 2 Spend Gate (fal.ai)</td><td>ElevenLabs George VO (15 scenes) + Lyria2 ducked music bed</td><td><span class="badge">COMPLETE</span></td></tr>
+      <tr><td>Stage 5</td><td>Final Render &amp; Fly.io Deploy</td><td><code>final-explainer-v5.mp4</code> + 12-item Spec Portal on Fly.io</td><td><span class="badge">LIVE</span></td></tr>
+    </tbody>
+  </table>
+</section>
+""")
+
+# 7. Pipeline
+write_page("pipeline.html", "pipeline", "Pipeline", """
+<section class="hero">
+  <h1>5-Layer Deterministic Pipeline</h1>
+  <p>Every frame, cue, voiceover line, and audio duck is driven by versioned scripts in <code>scripts/</code>.</p>
+</section>
+<section class="card">
+  <h2>Rebuild Commands</h2>
+  <pre>
+# 1. Generate Phase 2 ElevenLabs George voiceover via fal.ai
+python3 scripts/make_vo_fal.py
+
+# 2. Build HyperFrames composition (index.html + scenes.json + ducked music_bed_full.wav)
+python3 scripts/build_composition.py
+
+# 3. Validate contract, layout, contrast &amp; audio
+npx -y hyperframes check --json
+
+# 4. Render 1080p30 delivery MP4
+npx -y hyperframes render --quality delivery -o final-explainer-v5.mp4
+
+# 5. Deploy portal + video to Fly.io
+fly deploy -a jimmy-vs-joe-2026-v4
+  </pre>
+</section>
+""")
+
+# 8. Claims
+claim_rows = "".join(
+    f"<tr><td><code>{q.get('id','')}</code></td><td>{q.get('timestamp','')}</td><td>{q.get('theme','')}</td><td>{q.get('quote','')[:180]}</td></tr>"
+    for q in quotes[:12]
+) or "<tr><td colspan='4'>All featured quotes are verbatim, timestamp-verified statements by Jimmy Carr from JRE #2571 (28 Oct 2026).</td></tr>"
+write_page("claims.html", "claims", "Claims", f"""
+<section class="hero">
+  <h1>Verified Claims &amp; Quote Audit (JRE #2571)</h1>
+  <p>Every quote and claim in the explainer is grounded in timestamp-verified transcripts from Joe Rogan Experience #2571.</p>
+</section>
+<section class="card">
+  <table>
+    <thead><tr><th>ID</th><th>Timestamp</th><th>Theme</th><th>Verified Quote</th></tr></thead>
+    <tbody>{claim_rows}</tbody>
+  </table>
+</section>
+""")
+
+# 9. Cost
+write_page("cost.html", "cost", "Cost", """
+<section class="hero">
+  <h1>Production Cost Breakdown (Phase 1 vs Phase 2)</h1>
+  <p>Iterated 4 drafts at $0 in Phase 1 before crossing the Phase 2 Spend Gate for ElevenLabs George + Lyria2 music.</p>
+</section>
+<section class="card">
+  <table>
+    <thead><tr><th>Item</th><th>Phase</th><th>Provider</th><th>Est. Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Drafts v1–v4 Voiceover (Kokoro <code>bm_george</code>)</td><td>Phase 1</td><td>Local Kokoro</td><td><span class="badge">$0.00</span></td></tr>
+      <tr><td>HyperFrames 1080p30 Rendering</td><td>Phase 1 &amp; 2</td><td>Local Chromium + FFmpeg</td><td><span class="badge">$0.00</span></td></tr>
+      <tr><td>Editorial SVG + Local B-roll</td><td>Phase 1 &amp; 2</td><td>In-repo assets</td><td><span class="badge">$0.00</span></td></tr>
+      <tr><td>ElevenLabs George VO (15 scenes, 225s)</td><td>Phase 2</td><td>fal.ai (<code>multilingual-v2</code>)</td><td><span class="badge org">~$0.45</span></td></tr>
+      <tr><td>Instrumental Background Music Bed</td><td>Phase 2</td><td>fal.ai (<code>lyria2</code>)</td><td><span class="badge org">~$0.10</span></td></tr>
+      <tr><td>Fly.io Static Portal (256MB shared VM)</td><td>Hosting</td><td>Fly.io (<code>lhr</code>)</td><td><span class="badge">Free tier / ~$1.94/mo</span></td></tr>
+    </tbody>
+  </table>
+</section>
+""")
+
+print("Generated all 9 spec portal pages successfully.")

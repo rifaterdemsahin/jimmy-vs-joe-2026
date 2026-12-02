@@ -34,15 +34,19 @@ S.append(dict(
     anims=[],
 ))
 
-# 01 ── Rifat Hook (Note 1: NO puppets when Rifat presents; Note 2: NO bottom banner)
+# 01 ── Rifat Hook (Note 1: NO puppets when Rifat presents; Draft-v7 Note 1: pain/ YouTube comments bam-bam-bam)
 S.append(dict(
     id="s01", dark=False, rule=0, kick="🎯 JRE #2571 · SIMPLIFIED FOR THE NEW ECONOMY",
-    html=f"""
+    html="""
 <div class="h">Joe Rogan talked over Jimmy — so I isolated <em>what matters</em>.</div>
-<div class="broll-frame b-iso" style="left:96px;top:330px;width:820px;height:480px">
-  {svg_hook_isolation()}
+<div class="pain-stack">
+  <div class="pain-item p1" style="left:24px;top:18px;width:650px"><img src="assets/media/pain/pain-1.jpeg" style="transform:rotate(-1.5deg)" alt="Comment 1"></div>
+  <div class="pain-item p2" style="left:110px;top:110px;width:670px"><img src="assets/media/pain/pain-2.jpeg" style="transform:rotate(1.2deg)" alt="Comment 2"></div>
+  <div class="pain-item p3" style="left:36px;top:202px;width:660px"><img src="assets/media/pain/pain-3.jpeg" style="transform:rotate(-1deg)" alt="Comment 3"></div>
+  <div class="pain-item p4" style="left:118px;top:294px;width:670px"><img src="assets/media/pain/pain-4.jpeg" style="transform:rotate(1.4deg)" alt="Comment 4"></div>
+  <div class="pain-item p5" style="left:44px;top:384px;width:680px"><img src="assets/media/pain/pain-5.jpeg" style="transform:rotate(-0.8deg)" alt="Comment 5"></div>
 </div>
-<div class="card c-hook" style="left:966px;top:330px;width:858px;height:480px">
+<div class="card c-hook" style="left:966px;top:310px;width:858px;height:520px">
   <div class="mono tl" style="font-size:28px">ADAPT TO THE NEW ECONOMY</div>
   <h3 style="margin-top:16px">Simplify the noise.</h3>
   <p>We distilled Jimmy Carr's warnings on artificial intelligence, attention, and focus so you can adapt to this new economy.</p>
@@ -50,7 +54,11 @@ S.append(dict(
 <div class="jre-bar">🎙️ JOE ROGAN SHOW <em>#2571</em></div>
 """,
     anims=[
-        (".b-iso", "pop", 0.08, None),
+        (".p1", "pop", 0.04, None),
+        (".p2", "pop", 0.11, None),
+        (".p3", "pop", 0.18, None),
+        (".p4", "pop", 0.25, None),
+        (".p5", "pop", 0.32, None),
         (".c-hook", "riseX", "w:adapt", None),
     ],
 ))
@@ -109,11 +117,26 @@ S.append(dict(
     ],
 ))
 
-# 04a ── Original v1 AI Clip (Note 7: wipe transition back to podcast)
+# 04a ── Original v1 AI Clip (Note 7 + Draft-v7 Note 3: podcast logo ease-in transition)
 S.append(dict(
     id="s04a", dark=True, rule=0, kick="", clip_video="assets/media/v1_s2.mp4", clip_dur=20.88,
-    html='<div class="jre-bar">🎙️ JRE <em>#2571</em> · JIMMY CARR ON AI</div>',
-    anims=[],
+    html="""
+<div class="podcast-ease">
+  <svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="44" cy="44" r="40" stroke="#0BB5A4" stroke-width="5" fill="#0A1020"/>
+    <rect x="34" y="22" width="20" height="30" rx="10" fill="#0BB5A4"/>
+    <path d="M26 44a18 18 0 0 0 36 0" stroke="#EAF2F5" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="44" y1="62" x2="44" y2="70" stroke="#EAF2F5" stroke-width="4.5" stroke-linecap="round"/>
+  </svg>
+  <div class="pe-label">JRE #2571 · PODCAST CLIP</div>
+  <div class="pe-sub">JIMMY CARR ON AI</div>
+</div>
+<div class="jre-bar">🎙️ JRE <em>#2571</em> · JIMMY CARR ON AI</div>
+""",
+    anims=[
+        (".podcast-ease", "pop", 0.0, None),
+        (".podcast-ease", "to", 0.09, {"opacity": 0, "duration": 0.65, "ease": "power2.out"}),
+    ],
 ))
 
 # 04 ── Rule 1 Banner + Bootleg vs Core Craft B-Roll (Notes 8 & 9)
@@ -177,6 +200,7 @@ S.append(dict(
     anims=[
         (".c-left", "riseX", 0.12, None),
         (".b-cookie", "pop", 0.22, None),
+        (".b-cookie", "to", "w:non-fungible", {"opacity": 0, "duration": 0.45, "ease": "power2.out"}),
     ],
 ))
 
@@ -205,8 +229,8 @@ S.append(dict(
 </div>
 <div class="skool-ban" style="bottom:112px">
   <div>
-    <div class="sb-title">🎓 Delivery Pilot on Skool — Hands-On AI Engineering</div>
-    <div class="sb-sub">Build real workflows · Free for students</div>
+    <div class="sb-title">🎓 Delivery Pilot on Skool — Anthropic Claude AI Certification</div>
+    <div class="sb-sub">Hands-on AI engineering · Free for students</div>
   </div>
   <div class="sb-pill">skool.com/delivery-pilot-8938</div>
 </div>
@@ -341,12 +365,12 @@ S.append(dict(
 <div class="card c-part" style="left:996px;top:330px;width:828px;border-color:rgba(11,181,164,.6)">
   <div class="mono tl" style="font-size:28px">PARTICIPANT</div>
   <h3 style="margin-top:16px">Build Bots Every Week</h3>
-  <p>Open an editor, wire up an agent, break something small, and learn to fix it.</p>
+  <p>Try a Delivery Pilot Skool starter lab or automate something from your own world — break it, then fix it.</p>
 </div>
 """,
     anims=[
-        (".c-spec", "riseX", 0.22, None),
-        (".c-part", "riseX", "w:bots", None),
+        (".c-spec", "riseX", 0.16, None),
+        (".c-part", "riseX", "w:Delivery", None),
     ],
 ))
 
@@ -400,7 +424,7 @@ S.append(dict(
   <div class="skl" style="display:inline-block;background:#FFFFFF;border-radius:22px;padding:16px 34px;margin-bottom:22px"><img src="assets/media/src/logo-skool.png" style="height:72px;display:block"></div>
   <div class="cta-kicker mono">🎓 DELIVERY PILOT ON SKOOL</div>
   <div class="cta-title">Build &amp; fix AI</div>
-  <div class="cta-sub">Free for students · link in the description</div>
+  <div class="cta-sub">Anthropic Claude AI Certification · Free for students · link in description</div>
   <div class="cta-row"><span class="cta-pill">JOIN ON SKOOL ↗</span></div>
   <div class="cta-link mono">skool.com/delivery-pilot-8938</div>
 </div>

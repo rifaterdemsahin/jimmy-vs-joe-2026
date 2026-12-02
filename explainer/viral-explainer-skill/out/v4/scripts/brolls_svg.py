@@ -23,22 +23,37 @@ def svg_hook_isolation():
 
 
 def svg_2027_shift():
-    """Exponential 2026 -> 2027 skill-bar acceleration graphic for s03."""
+    """Exponential 2022 (ChatGPT) -> 2023 (Claude, Grok) -> 2025 -> 2026 -> 2027 skill-bar graphic for s03."""
     return '''<svg viewBox="0 0 820 480" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
   <rect width="820" height="480" fill="#0A1020"/>
   <g opacity="0.14" stroke="#0BB5A4" stroke-width="2">
     <line x1="0" y1="120" x2="820" y2="120"/><line x1="0" y1="240" x2="820" y2="240"/><line x1="0" y1="360" x2="820" y2="360"/>
     <line x1="205" y1="0" x2="205" y2="480"/><line x1="410" y1="0" x2="410" y2="480"/><line x1="615" y1="0" x2="615" y2="480"/>
   </g>
-  <line x1="80" y1="390" x2="750" y2="390" stroke="#9FB3BD" stroke-width="4"/>
-  <rect x="140" y="290" width="110" height="100" rx="12" fill="#E5470E" opacity="0.85"/>
-  <rect x="350" y="210" width="110" height="180" rx="12" fill="#E5470E"/>
-  <rect x="560" y="95" width="110" height="295" rx="12" fill="#0BB5A4"/>
-  <path d="M 195 270 C 310 250, 440 180, 615 70" fill="none" stroke="#EAF2F5" stroke-width="8" stroke-linecap="round"/>
-  <polygon points="600,62 638,56 622,90" fill="#0BB5A4"/>
-  <text x="195" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="28" text-anchor="middle" font-weight="700">2025</text>
-  <text x="405" y="435" fill="#E5470E" font-family="JetBrains Mono,monospace" font-size="28" text-anchor="middle" font-weight="700">2026</text>
-  <text x="615" y="435" fill="#0BB5A4" font-family="JetBrains Mono,monospace" font-size="28" text-anchor="middle" font-weight="700">2027</text>
+  <line x1="60" y1="390" x2="770" y2="390" stroke="#9FB3BD" stroke-width="4"/>
+  <!-- Bars: 2022, 2023, 2025, 2026, 2027 -->
+  <rect x="76" y="346" width="84" height="44" rx="10" fill="#9FB3BD" opacity="0.6"/>
+  <rect x="206" y="316" width="84" height="74" rx="10" fill="#9FB3BD" opacity="0.8"/>
+  <rect x="336" y="266" width="84" height="124" rx="10" fill="#E5470E" opacity="0.8"/>
+  <rect x="466" y="196" width="84" height="194" rx="10" fill="#E5470E"/>
+  <rect x="616" y="88" width="104" height="302" rx="12" fill="#0BB5A4"/>
+  <!-- Exponential curve -->
+  <path d="M 118 334 C 220 315, 360 250, 508 175 T 668 68" fill="none" stroke="#EAF2F5" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="652,58 690,54 674,88" fill="#0BB5A4"/>
+  <!-- Launch milestone badges -->
+  <circle cx="118" cy="334" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
+  <rect x="50" y="274" width="136" height="38" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <text x="118" y="299" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="20" text-anchor="middle" font-weight="700">ChatGPT</text>
+  <circle cx="248" cy="300" r="9" fill="#EAF2F5" stroke="#0BB5A4" stroke-width="4"/>
+  <rect x="170" y="218" width="156" height="62" rx="10" fill="#121C30" stroke="#0BB5A4" stroke-width="2"/>
+  <text x="248" y="244" fill="#EAF2F5" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">Claude</text>
+  <text x="248" y="268" fill="#0BB5A4" font-family="JetBrains Mono,monospace" font-size="19" text-anchor="middle" font-weight="700">&amp; Grokbot</text>
+  <!-- Year labels -->
+  <text x="118" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2022</text>
+  <text x="248" y="435" fill="#9FB3BD" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2023</text>
+  <text x="378" y="435" fill="#E5470E" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2025</text>
+  <text x="508" y="435" fill="#E5470E" font-family="JetBrains Mono,monospace" font-size="24" text-anchor="middle" font-weight="700">2026</text>
+  <text x="668" y="435" fill="#0BB5A4" font-family="JetBrains Mono,monospace" font-size="26" text-anchor="middle" font-weight="700">2027</text>
 </svg>'''
 
 

@@ -8,11 +8,11 @@ from scenes import S  # noqa: E402
 vo = {s["id"]: s for s in json.load(open(root / "scripts/vo.json"))}
 dur = json.load(open(root / "assets/vo.durations.json"))
 
-VO_LEAD = 0.4
-GAP = 0.85
-OVERLAP = 0.7
+VO_LEAD = 0.55
+GAP = 1.15
+OVERLAP = 1.0
 END_HOLD = 2.5
-VO_VOL = 0.63
+VO_VOL = 0.68
 
 RULES = ["SKILLS", "ATTENTION", "SILENCE", "PLAY"]
 
@@ -97,7 +97,7 @@ def media_elems(s, i):
         clip = f"clip-path:inset({y}px {1920 - x - w}px {1080 - y - h}px {x}px round 28px)"
         offset = cue_time(sid, m["start_at"]) if m.get("start_at") else 0.5
         t0 = round(T[sid] + offset, 2)
-        end = T[sid] + D[sid] - OVERLAP
+        end = T[sid] + D[sid]
         vd = min(vlen, max(round(end - t0, 2), 0.5))
         out = f'<video id="v{sid}" class="clip media" src="{rel_mp4}" data-start="{t0}" data-duration="{vd}" data-track-index="{40 + i % 2}" muted playsinline style="{clip}"></video>'
         if end - (t0 + vd) > 0.05:
@@ -157,9 +157,25 @@ for s in S:
             js.append(f"{kind}({json.dumps(full)},{at});")
 
 wipe_js = "\n".join(
-    f'master.fromTo({json.dumps(sel)},{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:.7,ease:"power3.inOut"}},{wt});'
+    f'master.fromTo({json.dumps(sel)},{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:1.1,ease:"power2.inOut"}},{wt});'
     for sel, wt in WIPE_VIDEOS
 )
+
+# Build full-length ducked music bed if assets/media/music_bed.wav exists
+bgm_src = root / "assets/media/music_bed.wav"
+bgm_full = root / "assets/media/music_bed_full.wav"
+if bgm_src.exists():
+    clip_wins = [(T[s["id"]], T[s["id"]] + s["clip_dur"]) for s in S if s.get("clip_video")]
+    vol_expr = "*".join([f"if(between(t,{a:.2f},{b:.2f}),0,1)" for a, b in clip_wins]) if clip_wins else "1"
+    _sp2.run(
+        ["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", str(bgm_src),
+         "-t", str(total), "-af", f"volume='{vol_expr}':eval=frame,afade=t=in:st=0:d=1.5,afade=t=out:st={max(total-2.0,0):.2f}:d=2.0",
+         str(bgm_full)],
+        check=True,
+    )
+    audios.append(
+        f'<audio id="bgm" class="clip" src="assets/media/music_bed_full.wav" data-start="0" data-duration="{total}" data-track-index="30" data-volume="0.16"></audio>'
+    )
 
 (root / "assets/vo.starts.json").write_text(
     json.dumps({s["id"]: round(T[s["id"]] + VO_LEAD, 2) for s in S if not s.get("clip_video")})
@@ -200,7 +216,7 @@ const pop=(s,at)=>tl.from(q(s),{{scale:0,transformOrigin:"50% 50%",duration:.6,e
 const grow=(s,at)=>tl.from(q(s),{{scaleY:0,transformOrigin:"50% 100%",duration:1.2,ease:"power3.out"}},at);
 ids.forEach((id,i)=>{{
   const t=T[id];
-  if(i>0) master.fromTo("#"+id,{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:.7,ease:"power3.inOut"}},t);
+  if(i>0) master.fromTo("#"+id,{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:1.1,ease:"power2.inOut"}},t);
 }});
 {wipe_js}
 {chr(10).join(js)}
