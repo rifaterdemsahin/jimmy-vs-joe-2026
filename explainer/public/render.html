@@ -19,7 +19,7 @@
         and inspect every preflight QA still.
       </p>
       <div class="btn-row">
-        <a class="btn btn-yellow" href="/skill/out/final-explainer.mp4" download="costco-explainer-1080p30.mp4">Download MP4 (1080p30)</a>
+        <a class="btn btn-yellow" href="/skill/out/final-explainer.mp4" download="jimmy-carr-quotes-explainer-1080p30.mp4">Download MP4 (1080p30)</a>
         <a class="btn btn-green" href="/template">Reuse This Style in Template &rarr;</a>
         <button class="btn" id="copy-video-url">Copy Direct Video URL</button>
       </div>
@@ -29,14 +29,14 @@
     <section class="section">
       <div class="section-header">
         <div>
-          <h2>Final Mastered Video — Costco's $1.50 Hot Dog Engine</h2>
+          <h2>Final Mastered Video — Jimmy Carr on AI, Social Media, Addiction &amp; Passion</h2>
           <p>BT.709 H.264 (CRF 17) • 48 kHz 192k AAC • Two-Pass Linear Loudnorm (-14.0 LUFS, -1.5 dBTP)</p>
         </div>
         <span class="chip chip-green" id="video-meta-badge">Loading metadata…</span>
       </div>
 
       <div class="media-bezel">
-        <video id="main-video" controls playsinline preload="metadata" poster="/skill/preflight/01a_s1_foodcourt_hook_t04.60s.png">
+        <video id="main-video" controls playsinline preload="metadata" poster="/skill/preflight/s1b_title_t03.50s.png">
           <source src="/skill/out/final-explainer.mp4" type="video/mp4" />
           Your browser does not support HTML5 MP4 video.
         </video>
@@ -63,8 +63,8 @@
           <button class="btn btn-sm btn-yellow" id="stage-play-btn">Play Live SVG</button>
           <button class="btn btn-sm" id="stage-prev-frame">-1f</button>
           <button class="btn btn-sm" id="stage-next-frame">+1f</button>
-          <input type="range" id="stage-slider" min="0" max="59.2" step="0.0333" value="4.60" aria-label="Timeline Scrubber" />
-          <span class="chip chip-dark" id="stage-scene-pill">Scene 1 • Food Court Hook</span>
+          <input type="range" id="stage-slider" min="0" max="105.14" step="0.0333" value="3.50" aria-label="Timeline Scrubber" />
+          <span class="chip chip-dark" id="stage-scene-pill">Scene 1 • Podcast Studio Hook</span>
         </div>
       </div>
     </section>
@@ -119,7 +119,7 @@
           <h3 style="margin: 10px 0 6px;">Pipe Chromium Frames to FFmpeg H.264</h3>
           <p style="margin: 0 0 8px; font-size: 0.9rem; color: #3A3D40;">Renders every frame deterministically at 1920x1080 30.00 fps into BT.709 H.264 CRF 17 (<code>out/video_silent.mp4</code>).</p>
           <div class="code-wrap">
-            <pre class="code-block" id="r-cmd-3">.venv/bin/python viral-explainer-skill/src/render.py --full --duration 59.2</pre>
+            <pre class="code-block" id="r-cmd-3">.venv/bin/python viral-explainer-skill/src/render.py --full --duration 105.14</pre>
             <button class="copy-btn" data-copy-target="r-cmd-3" data-copy-label="Step 3 Full Render command">Copy</button>
           </div>
         </div>
@@ -160,13 +160,12 @@
     window.StudioUI.wireCopyButtons();
 
     const CHAPTERS = [
-      { t: 0.0, previewT: 4.60, label: 'Scene 1: Food Court Hook', time: '0:00' },
-      { t: 10.45, previewT: 13.40, label: 'Scene 2: Executive Office', time: '0:10' },
-      { t: 19.60, previewT: 25.80, label: 'Scene 3: Annual Report', time: '0:19' },
-      { t: 26.35, previewT: 35.60, label: 'Scene 4: Profit Split', time: '0:26' },
-      { t: 36.55, previewT: 42.60, label: 'Scene 5: 100¢ Waffle Grid', time: '0:36' },
-      { t: 43.10, previewT: 50.45, label: 'Scene 6: Supply Chain Map', time: '0:43' },
-      { t: 50.90, previewT: 55.20, label: 'Scene 7: DECODED Thesis', time: '0:50' },
+      { t: 0.0, previewT: 3.50, label: 'Scene 1: Podcast Studio Hook', time: '0:00' },
+      { t: 9.65, previewT: 16.27, label: 'Scene 2: Artificial Intelligence', time: '0:09' },
+      { t: 30.53, previewT: 48.87, label: 'Scene 3: Social Media', time: '0:30' },
+      { t: 55.08, previewT: 66.81, label: 'Scene 4: Addiction & Silence', time: '0:55' },
+      { t: 77.25, previewT: 81.81, label: 'Scene 5: Passion & Play', time: '1:17' },
+      { t: 97.05, previewT: 101.25, label: 'Scene 6: DECODED Thesis', time: '1:37' },
     ];
 
     const videoEl = document.getElementById('main-video');
@@ -178,7 +177,7 @@
     const stageScenePill = document.getElementById('stage-scene-pill');
     const stagePlayBtn = document.getElementById('stage-play-btn');
 
-    let currentT = 4.60;
+    let currentT = 3.50;
     let isPlayingStage = false;
     let rafId = null;
     let lastTs = 0;
@@ -199,7 +198,7 @@
     scaleStageIframe();
 
     function renderStageAt(t) {
-      currentT = Math.max(0, Math.min(59.2, t));
+      currentT = Math.max(0, Math.min(105.14, t));
       stageSlider.value = currentT.toFixed(4);
       const frame = Math.round(currentT * 30);
       stageReadout.textContent = `t = ${currentT.toFixed(2)}s • Frame ${frame}`;
@@ -215,15 +214,16 @@
 
     stageIframe.addEventListener('load', () => {
       scaleStageIframe();
-      fetch('/skill/audio/vo_envelope.json')
-        .then((r) => (r.ok ? r.json() : null))
-        .then((env) => {
-          if (env && stageIframe.contentWindow) {
-            stageIframe.contentWindow.VO_ENVELOPE = env;
-          }
-          renderStageAt(currentT);
-        })
-        .catch(() => renderStageAt(currentT));
+      Promise.all([
+        fetch('/skill/audio/vo_envelope.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+        fetch('/skill/audio/cues.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      ]).then(([env, cues]) => {
+        if (stageIframe.contentWindow) {
+          if (env) stageIframe.contentWindow.VO_ENVELOPE = env;
+          if (cues) stageIframe.contentWindow.CUES = cues;
+        }
+        renderStageAt(currentT);
+      });
     });
 
     function tickStage(now) {
@@ -232,7 +232,7 @@
       const dt = (now - lastTs) / 1000;
       lastTs = now;
       let next = currentT + dt;
-      if (next > 59.2) next = 0;
+      if (next > 105.14) next = 0;
       renderStageAt(next);
       rafId = requestAnimationFrame(tickStage);
     }
