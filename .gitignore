@@ -6,3 +6,5 @@ explainer/viral-explainer-skill/audio/*.mp3
 __pycache__/
 *.pyc
 .DS_Store
+explainer/viral-explainer-skill/out/v2/qa/f2s_*.png
+explainer/viral-explainer-skill/out/v2/qa/sc_*.png
