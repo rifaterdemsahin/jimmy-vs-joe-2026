@@ -8,3 +8,8 @@ __pycache__/
 .DS_Store
 explainer/viral-explainer-skill/out/v2/qa/f2s_*.png
 explainer/viral-explainer-skill/out/v2/qa/sc_*.png
+explainer/viral-explainer-skill/out/v2/qa/v2_*.png
+explainer/viral-explainer-skill/out/v2/assets/*.wav
+explainer/viral-explainer-skill/out/v2/assets/media/*.mp4
+explainer/viral-explainer-skill/out/v2/final-explainer-v2.mp4
+explainer/viral-explainer-skill/out/v2/.hyperframes/

@@ -1,0 +1,80 @@
+{
+ "total": 283.57,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "label": "01 \u00b7 Hook: Jimmy Carr on JRE 2571"
+  },
+  {
+   "id": "s02",
+   "start": 20.29,
+   "label": "02 \u00b7 Creator Intro"
+  },
+  {
+   "id": "s03",
+   "start": 40.02,
+   "label": "03 \u00b7 Core Message: Build and Fix AI"
+  },
+  {
+   "id": "s04",
+   "start": 58.71,
+   "label": "04 \u00b7 Rule 1: Protect Your Core Skills"
+  },
+  {
+   "id": "s05",
+   "start": 78.93,
+   "label": "05 \u00b7 Rule 1 Receipt: Do Not Outsource Skills"
+  },
+  {
+   "id": "s06",
+   "start": 98.02,
+   "label": "06 \u00b7 Rule 1 Pattern Interrupt: Non-Fungible Craft"
+  },
+  {
+   "id": "s07",
+   "start": 117.82,
+   "label": "07 \u00b7 Rule 2: Reclaim Your Attention + Skool Banner"
+  },
+  {
+   "id": "s08",
+   "start": 138.51,
+   "label": "08 \u00b7 Rule 2 Chart: One Hour vs Thirty-Five Hours"
+  },
+  {
+   "id": "s09",
+   "start": 154.72,
+   "label": "09 \u00b7 Rule 2 Receipt: Monopoly Money Clout"
+  },
+  {
+   "id": "s10",
+   "start": 174.69,
+   "label": "10 \u00b7 Rule 3: Protect Your Silence"
+  },
+  {
+   "id": "s11",
+   "start": 195.74,
+   "label": "11 \u00b7 Rule 3 Receipt: Boredom Is Serenity"
+  },
+  {
+   "id": "s12",
+   "start": 214.83,
+   "label": "12 \u00b7 Rule 4: Become a Participant"
+  },
+  {
+   "id": "s13",
+   "start": 234.67,
+   "label": "13 \u00b7 Rule 4 Receipt: Play Keeps You Sharp"
+  },
+  {
+   "id": "s14",
+   "start": 252.87,
+   "label": "14 \u00b7 Recap: The Four Rules"
+  },
+  {
+   "id": "s15",
+   "start": 269.94,
+   "label": "15 \u00b7 CTA: Delivery Pilot on Skool"
+  }
+ ]
+}
