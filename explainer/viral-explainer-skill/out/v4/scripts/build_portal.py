@@ -78,7 +78,53 @@ write_page("studio.html", "studio", "AI Studio", f"""
   </div>
 </section>
 <section class="card">
-  <h2>v5 Draft-v7 Updates Applied</h2>
+  <h2>Google AI Studio — Pre-Release Video Feedback Prompt</h2>
+  <p style="color:var(--muted);font-size:14px">Upload <code>final-explainer-v6.mp4</code> in <a href="https://aistudio.google.com/" target="_blank" style="color:var(--teal)">Google AI Studio</a>, paste this prompt, and get a pre-release editorial &amp; retention review.</p>
+  <textarea id="aiStudioPrompt" rows="16" style="width:100%;background:#050811;color:#cfe4ee;border:1px solid var(--border);border-radius:12px;padding:14px;font:500 13px/1.55 'JetBrains Mono',monospace;resize:vertical">You are a senior YouTube retention editor and technical content strategist. I am about to release a 5m 50s (1920x1080 @ 30fps) explainer video titled:
+"Jimmy Carr on AI, Social Media, Addiction & Play — Build & Fix AI (JRE #2571)"
+
+Context & Structure:
+- Target Audience: Founders, builders, and engineers facing the 2026->2027 AI skills gap (plus a broader audience affected by the technology shift).
+- Format: Hybrid design combining 5 short podcast/puppet clips from JRE #2571 with 15 HyperFrames chart-paper & dark-cockpit editorial scenes.
+- Audio: ElevenLabs "George" voiceover (-18 LUFS) + subtle Lyria2 instrumental music bed ducked to 0 dB during podcast clips.
+- Narrative Spine (4 Rules):
+  1. Hook (S01): Joe Rogan talking over Jimmy Carr (shown with 5 rapid-fire YouTube comment screenshots) -> "so I isolated what matters."
+  2. Creator Intro (S02): Rifat Erdem Sahin (UK, IBM/Microsoft/Goldman Sachs/Accenture/Capgemini, Top 1% GitHub, "I build and fix AI systems").
+  3. Core Message (S03): ChatGPT (2022) -> Claude (2023) -> Agents (2025) -> Grokbot (2026) -> 2027 raising the bar for everyone.
+  4. Rule 1 (S04-S06): Protect your core skills, rationale, creativity, and architecture (avoid cookie-cutter work).
+  5. Rule 2 (S07-S09): Reclaim attention (1 hr/wk church vs 35 hrs/wk phone; avoid vanity likes) + Delivery Pilot on Skool (Anthropic Claude AI Certification, free for students).
+  6. Rule 3 (S10-S11): Scrolling is the new alcohol -> Serenity & quiet focus.
+  7. Rule 4 (S12-S13): Build bots & progress (Delivery Pilot Skool starter lab / automate something from your own world).
+  8. Recap & CTA (S14-S15): Four rules recap + join Delivery Pilot on Skool (skool.com/delivery-pilot-8938).
+
+Please watch the attached video and give me honest, timestamped pre-release feedback on:
+1. First 30 Seconds Hook: Does the transition from the podcast clip into the rapid-fire YouTube comments + creator intro hold attention, or should anything be tightened?
+2. Pacing & Dual-Design Transitions: How do the 1.1s transitions between the podcast clips and chart-paper scenes feel? Any dead air, jarring cuts, or audio level jumps?
+3. Visual Clarity & Readability: Are any charts, text cards, or emojis overlapping, cluttered, or on screen too briefly to read?
+4. Message & CTA Conversion: Is the "Build & Fix AI" thesis and the free Anthropic Claude AI Certification CTA on Skool clear and compelling for founders/builders?
+5. Pre-Release Packaging: Suggest 3 high-CTR YouTube titles, 2 thumbnail concepts, and a pinned comment to maximize engagement at launch.</textarea>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <button id="copyStudioPrompt" style="background:var(--teal);color:#070b14;border:0;border-radius:10px;padding:10px 18px;font:700 13px 'JetBrains Mono',monospace;cursor:pointer">📋 Copy Prompt</button>
+    <a href="https://aistudio.google.com/" target="_blank" style="color:var(--ink);text-decoration:none;font:600 13px 'JetBrains Mono',monospace;padding:10px 16px;border-radius:10px;border:1px solid var(--border);background:rgba(255,255,255,.04)">🚀 Open Google AI Studio ↗</a>
+    <span id="copyStudioStatus" style="font:600 12px 'JetBrains Mono',monospace;color:var(--teal)"></span>
+  </div>
+</section>
+<script>
+document.getElementById("copyStudioPrompt").onclick = async function () {{
+  const el = document.getElementById("aiStudioPrompt");
+  const st = document.getElementById("copyStudioStatus");
+  try {{
+    await navigator.clipboard.writeText(el.value);
+  }} catch {{
+    el.select();
+    document.execCommand("copy");
+  }}
+  st.textContent = "✓ Copied to clipboard!";
+  setTimeout(() => {{ st.textContent = ""; }}, 2200);
+}};
+</script>
+<section class="card">
+  <h2>v6 Draft-v7 Updates Applied</h2>
   <ul>
     <li><b>S01</b>: Rapid-fire "bam bam bam" YouTube comment screenshots from <code>pain/</code> showing Joe Rogan talking over Jimmy Carr.</li>
     <li><b>S03</b>: Exponential graph now marks <b>ChatGPT (2022)</b>, <b>Claude &amp; Grokbot (2023)</b>, leading into 2025 → 2026 → 2027.</li>
