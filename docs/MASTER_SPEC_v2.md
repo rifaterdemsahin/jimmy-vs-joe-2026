@@ -28,14 +28,14 @@ When an explainer combines **two distinct visual registers** (for example: **Des
 
 ### 2.2 Non-Timecode-Dependent (Global) Comments
 - Not every review comment belongs to a single timestamp (e.g., global pacing, Master Spec updates, audio mix, or cross-scene design rules).
-- The review tool provides a **📌 Global (No Timecode)** toggle in the note composer.
-- Global notes are saved with `time: null` (displayed as `GLOBAL` instead of `MM:SS.d`), omitted from timeline playhead dots, and exported cleanly in Markdown (`- **[GLOBAL] · category · SHOULD**: ...`).
+- Press **`G`** or toggle **🌐 No timecode** in the note composer.
+- General notes are saved with `noTc: true, t: null` (displayed as `🌐 GENERAL`), omitted from timeline playhead dots, and exported cleanly in Markdown (`- **[GENERAL] ALL · category · SHOULD**: ...`).
 
-### 2.3 `J / K / L` Shuttle & `+/-` Navigation Controls
-- **`J`**: Move backward (default `-2s` step, or `-5s` with Shift; repeatable shuttle).
-- **`K`**: Play / Pause toggle.
-- **`L`**: Move forward (`+2s` step, or `+5s` with Shift).
-- **`-` / `+` buttons & keys**: Adjust step size (`0.5s`, `1s`, `2s`, `5s`) or playback speed (`0.5x`, `1x`, `1.5x`, `2x`) and step backward/forward directly from the toolbar.
+### 2.3 `J / K / L` Shuttle, `+/-` Step Controls & Version History
+- **`J` / `K` / `L`**: Standard NLE shuttle (`J` = back step, `K` = play/pause, `L` = forward step) available both as keyboard shortcuts and clickable `.jklbtn` toolbar buttons alongside `◀︎ 1 frame (,)` and `1 frame ▶︎ (.)`.
+- **`-` / `+` buttons & keys**: Adjust step size (`0.5s`, `1s`, `2s`, `5s`, `10s`) used by `J/L` and arrow keys.
+- **Version Switcher (`versions.json`)**: `#vsel` dropdown switches between rendered versions (`v6 (latest)` / `v5` / `v4`) with per-version `localStorage` notes, a live `#chg` changelog banner above the video, and a collapsible `#histBox` history log.
+- **Focus Hygiene**: `<select>`, `<button>`, and `<a>` elements auto-blur on change/click so `J/K/L/Space` always control video playback.
 
 ---
 

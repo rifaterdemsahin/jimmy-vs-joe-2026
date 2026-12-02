@@ -1,0 +1,48 @@
+{
+  "current": "v6",
+  "stage": 5,
+  "site": "https://jimmy-vs-joe-2026-v4.fly.dev/",
+  "versions": [
+    {
+      "id": "v6",
+      "date": "2026-12-02",
+      "runtime": "5m 50s",
+      "mp4": "final-explainer-v6.mp4",
+      "scenes": "scenes.json",
+      "vo": "scripts/vo.json",
+      "changes": [
+        "S02 chip updated to 'I build and fix AI systems'",
+        "S03 graph: ChatGPT (2022) -> Claude (2023) -> Agents (2025) -> Grokbot (2026) -> 2027",
+        "S04A podcast logo ease-in moved higher (top:120px) to avoid overlap",
+        "S08 church emoji added + 35 hrs bar lowered to prevent header overlap",
+        "S12 Spectator & Participant cards matched to equal 440px height"
+      ]
+    },
+    {
+      "id": "v5",
+      "date": "2026-12-02",
+      "runtime": "5m 50s",
+      "mp4": "final-explainer-v5.mp4",
+      "scenes": "scenes.json",
+      "vo": "scripts/vo.json",
+      "changes": [
+        "Phase 2 ElevenLabs George VO + Lyria2 ducked music bed",
+        "S01: 5 pain/ YouTube comment screenshots popped sequentially",
+        "S06/S07A: cookie-cutter SVG faded out before transition",
+        "Skool starter lab + free Anthropic Claude AI Certification CTA"
+      ]
+    },
+    {
+      "id": "v4",
+      "date": "2026-12-02",
+      "runtime": "5m 45s",
+      "mp4": "final-explainer-v4.mp4",
+      "scenes": "scenes.json",
+      "vo": "scripts/vo.json",
+      "changes": [
+        "Phase 1 Kokoro bm_george draft with 14 v3 review notes",
+        "Initial hybrid v1 podcast clips + editorial B-roll"
+      ]
+    }
+  ]
+}
