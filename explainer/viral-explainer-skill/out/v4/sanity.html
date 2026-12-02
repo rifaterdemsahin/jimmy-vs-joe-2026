@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧪 Sanity Check &amp; Audience Value Questions · v4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070b14;--panel:#0e1626;--panel2:#121c30;--border:rgba(11,181,164,.25);--teal:#0bb5a4;--orange:#e5470e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;padding-bottom:80px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 28px;background:rgba(14,22,38,.95);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+  .brand{font:800 18px Outfit,sans-serif}
+  .links{display:flex;gap:10px;flex-wrap:wrap}
+  .links a{color:var(--ink);text-decoration:none;font:500 13px 'JetBrains Mono',monospace;padding:7px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+  .links a.primary{background:var(--teal);color:#070b14;border-color:var(--teal);font-weight:700}
+  main{max-width:1080px;margin:32px auto;padding:0 24px;display:flex;flex-direction:column;gap:28px}
+  .hero{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:28px 32px}
+  .hero h1{font:800 32px/1.15 Outfit,sans-serif;margin-bottom:8px}
+  .hero p{color:var(--muted);font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+  .stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat .k{font:600 12px 'JetBrains Mono',monospace;color:var(--teal);letter-spacing:.08em}
+  .stat .v{font:800 24px Outfit,sans-serif;margin-top:6px}
+  .stat .d{font-size:13px;color:var(--muted);margin-top:4px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px 28px;display:flex;flex-direction:column;gap:16px}
+  .card h2{font:800 22px Outfit,sans-serif}
+  .q{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+  .q label{font:700 16px Outfit,sans-serif;color:var(--ink)}
+  .q .hint{font-size:13px;color:var(--muted)}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opt{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer}
+  .opt.on{background:rgba(11,181,164,.18);border-color:var(--teal);color:var(--teal);font-weight:600}
+  textarea,input[type=text]{width:100%;background:#070b14;border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--ink);font:inherit;font-size:14px;resize:vertical}
+  textarea:focus,input:focus{outline:none;border-color:var(--teal)}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  button.btn{background:var(--teal);color:#070b14;border:0;border-radius:10px;padding:11px 20px;font:700 14px Inter,sans-serif;cursor:pointer}
+  button.btn.sec{background:rgba(255,255,255,.07);color:var(--ink);border:1px solid var(--line)}
+  .toast{font:500 13px 'JetBrains Mono',monospace;color:var(--teal)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">🧪 Top-Level Sanity Check · Jimmy Carr (JRE #2571) × Build &amp; Fix AI (v4)</div>
+  <div class="links">
+    <a class="primary" href="review.html">📝 Open Video Review</a>
+    <a href="final-explainer-v4.mp4" target="_blank">🎬 Raw MP4</a>
+    <a href="qa/sheet_v3_scenes.png" target="_blank">🖼️ Contact Sheet</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Pre-Publish Sanity Check &amp; Audience Value Questions</h1>
+    <p>Verify the v4 technical &amp; editorial checks, then answer the 6 questions below so the next pass locks in maximum value for your audience.</p>
+    <div class="grid">
+      <div class="stat"><div class="k">FORMAT &amp; ENGINE</div><div class="v">1920×1080 · 30fps</div><div class="d">HyperFrames HTML/GSAP + v1 podcast clips</div></div>
+      <div class="stat"><div class="k">DURATION</div><div class="v">~5m 45s</div><div class="d">20 scenes (5 podcast clips + 15 narration)</div></div>
+      <div class="stat"><div class="k">PHASE 1 AUDIO</div><div class="v">Dry Kokoro ≈ −22 dB</div><div class="d">v1 clips normalized to −22 dB; 0 music bed</div></div>
+      <div class="stat"><div class="k">SPEND GATE</div><div class="v">Phase 1 ($0.00)</div><div class="d">No ElevenLabs / paid stock until you say "go"</div></div>
+    </div>
+  </section>
+
+  <section class="card" id="qa-form">
+    <h2>Questions to Make This Video More Valuable</h2>
+    <div id="questions"></div>
+    <div class="actions">
+      <button class="btn" id="copy-md">📋 Copy Answers as Markdown</button>
+      <button class="btn sec" id="dl-json">⬇️ Download Answers (.json)</button>
+      <button class="btn sec" id="clear-all">🗑️ Reset</button>
+      <span class="toast" id="toast"></span>
+    </div>
+  </section>
+</main>
+
+<script>
+const KEY = "jimmy_joe_v4_sanity_answers";
+const QS = [
+  {
+    id: "q1_audience",
+    label: "1. Who is the primary viewer you want this video to convert?",
+    hint: "Helps tune the depth of examples in Rule 1 (Architecture) and Rule 4 (Building Bots).",
+    choices: ["Software engineers adapting to AI", "Students / career switchers", "Tech leads & architects", "Founders & builders"],
+    placeholder: "Add specifics about their current skill level or pain point..."
+  },
+  {
+    id: "q2_pace",
+    label: "2. How does the pacing between the v1 podcast clips and your chart-paper breakdowns feel?",
+    hint: "In v4, every podcast clip wipes in with a 0.7 s transition before your Rule breakdown.",
+    choices: ["Just right", "Podcast clips are slightly too long", "Want faster cuts between clips", "Want more commentary after each clip"],
+    placeholder: "Note any exact timecode or scene where you want tighter pacing..."
+  },
+  {
+    id: "q3_canva",
+    label: "3. Which scenes still need custom Canva exports from info@pexabo.com?",
+    hint: "No Canva MCP server was connected in this session, so v4 used editorial vector/generated B-roll placeholders.",
+    choices: ["Keep v4 editorial B-roll", "Replace s03 (2026→2027) with Canva export", "Replace s05 (Architecture) & s06 (Cookie-cutter)", "Provide Canva PNG/MP4 folder path next turn"],
+    placeholder: "Paste Canva design URLs or local file paths if you export them..."
+  },
+  {
+    id: "q4_bots",
+    label: "4. In Rule 4 (Building Bots), what concrete mini-project should viewers try first?",
+    hint: "Giving one specific weekend bot project increases Skool conversion and comments.",
+    choices: ["A local CLI coding agent", "An automated workflow/MCP bot", "A RAG doc assistant", "A Delivery Pilot Skool starter lab"],
+    placeholder: "Name the exact starter repo or Skool lab you want mentioned..."
+  },
+  {
+    id: "q5_cta",
+    label: "5. Is the Delivery Pilot on Skool CTA clear enough, or should we add a mid-roll pinned-comment callout?",
+    hint: "Currently featured in Rule 2 (s07 Skool banner) and the Cockpit Outro (s15).",
+    choices: ["Rule 2 + Outro is enough", "Add a verbal pinned-comment reminder in Recap", "Mention a specific free course name in Skool"],
+    placeholder: "Any exact Skool course title or hook..."
+  },
+  {
+    id: "q6_phase2",
+    label: "6. Are you ready to cross the Phase 2 Spend Gate (ElevenLabs George + background music), or keep iterating in Phase 1?",
+    hint: "Phase 2 only starts when you explicitly approve script, layout, and type 'go'.",
+    choices: ["Stay in Phase 1 (free draft edits)", "Ready for Phase 2 ('go') after these notes"],
+    placeholder: "Any final notes before we lock the edit..."
+  }
+];
+
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch {}
+const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+
+const container = document.getElementById("questions");
+QS.forEach(q => {
+  const cur = state[q.id] || { choice: "", note: "" };
+  const div = document.createElement("div");
+  div.className = "q";
+  div.innerHTML = `<label>${q.label}</label><div class="hint">${q.hint}</div><div class="opts"></div><textarea rows="2" placeholder="${q.placeholder}"></textarea>`;
+  const opts = div.querySelector(".opts");
+  q.choices.forEach(c => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt" + (cur.choice === c ? " on" : "");
+    b.textContent = c;
+    b.onclick = () => {
+      state[q.id] = state[q.id] || {};
+      state[q.id].choice = c;
+      save();
+      opts.querySelectorAll(".opt").forEach(x => x.classList.toggle("on", x.textContent === c));
+      document.getElementById("toast").textContent = "Saved locally";
+    };
+    opts.appendChild(b);
+  });
+  const ta = div.querySelector("textarea");
+  ta.value = cur.note || "";
+  ta.oninput = () => {
+    state[q.id] = state[q.id] || {};
+    state[q.id].note = ta.value;
+    save();
+    document.getElementById("toast").textContent = "Saved locally";
+  };
+  container.appendChild(div);
+});
+
+document.getElementById("copy-md").onclick = () => {
+  const lines = ["## Sanity Check Answers (v4)", ""];
+  QS.forEach(q => {
+    const a = state[q.id] || {};
+    lines.push(`- **${q.label}**`);
+    if (a.choice) lines.push(`  - Choice: ${a.choice}`);
+    if (a.note) lines.push(`  - Note: ${a.note}`);
+  });
+  navigator.clipboard.writeText(lines.join("\n"));
+  document.getElementById("toast").textContent = "Copied Markdown to clipboard!";
+};
+
+document.getElementById("dl-json").onclick = () => {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "sanity_answers_v4.json";
+  a.click();
+};
+
+document.getElementById("clear-all").onclick = () => {
+  state = {};
+  save();
+  location.reload();
+};
+</script>
+</body>
+</html>

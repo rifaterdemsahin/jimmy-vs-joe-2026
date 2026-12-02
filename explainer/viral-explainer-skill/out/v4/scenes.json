@@ -1,0 +1,105 @@
+{
+ "total": 345.11,
+ "scenes": [
+  {
+   "id": "s01a",
+   "start": 0.0,
+   "label": "01 \u00b7 S01A (Podcast Clip)"
+  },
+  {
+   "id": "s01",
+   "start": 9.65,
+   "label": "02 \u00b7 Hook: Why I Made This Video"
+  },
+  {
+   "id": "s02",
+   "start": 26.6,
+   "label": "03 \u00b7 Creator Intro"
+  },
+  {
+   "id": "s03",
+   "start": 45.9,
+   "label": "04 \u00b7 Core Message: 2026 Turning Into 2027"
+  },
+  {
+   "id": "s04a",
+   "start": 66.26,
+   "label": "05 \u00b7 S04A (Podcast Clip)"
+  },
+  {
+   "id": "s04",
+   "start": 87.14,
+   "label": "06 \u00b7 Rule 1: Protect Your Core Skills"
+  },
+  {
+   "id": "s05",
+   "start": 101.49,
+   "label": "07 \u00b7 Rule 1: Rationale, Creativity & Architecture"
+  },
+  {
+   "id": "s06",
+   "start": 119.25,
+   "label": "08 \u00b7 Rule 1 Pattern Interrupt: Non-Fungible Craft"
+  },
+  {
+   "id": "s07a",
+   "start": 136.61,
+   "label": "09 \u00b7 S07A (Podcast Clip)"
+  },
+  {
+   "id": "s07",
+   "start": 161.16,
+   "label": "10 \u00b7 Rule 2: Reclaim Your Attention + Skool"
+  },
+  {
+   "id": "s08",
+   "start": 180.88,
+   "label": "11 \u00b7 Rule 2 Bar Chart: One Hour vs Thirty-Five"
+  },
+  {
+   "id": "s09",
+   "start": 195.08,
+   "label": "12 \u00b7 Rule 2 B-Roll: Avoid the Vanity Trap"
+  },
+  {
+   "id": "s10a",
+   "start": 212.27,
+   "label": "13 \u00b7 S10A (Podcast Clip)"
+  },
+  {
+   "id": "s10",
+   "start": 234.44,
+   "label": "14 \u00b7 Rule 3: Scrolling Is the New Alcohol"
+  },
+  {
+   "id": "s11",
+   "start": 250.62,
+   "label": "15 \u00b7 Rule 3: Serenity & Meditation"
+  },
+  {
+   "id": "s12a",
+   "start": 265.76,
+   "label": "16 \u00b7 S12A (Podcast Clip)"
+  },
+  {
+   "id": "s12",
+   "start": 285.56,
+   "label": "17 \u00b7 Rule 4: Build Bots & Progress"
+  },
+  {
+   "id": "s13",
+   "start": 300.68,
+   "label": "18 \u00b7 Rule 4: Play Is Building Bots"
+  },
+  {
+   "id": "s14",
+   "start": 315.65,
+   "label": "19 \u00b7 Recap: The Four Rules"
+  },
+  {
+   "id": "s15",
+   "start": 331.53,
+   "label": "20 \u00b7 CTA: Delivery Pilot on Skool"
+  }
+ ]
+}
